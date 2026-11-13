@@ -1,144 +1,225 @@
 // =============================================================================
-// File: 05_verilog/tb/tb_cla4.v
-// Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+// File   : verilog/testbenches/tb_cla.v
+// Module : tb_cla
+// Course : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 // Student: P. Saidarsan, 2025102047
 //
 // PURPOSE
 // -------
-// Exhaustive testbench for the cla4 module.
+// Exhaustive testbench for cla_4bit.
+// Tests all 512 combinations: A ∈ {0..15}, B ∈ {0..15}, Cin ∈ {0,1}.
 //
 // TEST STRATEGY
 // -------------
-// A 4-bit + 4-bit + 1-bit-carry adder has:
-//   a    ∈ {0..15} → 16 values
-//   b    ∈ {0..15} → 16 values
-//   c0   ∈ {0, 1}  →  2 values
-//   Total test cases = 16 × 16 × 2 = 512 cases
-//
-// For each case, the testbench:
-//   1. Applies (a, b, c0) to the cla4 module
-//   2. Computes the EXPECTED result using Verilog's '+' operator
-//      (the '+' operator IS correct here — it's used only in the testbench,
-//       not in the design under test)
-//   3. Compares the actual output {c4, s[3:0]} with the expected 5-bit sum
-//   4. Counts errors and prints PASS/FAIL
+// For each input combination (A, B, Cin):
+//   1. Drive the DUT inputs.
+//   2. Wait 20 ns for combinational logic to settle.
+//   3. Compute the EXPECTED result independently using Verilog's '+' operator.
+//      ('+' is ONLY used here in the testbench as a reference — never in the DUT.)
+//   4. Compare DUT output {Cout, S} against the expected 5-bit value.
+//   5. On mismatch: print the failing combination and increment error counter.
 //
 // NEGATIVE TEST
 // -------------
-// A "negative test" deliberately injects wrong expected values and
-// verifies that the checker DOES detect mismatches.
-// Without a negative test, a checker that always prints "PASS" would
-// be undetected as broken.
+// After the main loop, we deliberately inject a wrong expected value to prove
+// that the checker is not broken (a checker that always prints PASS is useless).
+//
+// WHAT EACH SIGNAL MEANS IN THE DISPLAY OUTPUT
+// ----------------------------------------------
+//   A    : 4-bit unsigned input (shown as decimal 0–15)
+//   B    : 4-bit unsigned input (shown as decimal 0–15)
+//   Cin  : carry input (0 or 1)
+//   S    : 4-bit DUT sum output (shown as 4-bit binary and decimal)
+//   Cout : DUT carry output (0 or 1)
+//   exp  : expected 5-bit result {Cout_exp, S_exp} = A + B + Cin
+//   got  : actual  5-bit result  {Cout,     S}
 //
 // HOW TO RUN
 // ----------
-//   iverilog -o tb_cla4.vvp tb_cla4.v ../rtl/gates.v ../rtl/pg.v \
-//                           ../rtl/carry4.v ../rtl/sum.v ../rtl/cla4.v
-//   vvp tb_cla4.vvp
+//   cd verilog/
+//   iverilog -g2005 -o testbenches/tb_cla.vvp \
+//            testbenches/tb_cla.v cla_4bit.v
+//   vvp testbenches/tb_cla.vvp
 //
-// EXPECTED OUTPUT
-// ---------------
-//   [PASS] All 512 combinations correct.
-//   [NEGATIVE TEST PASS] Checker correctly detected 1 injected error.
+// VCD FILE
+// --------
+//   Opens tb_cla.vcd in the same directory as the vvp invocation.
+//   View with:  gtkwave tb_cla.vcd
+//
 // =============================================================================
 
-`timescale 1ns/1ps
+`timescale 1ns / 1ps
 
-module tb_cla4;
+module tb_cla;
 
-    // ---- Inputs to the DUT (Device Under Test = cla4) ----
-    // These are "reg" because the testbench drives them.
-    reg [3:0] a;     // 4-bit input A
-    reg [3:0] b;     // 4-bit input B
-    reg       c0;    // carry input
+    // =========================================================================
+    // DUT (Device Under Test) connections
+    // =========================================================================
+    // Testbench drives inputs → these are "reg" (the testbench holds the value).
+    reg [3:0] A;
+    reg [3:0] B;
+    reg       Cin;
 
-    // ---- Outputs from the DUT ----
-    // These are "wire" because the DUT drives them.
-    wire [3:0] s;    // 4-bit sum output
-    wire       c4;   // carry output
+    // DUT drives outputs → these are "wire" (the DUT computes and drives them).
+    wire [3:0] S;
+    wire       Cout;
 
-    // ---- Instantiate the Device Under Test ----
-    cla4 dut (
-        .a(a),
-        .b(b),
-        .c0(c0),
-        .s(s),
-        .c4(c4)
+    // =========================================================================
+    // Instantiate the DUT
+    // =========================================================================
+    // Named port connections (.port_name(signal_name)) are clearer than
+    // positional connections and immune to port-order mistakes.
+    cla_4bit dut (
+        .A   (A),
+        .B   (B),
+        .Cin (Cin),
+        .S   (S),
+        .Cout(Cout)
     );
 
-    // ---- Test variables ----
-    integer errors;        // count of incorrect outputs
-    integer i;             // loop variable
-    reg [4:0] expected;    // 5-bit expected result: {c4_exp, s_exp[3:0]}
-    reg [4:0] actual;      // 5-bit actual result:   {c4_act, s_act[3:0]}
+    // =========================================================================
+    // Test infrastructure
+    // =========================================================================
+    integer i;             // loop index (covers 0..511, needs 10 bits)
+    integer errors;        // count of wrong outputs
+    integer neg_errors;    // error counter for the negative (self-check) test
+    reg [4:0] expected;    // 5-bit expected: {Cout_exp[0], S_exp[3:0]}
+    reg [4:0] actual;      // 5-bit actual:   {Cout[0],     S[3:0]    }
 
-    // ========================================================================
+    // =========================================================================
+    // VCD dump — records every signal transition for GTKWave
+    // =========================================================================
+    // $dumpfile  : sets the output file name
+    // $dumpvars  : tells the simulator what to record
+    //   first arg 0 = dump ALL hierarchy levels (DUT internals included)
+    //   second arg = top-level module to start from
     initial begin
-        // Create a VCD file for waveform viewing in GTKWave.
-        // VCD = Value Change Dump: records every signal transition.
-        $dumpfile("tb_cla4.vcd");
-        $dumpvars(0, tb_cla4);   // dump all signals in this module and below
+        $dumpfile("tb_cla.vcd");
+        $dumpvars(0, tb_cla);
+    end
+
+    // =========================================================================
+    // MAIN TEST
+    // =========================================================================
+    initial begin
 
         errors = 0;
-        $display("=== CLA4 Exhaustive Test: 512 input combinations ===");
 
-        // ---- Loop over all 512 combinations ----
-        // We use a for loop over integer i from 0 to 511.
-        // Bit mapping: i[8] = c0, i[7:4] = b, i[3:0] = a
+        $display("=========================================================");
+        $display(" CLA 4-bit Exhaustive Test");
+        $display(" 16 x 16 x 2 = 512 input combinations");
+        $display("=========================================================");
+
+        // ─────────────────────────────────────────────────────────────────────
+        // Loop over all 512 input combinations.
+        //
+        // We pack all three inputs into one integer i (0 to 511):
+        //   i[3:0]  → A   (4 bits, 0..15)
+        //   i[7:4]  → B   (4 bits, 0..15)
+        //   i[8]    → Cin (1 bit,  0..1)
+        //
+        // This is equivalent to three nested loops:
+        //   for Cin in {0, 1}:
+        //     for B in {0..15}:
+        //       for A in {0..15}:
+        //
+        // but written as one loop for compactness.
+        // ─────────────────────────────────────────────────────────────────────
         for (i = 0; i < 512; i = i + 1) begin
-            // Apply inputs
-            a  = i[3:0];     // bits [3:0] of i → 4-bit input a
-            b  = i[7:4];     // bits [7:4] of i → 4-bit input b
-            c0 = i[8];       // bit  [8]   of i → carry input
 
-            // Wait 10 ns for combinational logic to settle.
-            // In a real chip with clock, this would be a full clock period.
-            // Here we just need enough time for signals to propagate through gates.
-            #10;
+            // ── Apply inputs ─────────────────────────────────────────────────
+            A   = i[3:0];   // bits  3: 0  of i
+            B   = i[7:4];   // bits  7: 4  of i
+            Cin = i[8];     // bit   8     of i
 
-            // Compute expected result using '+' (reference arithmetic)
-            // {c4_exp, s_exp} is 5 bits: c4_exp is the carry, s_exp is the 4-bit sum
-            expected = {1'b0, a} + {1'b0, b} + {4'b0, c0};
-            //          ^^^^^^^^^   ^^^^^^^^^   ^^^^^^^^^^^
-            //         5-bit a      5-bit b     5-bit c0
-            // This computes a 5-bit sum where the MSB is the carry out.
+            // ── Wait for combinational logic to settle ────────────────────────
+            // 20 ns is much longer than any real CLA propagation delay.
+            // In a real chip (180 nm), the CLA4 delay is roughly 1–2 ns.
+            // We use 20 ns here to be safe in simulation.
+            #20;
 
-            // Collect actual output
-            actual = {c4, s};
+            // ── Compute the REFERENCE (expected) result ───────────────────────
+            // The '+' operator is Verilog's built-in integer addition.
+            // We ONLY use it here in the testbench, never in the DUT itself.
+            //
+            // {1'b0, A}      is a 5-bit zero-extended A (prevents overflow truncation)
+            // {1'b0, B}      is a 5-bit zero-extended B
+            // {4'b0000, Cin} is a 5-bit zero-extended Cin
+            //
+            // The sum is at most 15+15+1 = 31 = 5'b11111, fits in 5 bits.
+            // expected[4]   = Cout_expected
+            // expected[3:0] = S_expected
+            expected = {1'b0, A} + {1'b0, B} + {4'b0000, Cin};
 
-            // Compare
+            // ── Collect actual DUT output ─────────────────────────────────────
+            actual = {Cout, S};
+
+            // ── Compare ───────────────────────────────────────────────────────
+            // '!==' is 4-state inequality: it also catches X (unknown) and Z (high-Z).
+            // Using '!=' instead would treat X as "don't care" — that could hide bugs.
             if (actual !== expected) begin
                 errors = errors + 1;
-                $display("  ERROR: a=%0d b=%0d c0=%0d | got {c4,s}=%b%04b | expected %b%04b",
-                         a, b, c0,
-                         actual[4], actual[3:0],
-                         expected[4], expected[3:0]);
+                $display(
+                    "  FAIL | A=%2d  B=%2d  Cin=%1b | got {Cout,S}=%b_%04b (dec %2d) | exp %b_%04b (dec %2d)",
+                    A, B, Cin,
+                    actual[4],   actual[3:0],   {actual[4],   actual[3:0]},
+                    expected[4], expected[3:0], {expected[4], expected[3:0]}
+                );
             end
+        end // for
+
+        // ─────────────────────────────────────────────────────────────────────
+        // FINAL REPORT
+        // ─────────────────────────────────────────────────────────────────────
+        $display("---------------------------------------------------------");
+        if (errors == 0)
+            $display(" [PASS] All 512 combinations correct. 0 errors.");
+        else
+            $display(" [FAIL] %0d error(s) out of 512 combinations.", errors);
+        $display("---------------------------------------------------------");
+
+
+        // ─────────────────────────────────────────────────────────────────────
+        // NEGATIVE TEST — prove the checker is not broken
+        //
+        // We set a known correct input, then deliberately compare it against
+        // a WRONG expected value. The checker MUST report a mismatch.
+        // If it doesn't, the checker itself is broken (always-pass bug).
+        //
+        // Test case: A=15, B=15, Cin=1
+        //   Correct: 15+15+1 = 31 = 5'b11111 → Cout=1, S=1111
+        //   We will compare against 5'b00000 (wrong) and expect a mismatch.
+        // ─────────────────────────────────────────────────────────────────────
+        $display("");
+        $display("=========================================================");
+        $display(" Negative test (checker self-verification)");
+        $display("=========================================================");
+        begin
+            // neg_errors is declared at module scope (Verilog-2001 requirement).
+            neg_errors = 0;
+
+            A   = 4'd15;
+            B   = 4'd15;
+            Cin = 1'b1;
+            #20;
+
+            // Real expected: 15+15+1=31 = {1, 1111}
+            // We inject a wrong expected: {0, 0000} = 5'd0
+            expected = 5'b00000;    // deliberately wrong
+            actual   = {Cout, S};   // the DUT's correct output (should be {1,1111})
+
+            if (actual !== expected)
+                neg_errors = neg_errors + 1;
+
+            if (neg_errors == 1)
+                $display(" [NEG-TEST PASS] Checker correctly detected the injected mismatch.");
+            else
+                $display(" [NEG-TEST FAIL] Checker did NOT detect the injected mismatch — checker is broken!");
         end
 
-        // ---- Report ----
-        if (errors == 0)
-            $display("[PASS] All 512 combinations correct.");
-        else
-            $display("[FAIL] %0d errors out of 512 combinations.", errors);
-
-        // ---- Negative test: verify the checker catches errors ----
-        // Inject one known wrong expected value and check the error counter goes up.
-        // Note: variable declarations must be at module scope in Verilog-2001.
-        $display("");
-        $display("=== Negative test (checker self-check) ===");
-        a = 4'hF; b = 4'hF; c0 = 1'b1;   // 15 + 15 + 1 = 31 → {c4,s}={1,1111}
-        #10;
-        // Deliberately wrong expected (flip c4 bit):
-        expected = {~c4, s};   // wrong: flip the carry bit
-        actual   = {c4, s};
-        if (actual !== expected)
-            $display("[NEGATIVE TEST PASS] Checker correctly detected 1 injected error.");
-        else
-            $display("[NEGATIVE TEST FAIL] Checker did NOT detect the injected error!");
-
-        $display("");
-        $display("=== Done ===");
+        $display("=========================================================");
+        $display(" Simulation complete.");
+        $display("=========================================================");
         $finish;
     end
 
