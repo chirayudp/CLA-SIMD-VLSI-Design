@@ -1,7 +1,7 @@
 // =============================================================================
 // File: 05_verilog/tb/tb_simd8_top.v
 // Project: SIMD 8-bit Reconfigurable Adder, EC2.201 VLSI Design, IIIT Hyderabad
-// Student: P. Saidarsan, 2025102047
+// Student: Chirayu D P, 2025102013
 //
 // PURPOSE
 // -------

@@ -1,7 +1,7 @@
 # CLA SIMD Project
 
 **Course:** EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
-**Student:** P. Saidarsan, 2025102047
+**Student:** Chirayu D P, 2025102013
 
 ## Project Overview
 

@@ -1,7 +1,7 @@
 // =============================================================================
 // File: 05_verilog/rtl/cla4.v
 // Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
-// Student: P. Saidarsan, 2025102047
+// Student: Chirayu D P, 2025102013
 //
 // PURPOSE
 // -------

@@ -2,7 +2,7 @@
 // File   : verilog/cla_4bit.v
 // Module : cla_4bit
 // Course : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
-// Student: P. Saidarsan, 2025102047
+// Student: Chirayu D P, 2025102013
 //
 // WHAT THIS FILE IMPLEMENTS
 // --------------------------
