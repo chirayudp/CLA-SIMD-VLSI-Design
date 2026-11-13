@@ -26,8 +26,7 @@
 ## ✅ Done
 
 - [x] Workspace setup (tech files copied, md5 verified)
-- [x] Verilog: gates.v, pg.v, carry4.v, sum.v, cla4.v, simd8.v
-- [x] Verilog: dff.v, cla4_top.v, simd8_top.v
-- [x] tb_cla4: 512/512 PASS
-- [x] tb_simd8: 262144/262144 PASS (mode 0 + mode 1)
+- [x] Verilog: cla_4bit.v, carry_gate.v, simd_adder_8bit.v
+- [x] tb_cla: 512/512 PASS
+- [x] tb_simd: 131,072 Mode 0 + 262,144 Mode 1 checks (393,216 total checks, 0 errors)
 - [x] tb_cla4_top, tb_simd8_top: all PASS

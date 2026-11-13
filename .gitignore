@@ -1,0 +1,9 @@
+# Simulation outputs
+*.vcd
+*.vvp
+cla_test
+
+# Temporary files
+*~
+*.swp
+*.bak
