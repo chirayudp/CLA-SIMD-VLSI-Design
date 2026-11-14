@@ -3,7 +3,7 @@
 ## 🔴 Immediate (Mid-eval: 14–16 Nov 2026)
 
 - [ ] Vivado Tcl synthesis script for cla4_top and simd8_top
-- [ ] SPICE: INV gate sizing and functional simulation
+- [x] SPICE: INV gate sizing and functional simulation (tpd = 35.04 ps, Pavg = 15.32 uW)
 - [ ] SPICE: NAND2, NOR2, AOI21, OAI21, AOI22, MAJ gate simulations
 - [ ] SPICE: CLA4 full functional simulation + tpd measurement
 - [ ] MAGIC: INV cell (DRC=0, extraction, LVS match)
