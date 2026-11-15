@@ -53,17 +53,17 @@ qglitch_max         =  9.228225e-03 at=  6.031000e-09
 qglitch_min         =  1.782837e+00 at=  1.103500e-08
 
 
-Total analysis time (seconds) = 0.138
+Total analysis time (seconds) = 0.142
 
-Total elapsed time (seconds) = 0.140 
+Total elapsed time (seconds) = 0.145 
 
 Total DRAM available = 15692.535 MB.
-DRAM currently available = 1261.688 MB.
-Maximum ngspice program size =   29.770 MB.
-Current ngspice program size =   12.812 MB.
+DRAM currently available =  804.004 MB.
+Maximum ngspice program size =   29.773 MB.
+Current ngspice program size =   12.652 MB.
 
-Shared ngspice pages =   10.457 MB.
+Shared ngspice pages =   10.340 MB.
 Text (code) pages =    6.156 MB.
 Stack = 0 bytes.
-Library pages =   10.508 MB.
+Library pages =   10.512 MB.
 

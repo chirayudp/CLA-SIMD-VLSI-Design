@@ -7,7 +7,7 @@
 
 .include 01_tech/TSMC_180nm.txt
 .include magic/extracted/nand2_pex.sp
-.include spice/gates/inv.sp
+.include 02_spice/gates/inv.sp
 
 .param LAMBDA = 0.09u
 .param SUPPLY = 1.8

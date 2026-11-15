@@ -9,8 +9,8 @@
 * 1. TECHNOLOGY MODEL AND GLOBAL PARAMETERS
 * -----------------------------------------------------------------------------
 .include 01_tech/TSMC_180nm.txt
-.include spice/gates/nor2.sp
-.include spice/gates/inv.sp
+.include 02_spice/gates/nor2.sp
+.include 02_spice/gates/inv.sp
 
 .param LAMBDA = 0.09u
 .param SUPPLY = 1.8

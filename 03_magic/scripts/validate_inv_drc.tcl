@@ -7,7 +7,10 @@ puts "Cell: 03_magic/cells/inv_10_20.mag"
 puts "Technology: 01_tech/SCN6M_DEEP.09.tech27"
 puts "======================================================================"
 
-# 1. Load cell
+# 1. Load technology
+tech load 01_tech/SCN6M_DEEP.09.tech27
+
+# 2. Load cell
 load 03_magic/cells/inv_10_20.mag
 select top cell
 

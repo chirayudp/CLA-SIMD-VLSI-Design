@@ -12,7 +12,7 @@
 .include 01_tech/TSMC_180nm.txt
 
 * Include the inverter subcircuit definition
-.include spice/gates/inv.sp
+.include 02_spice/gates/inv.sp
 
 * LAMBDA is half the feature size: lambda = L_min / 2 = 0.09 um = 90 nm
 .param LAMBDA = 0.09u
