@@ -1,0 +1,65 @@
+Flattening unmatched subcell inv_10_20 in circuit dff (0)(8 instances)
+Flattening unmatched subcell inv_5_10 in circuit dff (0)(2 instances)
+Flattening unmatched subcell tg_10_20 in circuit dff (0)(3 instances)
+Flattening unmatched subcell tg_5_10 in circuit dff (0)(2 instances)
+Class dff:  Merged 10 devices.
+Class dff:  Merged 10 devices.
+
+Subcircuit summary:
+Circuit 1: dff                             |Circuit 2: dff                             
+-------------------------------------------|-------------------------------------------
+CMOSN (10)                                 |CMOSN (10)                                 
+CMOSP (10)                                 |CMOSP (10)                                 
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: dff                             |Circuit 2: dff                             
+
+---------------------------------------------------------------------------------------
+Net: ci                                    |Net: m1                                    
+  CMOSN/(drain|source) = 1                 |  CMOSP/(drain|source) = 2                 
+  CMOSP/(drain|source) = 1                 |  CMOSN/(drain|source) = 2                 
+  CMOSN/gate = 2                           |  CMOSP/gate = 1                           
+  CMOSP/gate = 2                           |  CMOSN/gate = 1                           
+                                           |                                           
+Net: m1                                    |Net: ci                                    
+  CMOSN/gate = 1                           |  CMOSP/(drain|source) = 1                 
+  CMOSP/gate = 1                           |  CMOSN/(drain|source) = 1                 
+  CMOSN/(drain|source) = 2                 |  CMOSN/gate = 3                           
+  CMOSP/(drain|source) = 2                 |  CMOSP/gate = 1                           
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: d                                     |Net: d                                     
+  CMOSN/(drain|source) = 1                 |  CMOSP/(drain|source) = 1                 
+  CMOSP/(drain|source) = 1                 |  CMOSN/(drain|source) = 1                 
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: gnd                                   |Net: gnd                                   
+  CMOSN/(drain|source) = 6                 |  CMOSN/(drain|source) = 6                 
+  CMOSN/bulk = 10                          |  CMOSN/bulk = 10                          
+                                           |                                           
+Net: vdd                                   |Net: vdd                                   
+  CMOSP/(drain|source) = 6                 |  CMOSP/(drain|source) = 6                 
+  CMOSP/bulk = 10                          |  CMOSP/bulk = 10                          
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: dff                             |Circuit 2: dff                             
+
+---------------------------------------------------------------------------------------
+Instance: tg_10_20xt1/CMOSP1001            |Instance: CMOSPxt1_MP                      
+  (drain,source) = (6,2)                   |  (drain,source) = (6,2)                   
+  gate = 6                                 |  gate = 8                                 
+  bulk = 16                                |  bulk = 16                                
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: tg_10_20xt1/CMOSN1000            |Instance: CMOSNxt1_MN                      
+  (drain,source) = (6,2)                   |  (drain,source) = (6,2)                   
+  gate = 8                                 |  gate = 6                                 
+  bulk = 16                                |  bulk = 16                                
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Netlists do not match.

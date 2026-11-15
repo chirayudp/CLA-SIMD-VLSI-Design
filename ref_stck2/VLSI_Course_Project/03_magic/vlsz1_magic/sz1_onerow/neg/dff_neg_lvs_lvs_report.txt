@@ -1,0 +1,34 @@
+Flattening unmatched subcell inv_10_20 in circuit dff (0)(4 instances)
+Flattening unmatched subcell inv_5_10 in circuit dff (0)(2 instances)
+Flattening unmatched subcell tg_10_20 in circuit dff (0)(2 instances)
+Flattening unmatched subcell tg_5_10 in circuit dff (0)(2 instances)
+
+Subcircuit summary:
+Circuit 1: dff                             |Circuit 2: dff                             
+-------------------------------------------|-------------------------------------------
+CMOSN (10)                                 |CMOSN (10)                                 
+CMOSP (10)                                 |CMOSP (10)                                 
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+inv_10_20xck1/CMOSP1001 vs. CMOSPxck1_MP:
+ W circuit1: 1.8e-06   circuit2: 2.7e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: dff                             |Circuit 2: dff                             
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+d                                          |d                                          
+q                                          |q                                          
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dff and dff are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: dff

@@ -1,0 +1,30 @@
+
+Subcircuit summary:
+Circuit 1: nand2                           |Circuit 2: nand2                           
+-------------------------------------------|-------------------------------------------
+CMOSN (2)                                  |CMOSN (2)                                  
+CMOSP (2)                                  |CMOSP (2)                                  
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+CMOSP1002 vs. CMOSPMP1:
+ W circuit1: 9e-07   circuit2: 1.35e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: nand2                           |Circuit 2: nand2                           
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+y                                          |y                                          
+gnd                                        |gnd                                        
+b                                          |b                                          
+a                                          |a                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nand2 and nand2 are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: nand2

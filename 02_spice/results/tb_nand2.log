@@ -1,0 +1,61 @@
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: * =============================================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                            0
+y                                          1.8
+xdut.n1                              0.0387755
+y_ld                               7.11605e-09
+pa_00                              2.75833e-11
+pa_01                              1.53241e-11
+bpa_01#branch                                0
+vdd#branch                        -1.53241e-11
+bpa_00#branch                                0
+vb#branch                                    0
+va#branch                                    0
+
+
+No. of Data Rows : 6039
+
+  Measurements for Transient Analysis
+
+v_00                =  1.800000e+00
+v_01                =  1.799744e+00
+v_10                =  1.800000e+00
+v_11                =  2.125393e-08
+tphl                =  4.339199e-11 targ=  6.018392e-09 trig=  5.975000e-09
+tplh                =  6.143477e-11 targ=  8.036435e-09 trig=  7.975000e-09
+tpd                 =  5.24134e-11
+tr                  =  1.049209e-10 targ=  8.107601e-09 trig=  8.002680e-09
+tf                  =  7.494339e-11 targ=  6.069424e-09 trig=  5.994481e-09
+p_avg               =  1.558806e-05 from=  5.000000e-09 to=  9.001000e-09
+i_avg               =  8.660033e-06 from=  5.000000e-09 to=  9.001000e-09
+
+
+Total analysis time (seconds) = 0.09
+
+Total elapsed time (seconds) = 0.092 
+
+Total DRAM available = 15692.535 MB.
+DRAM currently available =  918.473 MB.
+Maximum ngspice program size =   29.781 MB.
+Current ngspice program size =   12.785 MB.
+
+Shared ngspice pages =   10.445 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.520 MB.
+

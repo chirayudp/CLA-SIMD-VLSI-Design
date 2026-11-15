@@ -1,0 +1,2 @@
+RESULT tb_simd8: vectors=262144 errors=0 PASS
+tb/tb_simd8.v:37: $finish called at 2621440000 (1ps)

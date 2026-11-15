@@ -1,0 +1,1 @@
+vlsz1 = sizing version 1 logs. sz1_m1, sz1_m2, sz1_xschem: M1/M2 results R-1..R-5, R-17..R-30 with the D-3/D-16 sizing (as of 11 Nov). sz1_m4_onerow: the first one-row layout (R-33..R-37). Superseded by the final sizing (STATE.md D-17).

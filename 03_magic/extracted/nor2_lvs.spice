@@ -1,0 +1,13 @@
+* NGSPICE file created from nor2.ext - technology: scmos
+
+.subckt nor2 vdd gnd a b y
+M1000 y b gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=0.729p pd=5.04u as=0.567p ps=3.42u
+M1001 y b a_17_44# vdd CMOSP w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=2.268p ps=6.12u
+M1002 gnd a y Gnd CMOSN w=0.45u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 a_17_44# a vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.458p ps=5.22u
+.ends
+

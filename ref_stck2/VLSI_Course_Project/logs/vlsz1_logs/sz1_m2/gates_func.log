@@ -1,0 +1,170 @@
+Note: No compatibility mode selected!
+Circuit: * gates_func.sp : truth tables of every gate type of the adder, all 16 combinations of a, b, c, d. 16 vectors, one every 1500 ps. written by run_cla.py.
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Warning: Interpolated raw file data!
+Initial Transient Solution
+--------------------------
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                            0
+c                                            0
+d                                            0
+y_inv                                      1.8
+y_nand2                                    1.8
+xnand.n1                             0.0396635
+xnor.m                                     1.8
+y_nor2                                     1.8
+xaoi21.m                                   1.8
+y_aoi21                                    1.8
+xaoi21.n1                            0.0396635
+xoai21.m                                   1.8
+y_oai21                                    1.8
+xoai21.n1                            0.0543147
+xaoi22.m                                   1.8
+y_aoi22                                    1.8
+xaoi22.n1                            0.0387755
+xaoi22.n2                            0.0387755
+xmaj.m1                                    1.8
+y_maj                                      1.8
+xmaj.m2                                    1.8
+xmaj.n1                              0.0255403
+xmaj.n2                              0.0387754
+ld0                                7.11605e-09
+ld1                                7.11605e-09
+ld2                                7.11605e-09
+ld3                                7.11605e-09
+ld4                                7.11605e-09
+ld5                                7.11605e-09
+ld6                                7.11605e-09
+vd#branch                                    0
+vc#branch                                    0
+vb#branch                                    0
+va#branch                                    0
+vdd#branch                        -1.55773e-10
+No. of Data Rows : 2400
+  Measurements for Transient Analysis
+v_inv_0             =  1.800000e+00
+v_nand2_0           =  1.800000e+00
+v_nor2_0            =  1.800000e+00
+v_aoi21_0           =  1.800000e+00
+v_oai21_0           =  1.800000e+00
+v_aoi22_0           =  1.800000e+00
+v_maj_0             =  1.800000e+00
+v_inv_1             =  -5.590752e-09
+v_nand2_1           =  1.800000e+00
+v_nor2_1            =  1.765299e-04
+v_aoi21_1           =  1.800000e+00
+v_oai21_1           =  1.799721e+00
+v_aoi22_1           =  1.800000e+00
+v_maj_1             =  1.799820e+00
+v_inv_2             =  1.800000e+00
+v_nand2_2           =  1.799826e+00
+v_nor2_2            =  1.667120e-08
+v_aoi21_2           =  1.799815e+00
+v_oai21_2           =  1.799875e+00
+v_aoi22_2           =  1.799864e+00
+v_maj_2             =  1.800000e+00
+v_inv_3             =  2.717234e-08
+v_nand2_3           =  1.946214e-08
+v_nor2_3            =  1.841717e-05
+v_aoi21_3           =  3.939708e-08
+v_oai21_3           =  1.800026e+00
+v_aoi22_3           =  4.320980e-04
+v_maj_3             =  4.753694e-04
+v_inv_4             =  1.800000e+00
+v_nand2_4           =  1.799932e+00
+v_nor2_4            =  1.800000e+00
+v_aoi21_4           =  2.110655e-04
+v_oai21_4           =  1.800000e+00
+v_aoi22_4           =  1.799905e+00
+v_maj_4             =  1.799579e+00
+v_inv_5             =  5.615919e-08
+v_nand2_5           =  1.800000e+00
+v_nor2_5            =  1.764675e-04
+v_aoi21_5           =  2.506652e-04
+v_oai21_5           =  2.111585e-04
+v_aoi22_5           =  1.799999e+00
+v_maj_5             =  2.255271e-06
+v_inv_6             =  1.800000e+00
+v_nand2_6           =  1.799826e+00
+v_nor2_6            =  1.667117e-08
+v_aoi21_6           =  1.137177e-04
+v_oai21_6           =  2.550357e-08
+v_aoi22_6           =  1.799818e+00
+v_maj_6             =  2.008116e-04
+v_inv_7             =  5.506789e-08
+v_nand2_7           =  6.902775e-07
+v_nor2_7            =  1.841569e-05
+v_aoi21_7           =  3.683040e-08
+v_oai21_7           =  3.275650e-05
+v_aoi22_7           =  4.717900e-04
+v_maj_7             =  3.669988e-06
+v_inv_8             =  1.800000e+00
+v_nand2_8           =  1.799932e+00
+v_nor2_8            =  1.800000e+00
+v_aoi21_8           =  1.799865e+00
+v_oai21_8           =  1.799852e+00
+v_aoi22_8           =  1.799764e+00
+v_maj_8             =  1.799847e+00
+v_inv_9             =  1.570933e-09
+v_nand2_9           =  1.800000e+00
+v_nor2_9            =  1.765308e-04
+v_aoi21_9           =  1.800000e+00
+v_oai21_9           =  1.799721e+00
+v_aoi22_9           =  1.799916e+00
+v_maj_9             =  1.799820e+00
+v_inv_10            =  1.800000e+00
+v_nand2_10          =  1.799826e+00
+v_nor2_10           =  1.667130e-08
+v_aoi21_10          =  1.799815e+00
+v_oai21_10          =  1.799875e+00
+v_aoi22_10          =  1.799765e+00
+v_maj_10            =  1.800000e+00
+v_inv_11            =  2.717234e-08
+v_nand2_11          =  1.946214e-08
+v_nor2_11           =  1.841717e-05
+v_aoi21_11          =  3.939708e-08
+v_oai21_11          =  1.800026e+00
+v_aoi22_11          =  4.773737e-04
+v_maj_11            =  4.753694e-04
+v_inv_12            =  1.800000e+00
+v_nand2_12          =  1.799932e+00
+v_nor2_12           =  1.799999e+00
+v_aoi21_12          =  2.110345e-04
+v_oai21_12          =  1.799999e+00
+v_aoi22_12          =  -2.970635e-05
+v_maj_12            =  1.799579e+00
+v_inv_13            =  5.643163e-08
+v_nand2_13          =  1.800000e+00
+v_nor2_13           =  1.764676e-04
+v_aoi21_13          =  2.506652e-04
+v_oai21_13          =  2.111587e-04
+v_aoi22_13          =  2.846413e-08
+v_maj_13            =  2.255328e-06
+v_inv_14            =  1.800000e+00
+v_nand2_14          =  1.799826e+00
+v_nor2_14           =  2.543264e-08
+v_aoi21_14          =  1.137139e-04
+v_oai21_14          =  5.059957e-08
+v_aoi22_14          =  4.819785e-08
+v_maj_14            =  2.007817e-04
+v_inv_15            =  6.313192e-08
+v_nand2_15          =  3.483741e-07
+v_nor2_15           =  1.841613e-05
+v_aoi21_15          =  1.869689e-08
+v_oai21_15          =  3.276856e-05
+v_aoi22_15          =  3.192844e-06
+v_maj_15            =  3.672323e-06
+Total analysis time (seconds) = 0.213
+Total elapsed time (seconds) = 0.231 
+Total DRAM available = 8022.441 MB.
+DRAM currently available = 7615.383 MB.
+Maximum ngspice program size =   30.105 MB.
+Current ngspice program size =   12.625 MB.
+Shared ngspice pages =   10.031 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.781 MB.
+GATES_FUNC samples=112 errors=0 (must be 0) negative_test_errors=112 (must be 112) PASS

@@ -1,0 +1,54 @@
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: * =============================================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd_s                                      1.8
+vdd_t                                      1.8
+a                                            0
+b                                            0
+xxor_static.xnor.m                         1.8
+xxor_static.tb                             1.8
+xxor_static.xaoi.m                    0.416012
+p_static                           1.77137e-08
+xxor_static.xaoi.n1                8.81053e-09
+ld_stat                                    1.8
+xxor_tg.ab                                 1.8
+xxor_tg.bb                                 1.8
+p_tg                               1.58684e-08
+ld_tg                                      1.8
+vb#branch                          2.56732e-11
+va#branch                                    0
+vdd_tg#branch                     -6.16245e-11
+vdd_static#branch                  -5.5717e-11
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1856
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+tplh_static         =  2.101372e-09 targ=  4.101372e-09 trig=  2.000000e-09
+tphl_static         =  1.175104e-09 targ=  5.175104e-09 trig=  4.000000e-09
+tplh_static = 2.101372e-09
+tphl_static = 1.175104e-09
+tpd_static = 1.638238e-09
+tplh_tg             =  2.053821e-09 targ=  4.053821e-09 trig=  2.000000e-09
+tphl_tg             =  1.034192e-09 targ=  5.034192e-09 trig=  4.000000e-09
+tplh_tg = 2.053821e-09
+tphl_tg = 1.034192e-09
+tpd_tg = 1.544007e-09
+pavg_static         =  4.390921e-05 from=  0.000000e+00 to=  8.002500e-09
+pavg_tg             =  2.896269e-05 from=  0.000000e+00 to=  8.002500e-09
+
+The file "07_figures/xor_comp_waveform.eps" may be printed on a postscript printer.
+ngspice-42 done

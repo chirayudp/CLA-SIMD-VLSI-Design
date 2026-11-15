@@ -1,0 +1,1766 @@
+ERROR: (external)  no graphics interface;
+ please check if X-server is running,
+ or ngspice is compiled properly (see INSTALL)
+
+Note: No compatibility mode selected!
+
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  2.331859e-10 targ=  3.233186e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  2.072312e-10 targ=  3.207231e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  4.05600e-11
+No. of Data Rows : 2139
+tcq                 =  1.919452e-10 targ=  3.191945e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.814137e-10 targ=  3.181414e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.22560e-10
+No. of Data Rows : 2139
+tcq                 =  1.745866e-10 targ=  3.174587e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.704769e-10 targ=  3.170477e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.25600e-11
+No. of Data Rows : 2139
+tcq                 =  1.680272e-10 targ=  3.168027e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2136
+tcq                 =  1.664030e-10 targ=  3.166403e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 2139
+tcq                 =  1.651904e-10 targ=  3.165190e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.642379e-10 targ=  3.164238e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.85600e-11
+No. of Data Rows : 2139
+tcq                 =  1.634746e-10 targ=  3.163475e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.628603e-10 targ=  3.162860e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.05600e-11
+No. of Data Rows : 2139
+tcq                 =  1.623643e-10 targ=  3.162364e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.619634e-10 targ=  3.161963e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.32560e-10
+No. of Data Rows : 2139
+tcq                 =  1.616411e-10 targ=  3.161641e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  4.13200e-09
+No. of Data Rows : 2139
+tcq                 =  1.613830e-10 targ=  3.161383e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.611762e-10 targ=  3.161176e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.50800e-09
+No. of Data Rows : 2139
+tcq                 =  1.610078e-10 targ=  3.161008e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.608662e-10 targ=  3.160866e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.22200e-09
+No. of Data Rows : 2139
+tcq                 =  1.607448e-10 targ=  3.160745e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.606403e-10 targ=  3.160640e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.84000e-09
+No. of Data Rows : 2139
+tcq                 =  1.605510e-10 targ=  3.160551e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.604745e-10 targ=  3.160475e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.96800e-09
+No. of Data Rows : 2139
+tcq                 =  1.604082e-10 targ=  3.160408e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.603493e-10 targ=  3.160349e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.16800e-09
+No. of Data Rows : 2139
+tcq                 =  1.602953e-10 targ=  3.160295e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.602447e-10 targ=  3.160245e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.601965e-10 targ=  3.160197e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.98560e-10
+No. of Data Rows : 2139
+tcq                 =  1.601500e-10 targ=  3.160150e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.601047e-10 targ=  3.160105e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.12400e-09
+No. of Data Rows : 2139
+tcq                 =  1.600605e-10 targ=  3.160061e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.600171e-10 targ=  3.160017e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  9.75600e-10
+No. of Data Rows : 2139
+tcq                 =  1.599745e-10 targ=  3.159975e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.599332e-10 targ=  3.159933e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  8.85600e-11
+No. of Data Rows : 2139
+tcq                 =  1.598932e-10 targ=  3.159893e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.11800e-09
+No. of Data Rows : 2139
+tcq                 =  1.598544e-10 targ=  3.159854e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.598167e-10 targ=  3.159817e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.97200e-09
+No. of Data Rows : 2139
+tcq                 =  1.597802e-10 targ=  3.159780e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.597450e-10 targ=  3.159745e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 2139
+tcq                 =  1.597111e-10 targ=  3.159711e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.97400e-09
+No. of Data Rows : 2139
+tcq                 =  1.596786e-10 targ=  3.159679e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.596475e-10 targ=  3.159648e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.98000e-09
+No. of Data Rows : 2139
+tcq                 =  1.596185e-10 targ=  3.159618e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.595916e-10 targ=  3.159592e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  6.48560e-10
+No. of Data Rows : 2139
+tcq                 =  1.595677e-10 targ=  3.159568e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.40800e-09
+No. of Data Rows : 2139
+tcq                 =  1.595473e-10 targ=  3.159547e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.42800e-09
+No. of Data Rows : 2139
+tcq                 =  1.595315e-10 targ=  3.159531e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.595215e-10 targ=  3.159521e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  7.16560e-10
+No. of Data Rows : 2139
+tcq                 =  1.595190e-10 targ=  3.159519e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.69000e-09
+No. of Data Rows : 2139
+tcq                 =  1.595262e-10 targ=  3.159526e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.595293e-10 targ=  3.159529e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 2139
+tcq                 =  1.595301e-10 targ=  3.159530e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Circuit: * fig_hold_sweep.sp : dff_hold.sp with pol=0 (0 captured, d rises after the edge, worst hold) for the tcq against th sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.44400e-09
+No. of Data Rows : 2139
+tcq                 =  1.595327e-10 targ=  3.159533e-09 trig=  3.000000e-09
+                                   Anonymous
+                                   unknown  Wed Nov 11 04:48:08  2026
+--------------------------------------------------------------------------------
+Index   off_ps          tcq_ps          
+--------------------------------------------------------------------------------
+0	3.600000e+01	2.331860e+02	
+1	3.800000e+01	2.072310e+02	
+2	4.000000e+01	1.919450e+02	
+3	4.200000e+01	1.814140e+02	
+4	4.400000e+01	1.745870e+02	
+5	4.600000e+01	1.704770e+02	
+6	4.800000e+01	1.680270e+02	
+7	5.000000e+01	1.664030e+02	
+8	5.200000e+01	1.651900e+02	
+9	5.400000e+01	1.642380e+02	
+10	5.600000e+01	1.634750e+02	
+11	5.800000e+01	1.628600e+02	
+12	6.000000e+01	1.623640e+02	
+13	6.200000e+01	1.619630e+02	
+14	6.400000e+01	1.616410e+02	
+15	6.600000e+01	1.613830e+02	
+16	6.800000e+01	1.611760e+02	
+17	7.000000e+01	1.610080e+02	
+18	7.200000e+01	1.608660e+02	
+19	7.400000e+01	1.607450e+02	
+20	7.600000e+01	1.606400e+02	
+21	7.800000e+01	1.605510e+02	
+22	8.000000e+01	1.604750e+02	
+23	8.200000e+01	1.604080e+02	
+24	8.400000e+01	1.603490e+02	
+25	8.600000e+01	1.602950e+02	
+26	8.800000e+01	1.602450e+02	
+27	9.000000e+01	1.601960e+02	
+28	9.200000e+01	1.601500e+02	
+29	9.400000e+01	1.601050e+02	
+30	9.600000e+01	1.600600e+02	
+31	9.800000e+01	1.600170e+02	
+32	1.000000e+02	1.599750e+02	
+33	1.020000e+02	1.599330e+02	
+34	1.040000e+02	1.598930e+02	
+35	1.060000e+02	1.598540e+02	
+36	1.080000e+02	1.598170e+02	
+37	1.100000e+02	1.597800e+02	
+38	1.120000e+02	1.597450e+02	
+39	1.140000e+02	1.597110e+02	
+40	1.160000e+02	1.596790e+02	
+41	1.180000e+02	1.596470e+02	
+42	1.200000e+02	1.596190e+02	
+43	1.220000e+02	1.595920e+02	
+44	1.240000e+02	1.595680e+02	
+45	1.260000e+02	1.595470e+02	
+46	1.280000e+02	1.595310e+02	
+47	1.300000e+02	1.595220e+02	
+48	1.320000e+02	1.595190e+02	
+49	1.340000e+02	1.595260e+02	
+50	1.360000e+02	1.595290e+02	
+51	1.380000e+02	1.595300e+02	
+52	1.400000e+02	1.595330e+02	
+
+The file "07_figures/m1/fig_M1_dff_hold.eps" may be printed on a postscript printer.
+ngspice-42 done

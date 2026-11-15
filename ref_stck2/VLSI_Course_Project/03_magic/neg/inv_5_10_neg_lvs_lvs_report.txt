@@ -1,0 +1,29 @@
+
+Subcircuit summary:
+Circuit 1: inv_5_10                        |Circuit 2: inv_5_10                        
+-------------------------------------------|-------------------------------------------
+CMOSN (1)                                  |CMOSN (1)                                  
+CMOSP (1)                                  |CMOSP (1)                                  
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+CMOSP1001 vs. CMOSPMP:
+ W circuit1: 9e-07   circuit2: 1.35e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: inv_5_10                        |Circuit 2: inv_5_10                        
+-------------------------------------------|-------------------------------------------
+y                                          |y                                          
+a                                          |a                                          
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes inv_5_10 and inv_5_10 are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: inv_5_10

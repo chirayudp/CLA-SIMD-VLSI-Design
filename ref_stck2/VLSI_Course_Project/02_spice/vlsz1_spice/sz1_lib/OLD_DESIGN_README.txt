@@ -1,0 +1,2 @@
+OLD DESIGN. Files in this folder (unless a file is newer than 11 Nov 2026 20:30 and STATE.md says the M2 rebuild is done) belong to the DROPPED one-gate-per-carry adder with series stacks up to 5. The valid design is STATE.md D-13/D-14 (tallest stack 2). Do not reuse these netlists, drawings, figures or numbers. The M2 chat overwrites them.
+Exception: dff.sp and common.sp are VALID (flip-flop, unchanged). Only cla.sp is old.

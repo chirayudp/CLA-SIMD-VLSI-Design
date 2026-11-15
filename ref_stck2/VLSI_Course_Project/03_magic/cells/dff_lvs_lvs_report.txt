@@ -1,0 +1,30 @@
+Flattening unmatched subcell inv_10_20 in circuit dff (0)(8 instances)
+Flattening unmatched subcell inv_5_10 in circuit dff (0)(2 instances)
+Flattening unmatched subcell tg_10_20 in circuit dff (0)(3 instances)
+Flattening unmatched subcell tg_5_10 in circuit dff (0)(2 instances)
+Class dff:  Merged 10 devices.
+Class dff:  Merged 10 devices.
+
+Subcircuit summary:
+Circuit 1: dff                             |Circuit 2: dff                             
+-------------------------------------------|-------------------------------------------
+CMOSN (10)                                 |CMOSN (10)                                 
+CMOSP (10)                                 |CMOSP (10)                                 
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: dff                             |Circuit 2: dff                             
+-------------------------------------------|-------------------------------------------
+q                                          |q                                          
+clk                                        |clk                                        
+d                                          |d                                          
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dff and dff are equivalent.
+Circuits match uniquely.

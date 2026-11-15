@@ -1,0 +1,37 @@
+Flattening unmatched subcell nand2 in circuit pg (0)(1 instance)
+Flattening unmatched subcell inv_5_10 in circuit pg (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg (0)(1 instance)
+Flattening unmatched subcell nor2 in circuit pg (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: pg                              |Circuit 2: pg                              
+-------------------------------------------|-------------------------------------------
+CMOSN (8)                                  |CMOSN (8)                                  
+CMOSP (8)                                  |CMOSP (8)                                  
+Number of devices: 16                      |Number of devices: 16                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+nand2xg/CMOSP1002 vs. CMOSPxg_MP1:
+ W circuit1: 9e-07   circuit2: 1.35e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: pg                              |Circuit 2: pg                              
+-------------------------------------------|-------------------------------------------
+tb                                         |tb                                         
+pb                                         |pb                                         
+gb                                         |gb                                         
+a                                          |a                                          
+b                                          |b                                          
+p                                          |p                                          
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pg and pg are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: pg

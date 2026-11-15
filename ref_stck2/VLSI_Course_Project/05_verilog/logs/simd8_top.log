@@ -1,0 +1,4 @@
+VCD info: dumpfile simd8_top.vcd opened for output.
+INFO tb_simd8_top: directed vectors=8 errors=0
+RESULT tb_simd8_top: vectors=262152 errors=0 PASS
+tb/tb_simd8_top.v:82: $finish called at 2621770000 (1ps)

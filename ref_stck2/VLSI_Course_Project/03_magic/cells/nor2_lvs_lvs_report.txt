@@ -1,0 +1,24 @@
+
+Subcircuit summary:
+Circuit 1: nor2                            |Circuit 2: nor2                            
+-------------------------------------------|-------------------------------------------
+CMOSN (2)                                  |CMOSN (2)                                  
+CMOSP (2)                                  |CMOSP (2)                                  
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: nor2                            |Circuit 2: nor2                            
+-------------------------------------------|-------------------------------------------
+gnd                                        |gnd                                        
+a                                          |a                                          
+b                                          |b                                          
+vdd                                        |vdd                                        
+y                                          |y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nor2 and nor2 are equivalent.
+Circuits match uniquely.

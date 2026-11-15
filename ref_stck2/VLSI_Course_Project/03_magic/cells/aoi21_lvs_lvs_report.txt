@@ -1,0 +1,25 @@
+
+Subcircuit summary:
+Circuit 1: aoi21                           |Circuit 2: aoi21                           
+-------------------------------------------|-------------------------------------------
+CMOSN (3)                                  |CMOSN (3)                                  
+CMOSP (3)                                  |CMOSP (3)                                  
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: aoi21                           |Circuit 2: aoi21                           
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+y                                          |y                                          
+gnd                                        |gnd                                        
+c                                          |c                                          
+a                                          |a                                          
+b                                          |b                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes aoi21 and aoi21 are equivalent.
+Circuits match uniquely.

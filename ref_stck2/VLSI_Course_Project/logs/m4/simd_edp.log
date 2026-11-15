@@ -1,0 +1,8 @@
+II.4c sch cla8: EDP = Pavg x tpd^2 = 1.372 mW x (856.9 ps)^2 = 1007.4 fJ*ns (worst tpd, II.3); with the II.4a delay 786.4 ps: 848.5 fJ*ns
+II.4c sch simd8 m0: EDP = Pavg x tpd^2 = 1.390 mW x (929.1 ps)^2 = 1199.9 fJ*ns (worst tpd, II.3); with the II.4a delay 808.7 ps: 909.1 fJ*ns
+II.4c sch simd8 m1: EDP = Pavg x tpd^2 = 1.208 mW x (486.5 ps)^2 = 285.9 fJ*ns (worst tpd, II.3)
+II.4c sch penalty SIMD mode 0 vs baseline: +19.1 % (worst tpd), +7.1 % (II.4a delay)
+II.4c post cla8: EDP = Pavg x tpd^2 = 1.353 mW x (1116.7 ps)^2 = 1687.2 fJ*ns (worst tpd, II.3); with the II.4a delay 1003.0 ps: 1361.1 fJ*ns
+II.4c post simd8 m0: EDP = Pavg x tpd^2 = 1.370 mW x (1198.8 ps)^2 = 1968.9 fJ*ns (worst tpd, II.3); with the II.4a delay 1029.3 ps: 1451.5 fJ*ns
+II.4c post simd8 m1: EDP = Pavg x tpd^2 = 1.186 mW x (602.8 ps)^2 = 431.0 fJ*ns (worst tpd, II.3)
+II.4c post penalty SIMD mode 0 vs baseline: +16.7 % (worst tpd), +6.6 % (II.4a delay)

@@ -1,0 +1,1380 @@
+timestamp 1794443359
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use dff xfb2 1 0 0 0 1 0
+use dff xfb0 1 0 1680 0 1 0
+use dff xfs2 1 0 0 0 1 123
+use dff xfs3 1 0 560 0 1 123
+use dff xfa1 1 0 1120 0 1 123
+use dff xfc0 1 0 1680 0 1 123
+use dff xfs1 1 0 2240 0 1 123
+use pg xpg2 1 0 0 0 1 255
+use sum xs2 1 0 288 0 1 255
+use pg xpg1 1 0 368 0 1 255
+use sum xs1 1 0 656 0 1 255
+use carry4 xc 1 0 736 0 1 255
+use sum xs3 1 0 2112 0 1 255
+use pg xpg3 1 0 1824 0 1 255
+use pg0 xpg0 1 0 2192 0 1 255
+use sum xs0 1 0 2336 0 1 255
+use dff xfc4 1 0 560 0 1 477
+use dff xfa2 1 0 0 0 1 477
+use dff xfa0 1 0 1680 0 1 477
+use dff xfb1 1 0 1120 0 1 477
+use dff xfs0 1 0 2240 0 1 477
+use dff xfa3 1 0 0 0 1 600
+use dff xfb3 1 0 0 0 1 723
+port "b0" 5 1823 11 1823 11 m2
+port "b2" 7 143 11 143 11 m2
+port "qs1" 12 2720 155 2720 155 m2
+port "c0" 9 1823 134 1823 134 m2
+port "a1" 2 1263 134 1263 134 m2
+port "qs3" 14 1040 155 1040 155 m2
+port "qs2" 13 480 155 480 155 m2
+port "qs0" 11 2720 509 2720 509 m2
+port "a0" 1 1823 488 1823 488 m2
+port "b1" 6 1263 488 1263 488 m2
+port "qc4" 15 1040 509 1040 509 m2
+port "a2" 3 143 488 143 488 m2
+port "a3" 4 143 611 143 611 m2
+port "b3" 8 143 734 143 734 m2
+port "clk" 10 16 32 16 32 m2
+port "gnd" 17 1400 3 1400 3 m1
+port "vdd" 16 1400 73 1400 73 m1
+node "b0" 0 85.8285 1823 11 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b2" 0 85.8285 143 11 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "qs1" 0 85.8285 2720 155 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "c0" 0 85.8285 1823 134 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a1" 0 85.8285 1263 134 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "qs3" 0 85.8285 1040 155 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "qs2" 0 85.8285 480 155 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "p0" 8 1042.07 2278 359 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 500 340 395 264 0 0 0 0 0 0
+node "pb0" 6 1327.91 2326 368 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 596 404 107 72 0 0 0 0 0 0
+node "p3" 8 1240.63 2054 368 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554 376 395 264 0 0 0 0 0 0
+node "s3" 50 2839.48 701 227 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 680 460 4471 2982 566 378 0 0 0 0
+node "pb3" 8 2112.84 2102 404 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 812 548 107 72 0 0 0 0 0 0
+node "c0b" 22 2311 1814 395 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 758 512 1691 1128 0 0 0 0 0 0
+node "c3b" 28 1623.16 1254 359 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 500 340 2699 1800 0 0 0 0 0 0
+node "c3" 25 2048.45 1430 377 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 650 440 2219 1480 0 0 0 0 0 0
+node "br0" 34 2583.72 1518 386 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 876 594 2219 1478 908 606 0 0 0 0
+node "cr" 39 3952.15 1550 431 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1224 826 2609 1738 620 414 0 0 0 0
+node "gb3" 31 1891.74 878 368 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554 376 2987 1992 0 0 0 0 0 0
+node "tb3" 36 3082.28 894 413 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 860 580 3227 2152 0 0 0 0 0 0
+node "tb1" 20 1498.05 502 359 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 536 364 1739 1160 0 0 0 0 0 0
+node "p1" 8 1238.3 598 368 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554 376 395 264 0 0 0 0 0 0
+node "ar1" 43 2511.89 382 395 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 647 438 3718 2480 512 342 0 0 0 0
+node "s2" 16 1840.28 141 227 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 680 460 625 418 566 378 0 0 0 0
+node "br2" 24 1587.65 30 368 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 539 366 1414 944 827 552 0 0 0 0
+node "gb2" 29 1986.84 38 377 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 608 412 2651 1768 0 0 0 0 0 0
+node "tb2" 28 2191.67 134 386 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 674 456 2507 1672 0 0 0 0 0 0
+node "p2" 10 1826.99 230 395 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 716 484 395 264 0 0 0 0 0 0
+node "pb2" 8 2112.84 278 404 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 812 548 107 72 0 0 0 0 0 0
+node "c2b" 20 2638.9 318 413 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 866 584 1451 968 0 0 0 0 0 0
+node "c2" 20 2712.11 334 422 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 890 600 1379 920 0 0 0 0 0 0
+node "gb1" 25 2997.75 406 431 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 932 628 1883 1256 0 0 0 0 0 0
+node "c1b" 20 3141.97 686 440 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1016 684 1235 824 0 0 0 0 0 0
+node "pb1" 10 2897.76 646 440 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1028 692 107 72 0 0 0 0 0 0
+node "s1" 58 3475.12 694 449 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 788 532 5131 3422 728 486 0 0 0 0
+node "c1" 25 3651.12 702 458 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1124 756 1667 1112 0 0 0 0 0 0
+node "qs0" 0 85.8285 2720 509 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a0" 0 85.8285 1823 488 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b1" 0 85.8285 1263 488 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s0" 11 1299.66 2374 368 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 545 370 145 98 647 432 0 0 0 0
+node "qc4" 0 85.8285 1040 509 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a2" 0 85.8285 143 488 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "ar0" 33 3419.78 1534 422 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1119 756 2153 1434 512 342 0 0 0 0
+node "br1" 43 2529.52 398 404 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 647 438 3724 2484 566 378 0 0 0 0
+node "c4" 13 1555.63 701 581 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 614 416 241 162 674 450 0 0 0 0
+node "ar2" 23 1501.74 14 359 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 512 348 1516 1012 701 468 0 0 0 0
+node "a3" 0 85.8285 143 611 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "ar3" 50 2742.3 478 704 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 647 438 4150 2768 935 624 0 0 0 0
+node "b3" 0 85.8285 143 734 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "clk" 271 12116.2 16 32 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3080 2100 25411 16920 2234 1482 0 0 0 0
+node "br3" 53 3192.12 478 827 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 755 510 4198 2800 1196 798 0 0 0 0
+node "gnd" 234 68505 1400 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 105390 35142 0 0 0 0 0 0 0 0 0 0
+node "vdd" 234 2995.07 1400 73 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 105390 35142 0 0 0 0 0 0 0 0 0 0
+node "w_0_38#" 63444 115305 0 38 nw 0 0 0 0 114800 5682 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_161#" 63444 115305 0 161 nw 0 0 0 0 114800 5682 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_293#" 63444 115305 0 293 nw 0 0 0 0 114800 5682 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_515#" 63444 115305 0 515 nw 0 0 0 0 114800 5682 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_638#" 63444 115305 0 638 nw 0 0 0 0 114800 5682 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_761#" 63444 115305 0 761 nw 0 0 0 0 114800 5682 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "w_0_293#" "pb1" 763.119
+cap "clk" "br2" 141.213
+cap "c3b" "gb3" 1032.46
+cap "c1" "tb2" 54.6102
+cap "vdd" "ar2" 201.947
+cap "s1" "c2" 54.6102
+cap "p2" "br2" 109.22
+cap "gb2" "p2" 109.22
+cap "tb2" "pb1" 109.22
+cap "c2" "w_0_293#" 763.119
+cap "br1" "ar0" 115.773
+cap "c0b" "p0" 54.6102
+cap "br0" "gb3" 54.6102
+cap "c1" "c1b" 54.6102
+cap "s3" "ar1" 80.0502
+cap "ar0" "ar1" 54.6102
+cap "c2b" "c4" 61.1631
+cap "c0b" "gb3" 54.6102
+cap "w_0_38#" "clk" 763.119
+cap "p0" "s0" 91.1802
+cap "pb2" "br2" 109.22
+cap "gb2" "tb1" 54.6102
+cap "tb2" "c2" 109.22
+cap "pb2" "gb2" 109.22
+cap "s1" "gnd" 9.7182
+cap "p3" "s3" 115.773
+cap "s1" "p1" 54.6102
+cap "s2" "w_0_293#" 395.874
+cap "ar3" "gb3" 54.6102
+cap "br1" "ar1" 1959.43
+cap "c1" "gb1" 54.6102
+cap "w_0_293#" "p1" 763.119
+cap "c1" "gb3" 54.6102
+cap "clk" "cr" 54.6102
+cap "gnd" "br3" 29.1546
+cap "tb3" "w_0_293#" 763.119
+cap "c2" "c1b" 54.6102
+cap "s2" "tb2" 115.773
+cap "br1" "br2" 54.6102
+cap "gb2" "br1" 54.6102
+cap "clk" "c4" 203.223
+cap "gb1" "pb1" 158.51
+cap "tb3" "br3" 54.6102
+cap "ar1" "br2" 54.6102
+cap "gb2" "ar1" 54.6102
+cap "ar2" "w_0_293#" 381.559
+cap "s1" "vdd" 197.774
+cap "tb3" "tb2" 54.6102
+cap "ar2" "w_0_515#" 411.869
+cap "vdd" "w_0_293#" 10918.3
+cap "gb2" "br2" 929.032
+cap "gb1" "c2" 663.58
+cap "vdd" "w_0_515#" 10918.3
+cap "p1" "c1b" 54.6102
+cap "tb2" "ar2" 115.773
+cap "vdd" "br3" 221.384
+cap "br0" "clk" 61.1631
+cap "c2b" "c1" 54.6102
+cap "cr" "ar0" 1234.29
+cap "s3" "cr" 388.127
+cap "tb3" "c1b" 54.6102
+cap "tb1" "c4" 80.0502
+cap "vdd" "tb2" 192.229
+cap "c3" "ar0" 54.6102
+cap "c3" "s3" 966.189
+cap "p3" "pb3" 109.22
+cap "c2b" "pb1" 109.22
+cap "c3b" "ar0" 54.6102
+cap "s3" "c3b" 159.21
+cap "w_0_38#" "br2" 381.559
+cap "br1" "cr" 115.773
+cap "ar3" "clk" 1216.8
+cap "clk" "w_0_161#" 1938.11
+cap "vdd" "c1b" 192.229
+cap "c4" "br1" 61.1631
+cap "cr" "ar1" 54.6102
+cap "tb3" "gb1" 54.6102
+cap "c1" "clk" 61.1631
+cap "tb3" "gb3" 54.6102
+cap "c4" "ar1" 61.1631
+cap "c2b" "c2" 1112.98
+cap "c3" "ar1" 61.1631
+cap "br0" "ar0" 109.22
+cap "p3" "cr" 61.1631
+cap "br0" "s3" 991.842
+cap "gb1" "ar2" 115.773
+cap "ar3" "w_0_638#" 411.869
+cap "c3b" "ar1" 61.1631
+cap "s1" "w_0_293#" 397.554
+cap "vdd" "p0" 192.229
+cap "c0b" "ar0" 54.6102
+cap "gb2" "c4" 86.6031
+cap "p3" "c3" 231.1
+cap "c0b" "s3" 141.213
+cap "vdd" "gb1" 192.229
+cap "s1" "br3" 86.6031
+cap "vdd" "gb3" 192.229
+cap "p3" "c3b" 205.66
+cap "c2b" "s2" 1101.21
+cap "ar3" "ar0" 61.1631
+cap "s1" "tb2" 54.6102
+cap "w_0_293#" "br3" 381.559
+cap "w_0_515#" "br3" 30.31
+cap "br0" "ar1" 185.183
+cap "c1" "tb1" 54.6102
+cap "w_0_161#" "s3" 381.559
+cap "w_0_761#" "vdd" 10918.3
+cap "tb2" "w_0_293#" 763.119
+cap "br0" "p3" 61.1631
+cap "c3" "pb3" 109.22
+cap "p2" "c2" 54.6102
+cap "tb1" "pb1" 109.22
+cap "s1" "c1b" 1017.36
+cap "c3b" "pb3" 109.22
+cap "s2" "clk" 345.58
+cap "c2b" "ar2" 115.773
+cap "c1" "br1" 109.22
+cap "w_0_293#" "c1b" 763.119
+cap "clk" "gnd" 48.591
+cap "w_0_161#" "ar1" 381.559
+cap "c2b" "vdd" 192.229
+cap "c1" "ar1" 109.22
+cap "tb1" "c2" 54.6102
+cap "p2" "s2" 141.213
+cap "tb3" "clk" 61.1631
+cap "pb1" "br1" 109.22
+cap "s1" "p0" 61.1631
+cap "c3" "cr" 54.6102
+cap "w_0_161#" "br2" 30.31
+cap "br0" "pb3" 109.22
+cap "s1" "gb1" 54.6102
+cap "tb2" "c1b" 54.6102
+cap "br0" "w_0_38#" 381.559
+cap "gb2" "c1" 54.6102
+cap "pb1" "ar1" 109.22
+cap "w_0_293#" "p0" 763.119
+cap "c3b" "cr" 54.6102
+cap "c0b" "pb3" 158.51
+cap "clk" "ar2" 141.213
+cap "gb1" "w_0_293#" 763.119
+cap "c3" "c3b" 54.6102
+cap "w_0_293#" "gb3" 763.119
+cap "c2" "br1" 54.6102
+cap "gb2" "pb1" 109.22
+cap "clk" "vdd" 1394.2
+cap "br3" "gb3" 232.612
+cap "tb1" "p1" 311.15
+cap "p2" "ar2" 109.22
+cap "s3" "gnd" 9.7182
+cap "gnd" "ar0" 9.7182
+cap "br0" "cr" 115.773
+cap "c2" "ar1" 54.6102
+cap "gb1" "tb2" 54.6102
+cap "tb3" "tb1" 54.6102
+cap "p2" "vdd" 192.229
+cap "tb2" "gb3" 54.6102
+cap "c0b" "cr" 61.1631
+cap "tb3" "ar0" 739.9
+cap "br0" "c3" 1146.09
+cap "w_0_761#" "br3" 411.869
+cap "c2" "br2" 54.6102
+cap "gb2" "c2" 109.22
+cap "vdd" "w_0_638#" 10918.3
+cap "br0" "c3b" 54.6102
+cap "br1" "gnd" 9.7182
+cap "c0b" "c3" 54.6102
+cap "c2b" "s1" 54.6102
+cap "pb2" "ar2" 109.22
+cap "ar3" "cr" 61.1631
+cap "cr" "s0" 232.612
+cap "gb1" "c1b" 599.98
+cap "gnd" "ar1" 9.7182
+cap "c0b" "c3b" 54.6102
+cap "c1b" "gb3" 54.6102
+cap "w_0_161#" "cr" 381.559
+cap "c2b" "w_0_293#" 763.119
+cap "vdd" "tb1" 192.229
+cap "pb2" "vdd" 192.229
+cap "tb3" "br1" 1260.57
+cap "ar3" "c3" 54.6102
+cap "vdd" "s3" 196.403
+cap "vdd" "ar0" 298.062
+cap "s2" "br2" 115.773
+cap "gb2" "s2" 115.773
+cap "c1" "c4" 61.1631
+cap "tb3" "ar1" 54.6102
+cap "gnd" "br2" 19.4364
+cap "ar3" "c3b" 54.6102
+cap "gb2" "p1" 201.93
+cap "ar2" "br1" 115.773
+cap "br0" "c0b" 716.05
+cap "c1" "c3b" 159.21
+cap "c2b" "tb2" 109.22
+cap "s1" "clk" 61.1631
+cap "gb2" "tb3" 54.6102
+cap "ar2" "ar1" 115.773
+cap "gb1" "gb3" 54.6102
+cap "vdd" "br1" 201.947
+cap "clk" "w_0_293#" 30.31
+cap "ar3" "br0" 54.6102
+cap "vdd" "ar1" 201.947
+cap "clk" "w_0_515#" 1938.11
+cap "br0" "w_0_161#" 30.31
+cap "ar2" "br2" 824.913
+cap "gb2" "ar2" 115.773
+cap "ar3" "c0b" 80.0502
+cap "c2b" "c1b" 54.6102
+cap "clk" "br3" 1155.63
+cap "c0b" "s0" 178.002
+cap "p2" "w_0_293#" 763.119
+cap "c2" "c4" 61.1631
+cap "vdd" "p3" 192.229
+cap "vdd" "br2" 211.666
+cap "gb2" "vdd" 192.229
+cap "s1" "tb1" 54.6102
+cap "w_0_638#" "br3" 30.31
+cap "s1" "ar0" 61.1631
+cap "p2" "tb2" 311.15
+cap "c2b" "gb1" 54.6102
+cap "tb1" "w_0_293#" 763.119
+cap "pb2" "w_0_293#" 763.119
+cap "gnd" "cr" 9.7182
+cap "w_0_293#" "s3" 395.874
+cap "w_0_293#" "ar0" 763.119
+cap "c4" "gnd" 9.7182
+cap "vdd" "pb3" 192.229
+cap "tb3" "cr" 54.6102
+cap "w_0_515#" "ar0" 411.869
+cap "w_0_38#" "vdd" 10918.3
+cap "br3" "ar0" 54.6102
+cap "s1" "br1" 115.773
+cap "tb3" "c3" 54.6102
+cap "tb1" "tb2" 54.6102
+cap "pb2" "tb2" 109.22
+cap "s1" "ar1" 54.6102
+cap "w_0_293#" "br1" 381.559
+cap "tb3" "c3b" 54.6102
+cap "br1" "w_0_515#" 411.869
+cap "w_0_293#" "ar1" 411.869
+cap "clk" "gb3" 61.1631
+cap "vdd" "cr" 298.062
+cap "br0" "gnd" 19.4364
+cap "gb2" "s1" 54.6102
+cap "tb1" "c1b" 54.6102
+cap "pb0" "vdd" 192.229
+cap "vdd" "c4" 201.947
+cap "c1" "c2" 54.6102
+cap "tb2" "br1" 54.6102
+cap "vdd" "c3" 192.229
+cap "p3" "w_0_293#" 763.119
+cap "w_0_293#" "br2" 411.869
+cap "gb2" "w_0_293#" 763.119
+cap "w_0_761#" "clk" 411.869
+cap "br0" "tb3" 54.6102
+cap "tb2" "ar1" 981.58
+cap "vdd" "c3b" 192.229
+cap "c2" "pb1" 109.22
+cap "c0b" "tb3" 54.6102
+cap "gnd" "s0" 9.7182
+cap "ar3" "gnd" 19.4364
+cap "s2" "w_0_161#" 381.559
+cap "br1" "c1b" 109.22
+cap "gb2" "tb2" 1299.58
+cap "tb2" "br2" 54.6102
+cap "gb1" "tb1" 54.6102
+cap "ar3" "tb3" 86.6031
+cap "tb1" "gb3" 371.02
+cap "c1" "p1" 54.6102
+cap "ar1" "c1b" 109.22
+cap "w_0_293#" "pb3" 763.119
+cap "br0" "vdd" 302.235
+cap "ar0" "gb3" 54.6102
+cap "c1" "tb3" 54.6102
+cap "c0b" "vdd" 192.229
+cap "gb2" "c1b" 54.6102
+cap "p1" "pb1" 109.22
+cap "c2b" "p2" 54.6102
+cap "gb1" "br1" 362.39
+cap "s1" "cr" 61.1631
+cap "vdd" "s0" 201.947
+cap "ar3" "vdd" 211.666
+cap "s1" "c4" 61.1631
+cap "gb1" "ar1" 109.22
+cap "s2" "c2" 253.17
+cap "w_0_293#" "cr" 793.429
+cap "vdd" "w_0_161#" 10918.3
+cap "ar1" "gb3" 61.1631
+cap "c1" "vdd" 192.229
+cap "pb0" "w_0_293#" 763.119
+cap "c4" "w_0_293#" 381.559
+cap "c3" "w_0_293#" 763.119
+cap "cr" "br3" 80.0502
+cap "c2b" "tb1" 54.6102
+cap "gb1" "br2" 54.6102
+cap "gb2" "gb1" 54.6102
+cap "c4" "w_0_515#" 411.869
+cap "gb2" "gb3" 116.62
+cap "w_0_293#" "c3b" 763.119
+cap "c3" "br3" 54.6102
+cap "vdd" "pb1" 192.229
+cap "tb2" "c4" 61.1631
+cap "c3b" "br3" 54.6102
+cap "s2" "gnd" 9.7182
+cap "clk" "w_0_638#" 411.869
+cap "c2" "ar2" 115.773
+cap "c2b" "br1" 689.02
+cap "br0" "w_0_293#" 777.434
+cap "vdd" "c2" 192.229
+cap "c2b" "ar1" 54.6102
+cap "clk" "s3" 2449.89
+cap "clk" "ar0" 157.113
+cap "c4" "c1b" 61.1631
+cap "br0" "br3" 54.6102
+cap "c0b" "w_0_293#" 763.119
+cap "ar3" "s1" 61.1631
+cap "s1" "s0" 601.457
+cap "s2" "ar2" 115.773
+cap "pb2" "p2" 158.51
+cap "c2b" "br2" 54.6102
+cap "ar2" "gnd" 9.7182
+cap "c0b" "br3" 54.6102
+cap "c2b" "gb2" 109.22
+cap "s1" "w_0_161#" 381.559
+cap "w_0_293#" "s0" 381.559
+cap "ar3" "w_0_293#" 381.559
+cap "p0" "cr" 54.6102
+cap "c1" "s1" 1332.44
+cap "s2" "vdd" 196.403
+cap "vdd" "gnd" 412.38
+cap "ar3" "w_0_515#" 30.31
+cap "clk" "br1" 202.376
+cap "s0" "w_0_515#" 411.869
+cap "pb0" "p0" 158.51
+cap "c1" "w_0_293#" 763.119
+cap "vdd" "p1" 192.229
+cap "gb1" "c4" 61.1631
+cap "cr" "gb3" 54.6102
+cap "clk" "ar1" 115.773
+cap "tb3" "vdd" 192.229
+cap "c3" "gb3" 752.62
+subcap "clk" -10949.4
+subcap "w_0_38#" -111682
+cap "xfb2/clk" "xfb2/xck1/vdd" -280.608
+cap "xfb2/clk" "xfb2/cb" 26.095
+cap "clk" "xfb2/m2" 70.4143
+cap "clk" "xfb2/xi1/y" 136.967
+cap "xfb2/s1f" "xfb2/xt3_2/vdd" -2.025
+cap "xfb2/xt3_2/b" "xfb2/q" 54.6102
+cap "xfb2/s1f" "xfb2/q" 76.0122
+cap "xfb2/q" "xfb2/xt3_2/vdd" -180.802
+cap "xfb2/xt3_2/b" "xfb2/xt3_2/vdd" -20.8992
+cap "xfb2/xi4/y" "xfb2/q" 7.83
+cap "xfb0/cb" "xfb0/clk" 26.095
+cap "xfb0/clk" "xfb0/xck1/vdd" -280.608
+cap "xfb0/q" "xfb0/s1f" 76.0122
+cap "xfb0/xt4/vdd" "xfb0/q" -180.802
+cap "xfb0/xt4/vdd" "xfb0/xt4/b" -20.8992
+cap "xfb0/q" "xfb0/xt4/b" 54.6102
+cap "xfb0/xt4/vdd" "xfb0/s1f" -2.025
+subcap "w_0_161#" -111858
+cap "xfs2/clk" "xfs2/cb" 26.095
+cap "xfs2/clk" "xfs2/xck1/vdd" -280.608
+cap "xfs2/xck1_3/vdd" "xfs2/d" -147.724
+cap "xfs2/xck1_3/y" "xfs2/d" 67.9495
+cap "xfs2/d" "xfs2/ci" 52.2792
+cap "xfs2/xt3_2/b" "br2" 61.1631
+cap "xfs2/xt3_2/vdd" "br2" -2.0342
+cap "br2" "xfs2/s1f" 61.1631
+cap "br2" "xfs2/xt3_2/gnd" 9.5421
+cap "xfs3/clk" "xfs2/xi4/vdd" -280.608
+cap "xfs3/clk" "xfs3/cb" 26.095
+cap "xfs3/xt1/vdd" "xfs3/d" -147.724
+cap "xfs3/xt1/cn" "xfs3/d" 67.9495
+cap "xfs3/ci" "xfs3/d" 52.2792
+cap "xfa1/cb" "xfa1/clk" 26.095
+cap "xfs3/xi3_2/gnd" "clk" 9.2536
+cap "xfs3/xi3_2/vdd" "clk" 3.775
+cap "xfa1/clk" "xfs3/xi3_2/vdd" -280.608
+cap "xfa1/xi3_2/a" "xfa1/q" 54.6102
+cap "xfa1/q" "xfa1/xi4/y" 76.0122
+cap "xfa1/xi3_2/a" "xfa1/xi4/vdd" -20.8992
+cap "xfa1/xi4/vdd" "xfa1/xi4/y" -2.025
+cap "xfa1/xi4/vdd" "xfa1/q" -180.802
+cap "xfa1/vdd" "xfc0/clk" -280.608
+cap "xfc0/cb" "xfc0/clk" 26.095
+cap "xfc0/xt4/b" "xfc0/xt4/vdd" -20.8992
+cap "xfc0/s1f" "xfc0/xt4/vdd" -2.025
+cap "xfc0/xt4/gnd" "br0" 9.5421
+cap "xfc0/xt4/b" "br0" 61.1631
+cap "br0" "xfc0/xt4/vdd" -2.0342
+cap "xfc0/s1f" "br0" 61.1631
+cap "xfc0/q" "xfc0/xt4/vdd" -180.802
+cap "xfc0/xt4/b" "xfc0/q" 54.6102
+cap "xfc0/s1f" "xfc0/q" 76.0122
+cap "xfs1/cb" "xfs1/clk" 26.095
+cap "xfs1/clk" "xfc0/xi3_2/vdd" -280.608
+cap "xfs1/d" "xfs1/xck1_2/y" 67.9495
+cap "xfs1/d" "xfs1/ci" 52.2792
+cap "xfs1/xck1_2/vdd" "xfs1/d" -147.724
+subcap "w_0_293#" -114686
+cap "xpg2/b" "xpg2/gb" -22.968
+cap "xpg2/b" "w_0_293#" -76.3119
+cap "xpg2/gb" "w_0_293#" -76.3119
+cap "w_0_293#" "xpg2/a" -76.3119
+subcap "s2" -1439.25
+cap "w_0_293#" "xpg2/tb" -76.3119
+cap "xpg2/pb" "w_0_293#" -39.7719
+cap "xfs2/m2" "clk" 70.4143
+cap "xpg2/p" "xpg2/pb" 33.93
+cap "xpg2/p" "w_0_293#" -76.3119
+cap "xs2/s" "xs2/p" 0.376
+cap "xs2/xx/a_6_44#" "xs2/cb" 0.53
+cap "s2" "xs2/xx/vdd" 0.45
+cap "xs2/cb" "xs2/s" 2.61
+cap "w_0_293#" "s2" -0.409
+cap "w_0_293#" "xs2/c" -33.9363
+cap "xpg1/a" "w_0_293#" -76.3119
+cap "xs2/xx/a_6_44#" "xs2/c" 0.376
+cap "clk" "xfs2/m2" 136.967
+cap "xs2/pb" "xs2/xx/vdd" 0.53
+cap "xs2/c" "xs2/s" 66.3173
+cap "s2" "xs2/s" 3.61
+cap "w_0_293#" "xs2/pb" -12.7485
+cap "w_0_293#" "xs2/s" -32.7051
+cap "s2" "xs2/xx/a_17_10#" 4.5
+cap "xs2/xx/a_6_44#" "xs2/pb" 0.376
+cap "xs2/xx/a_6_44#" "xs2/s" 1.214
+cap "w_0_293#" "xs2/p" -12.7485
+cap "xs2/cb" "xs2/xx/vdd" 0.376
+cap "s2" "xs2/cb" 5.685
+cap "w_0_293#" "xs2/cb" -12.7485
+cap "xs2/xx/a_6_44#" "xs2/p" 0.53
+cap "w_0_293#" "xpg1/b" -76.3119
+cap "xpg1/xt/y" "br2" 9.6013
+cap "xpg1/gb" "xpg1/b" -22.968
+cap "xpg1/xt/vdd" "br2" 0.628
+cap "w_0_293#" "xpg1/gb" -76.3119
+cap "w_0_293#" "br2" -0.505
+cap "w_0_293#" "xpg1/tb" -76.3119
+cap "xpg1/p" "w_0_293#" -76.3119
+cap "xpg1/p" "xpg1/pb" 33.93
+cap "xs1/pb" "xs1/xx/a_6_44#" 0.376
+cap "w_0_293#" "xs1/pb" -12.7485
+cap "xs1/cb" "xs1/xx/vdd" 0.376
+cap "xs1/cb" "xs1/xx/a_6_44#" -0.752
+cap "xs1/cb" "w_0_293#" -16.7373
+cap "xs1/cb" "xs1/s" 0.621429
+cap "w_0_293#" "xpg1/pb" -39.7719
+cap "xs1/xx/vdd" "xs1/pb" 0.53
+subcap "s3" -2407.32
+cap "xs1/p" "xs1/xx/a_6_44#" 0.53
+cap "xs1/p" "w_0_293#" -12.7485
+cap "w_0_293#" "xc/c4" -39.7719
+cap "xs1/s" "xs1/cb" 2.61
+cap "xs1/s" "xs1/c" 66.3173
+cap "w_0_293#" "xc/c2" -76.3119
+cap "xs1/p" "xs1/s" 0.376
+cap "xs1/s" "xs1/xx/a_6_44#" 1.214
+cap "w_0_293#" "xs1/s" -32.7051
+cap "xc/c2" "xc/c2b" 1.305
+cap "xs1/xx/a_6_44#" "xs1/cb" 0.53
+cap "w_0_293#" "xs1/cb" -6.4512
+cap "xs1/c" "xs1/xx/a_6_44#" 0.376
+cap "xc/c4" "xc/c4b" 33.93
+cap "w_0_293#" "xs1/c" -33.9363
+cap "w_0_293#" "xc/gb3" -33.9363
+cap "xc/c2b" "xc/c2" 1.305
+cap "w_0_293#" "xc/c2b" -39.7719
+cap "clk" "xfs3/m2" 126.064
+cap "xc/xg32/vdd" "xc/gb3" 0.53
+cap "xc/xg32/y" "xc/gb3" 63.5533
+cap "xc/tb2" "w_0_293#" -76.3119
+cap "xfs3/m2" "clk" 81.3171
+cap "xc/gb2" "w_0_293#" -76.3119
+cap "xc/tb3" "w_0_293#" -76.3119
+cap "xc/tb1" "w_0_293#" -76.3119
+cap "w_0_293#" "xc/gb1" -76.3119
+cap "xc/c1b" "w_0_293#" -27.1773
+cap "xc/xo2_2/a_17_10#" "clk" 12.9228
+cap "clk" "xc/xo2_2/y" 6.2601
+cap "clk" "xc/xo2_2/vdd" 0.989
+cap "xc/c1b" "w_0_293#" -33.4746
+cap "clk" "w_0_293#" -2.598
+cap "xc/c1" "w_0_293#" -76.3119
+cap "xc/c1" "xc/c3b" -22.968
+cap "xc/c3b" "w_0_293#" -76.3119
+cap "clk" "xfa1/m2" 42.0214
+cap "xfa1/m2" "clk" 139.693
+cap "xc/c3" "w_0_293#" -76.3119
+cap "xfa1/m2" "clk" 25.6671
+cap "w_0_293#" "xc/a0" -76.3119
+cap "w_0_293#" "xc/b0" -76.3119
+cap "w_0_293#" "xc/c0" -76.3119
+cap "xc/xm/a_49_44#" "ar1" 7.9925
+cap "ar1" "w_0_293#" -3.969
+cap "ar1" "xc/xm/a_49_10#" 17.0666
+cap "xc/xi0/a" "xc/c0b" 33.93
+cap "xpg3/a" "w_0_293#" -76.3119
+cap "xpg3/b" "w_0_293#" -76.3119
+cap "xpg3/b" "xpg3/gb" -22.968
+cap "w_0_293#" "xc/c0b" -39.7719
+cap "w_0_293#" "xpg3/gb" -76.3119
+cap "w_0_293#" "xpg3/tb" -76.3119
+cap "xfc0/m2" "clk" 97.6714
+cap "xfc0/m2" "clk" 109.71
+cap "w_0_293#" "xpg3/p" -76.3119
+cap "xs3/p" "xs3/s" 0.376
+cap "xs3/c" "xs3/s" 66.3173
+cap "xs3/xx/a_6_44#" "xs3/cb" 0.53
+cap "xs3/p" "w_0_293#" -12.7485
+cap "xs3/cb" "xs3/xx/vdd" 0.376
+cap "xpg3/pb" "w_0_293#" -39.7719
+cap "w_0_293#" "xs3/c" -33.9363
+cap "xs3/xx/a_49_10#" "s3" 5.39
+cap "xs3/xx/a_6_44#" "xs3/pb" 0.376
+cap "br0" "xs3/s" 12.5085
+cap "xs3/xx/a_6_44#" "xs3/s" 1.214
+cap "xs3/pb" "xs3/xx/vdd" 0.53
+cap "cr" "xs3/s" 8.1
+cap "w_0_293#" "br0" -0.505
+cap "xs3/s" "xs3/cb" 2.61
+cap "xs3/p" "xs3/xx/a_6_44#" 0.53
+cap "xpg3/pb" "xpg3/xi/a" 33.93
+cap "w_0_293#" "cr" -3.032
+cap "xs3/xx/a_6_44#" "xs3/c" 0.376
+cap "w_0_293#" "xs3/cb" -12.7485
+cap "xs3/s" "s3" 3.0037
+cap "w_0_293#" "s3" -1.227
+cap "cr" "xs3/xx/a_49_10#" 9.89
+cap "xs3/xx/a_6_44#" "br0" 0.45
+cap "w_0_293#" "xs3/pb" -12.7485
+cap "w_0_293#" "xs3/s" -32.7051
+cap "xs3/c" "s3" 5.05
+cap "w_0_293#" "xpg0/a" -76.3119
+cap "w_0_293#" "xpg0/p" -76.3119
+cap "w_0_293#" "xpg0/b" -76.3119
+cap "xs0/cb" "xs0/s" 2.61
+cap "w_0_293#" "xpg0/pb" -39.7719
+cap "xs0/xx/vdd" "xs0/pb" 0.53
+cap "w_0_293#" "xs0/c" -33.9363
+cap "w_0_293#" "s1" -0.553
+cap "xs0/xx/a_6_44#" "xs0/c" 0.376
+cap "xs0/cb" "xs0/xx/vdd" 0.376
+cap "xs0/s" "xs0/c" 66.3173
+cap "xs0/xx/a_6_44#" "s1" 0.539
+cap "w_0_293#" "xs0/pb" -12.7485
+cap "xs0/s" "s1" 38.4933
+cap "xs0/xx/a_6_44#" "xs0/pb" 0.376
+cap "xpg0/p" "xpg0/pb" 33.93
+cap "xs0/cb" "w_0_293#" -12.7485
+cap "w_0_293#" "xs0/s" -32.7051
+cap "xs0/cb" "xs0/xx/a_6_44#" 0.53
+cap "xs0/xx/a_6_44#" "xs0/s" 1.214
+cap "xs0/xx/a_6_44#" "xs0/p" 0.53
+cap "xs0/p" "w_0_293#" -12.7485
+cap "xs0/p" "xs0/xx/y" 0.376
+subcap "br2" -1084.12
+subcap "gb2" -1612.64
+subcap "ar2" -1086.21
+subcap "w_0_293#" -112300
+cap "xpg2/gb" "xpg2/b" -34.974
+cap "xpg2/gb" "xpg2/a" -7.10543e-15
+cap "xpg2/xg/vdd" "xpg2/a" -104.49
+cap "xpg2/a" "xpg2/xg/a" 1.378
+cap "xpg2/xg/vdd" "xpg2/b" -212.584
+cap "xpg2/a" "xpg2/b" -1.13687e-13
+cap "xpg2/gb" "xpg2/xg/vdd" -334.461
+subcap "tb2" -1539.69
+cap "xpg2/vdd" "xpg2/tb" -334.461
+subcap "p2" -1150.78
+cap "xpg2/p" "xpg2/xp/vdd" -207.132
+cap "xpg2/tb" "xpg2/p" 94.8042
+cap "pb2" "xpg2/p" 21.402
+cap "xpg2/p" "xpg2/b" 21.402
+cap "pb2" "xpg2/xi/y" 37.9653
+cap "xpg2/tb" "xpg2/xp/vdd" -20.8992
+cap "pb2" "xpg2/xp/vdd" -51.1353
+cap "xpg2/p" "xpg2/xp/a_6_44#" 60.9634
+cap "xs2/xx/a_6_44#" "pb2" 69.1933
+cap "xpg2/xi/vdd" "p2" -208.056
+cap "xs2/xx/b" "c2b" 12.422
+cap "xpg1/a" "xpg2/xi/vdd" -104.49
+cap "xs2/xx/b" "s2" 5.7
+cap "xpg2/xi/vdd" "c2b" -202.04
+cap "xs2/xx/a_6_44#" "xs2/s" 87.7024
+cap "xpg2/xi/vdd" "s2" -0.571
+cap "xpg2/xi/vdd" "c2" -208.056
+cap "xs2/xx/a" "pb2" 12.422
+cap "xs2/s" "p2" 6.016
+cap "xpg2/xi/vdd" "pb2" -199.576
+cap "xs2/s" "c2" 8.48
+cap "xs2/s" "xpg2/xi/vdd" -207.132
+cap "xs2/xx/a_6_44#" "p2" 71.6573
+cap "xpg1/xg/a" "xpg1/a" 1.378
+cap "xs2/xx/a_6_44#" "c2b" 71.6573
+cap "xs2/xx/a_6_44#" "c2" 69.1933
+cap "xs2/xx/a_6_44#" "s2" 2.5537
+cap "c2" "xs2/xx/d" 12.422
+cap "xs2/xx/c" "p2" 12.422
+cap "xpg1/b" "xpg1/xg/vdd" -212.584
+cap "xpg1/xg/vdd" "xpg1/gb" -334.461
+cap "xpg1/b" "br2" 61.1631
+cap "br2" "xpg1/xg/vdd" -3.7984
+cap "br2" "xpg1/a" 61.1631
+cap "xpg1/b" "xpg1/gb" -34.974
+subcap "tb1" -1122.27
+cap "xpg1/vdd" "xpg1/tb" -334.461
+subcap "p1" -818.777
+cap "xpg1/xp/vdd" "c1b" -116.71
+cap "xs1/xx/a_6_44#" "c1b" 13.7631
+cap "pb1" "xpg1/xp/vdd" -199.576
+cap "xpg1/xp/vdd" "xpg1/p" -207.132
+cap "xs1/xx/a_6_44#" "pb1" 69.1933
+cap "pb1" "xpg1/p" 21.402
+cap "xpg1/xi/y" "pb1" 37.9653
+cap "xpg1/tb" "xpg1/p" 94.8042
+cap "xpg1/xp/a_6_44#" "xpg1/p" 60.9634
+cap "xpg1/b" "xpg1/p" 21.402
+cap "pb1" "xpg1/xp/vdd" -51.1353
+cap "c1b" "xs1/xx/b" 1.108
+cap "xpg1/xp/vdd" "xpg1/tb" -20.8992
+cap "pb1" "xs1/xx/a" 12.422
+cap "xs1/xx/c" "p1" 12.422
+cap "p1" "xs1/xx/a_6_44#" 71.6573
+cap "xs1/vdd" "c4" -51.1353
+cap "c1" "xs1/xx/d" 12.422
+cap "xc/c4b" "c4" 76.0122
+cap "xs1/vdd" "xs1/s" -207.132
+cap "c2b" "xc/c2" 1.305
+cap "c1" "xs1/vdd" -208.056
+cap "c1b" "xs1/xx/b" 7.912
+cap "c1b" "xs1/xx/a_6_44#" -4.8418
+cap "xc/c4b" "xc/xi4/y" -2.331
+cap "p1" "xs1/vdd" -208.056
+cap "xc/xi4/y" "c4" 37.9653
+cap "c1" "xs1/s" 8.48
+cap "xc/c2" "xs1/vdd" -212.584
+cap "c1b" "xs1/vdd" -206.29
+cap "p1" "xs1/s" 6.016
+cap "xs1/s" "xs1/xx/a_6_44#" 87.7024
+cap "c1" "xs1/xx/a_6_44#" 69.1933
+subcap "gb3" -1458.82
+cap "xc/c2" "c2b" 55.9152
+cap "gb3" "xc/xg32/y" 3.384
+cap "xc/t32" "xc/xi2/vdd" -20.8992
+cap "xc/xa4/y" "xc/xi2/y" -2.331
+cap "xc/t32" "gb3" 54.6102
+cap "xc/xi2/y" "c2b" 37.9653
+cap "xc/t32" "xc/xa4/a_6_44#" 1.42109e-14
+cap "xc/g32" "xc/xi2/vdd" -1.119
+cap "xc/g32" "gb3" 54.6102
+cap "xc/xg32/c" "gb3" 8.124
+cap "gb3" "xc/xi2/vdd" -94.2687
+cap "xc/c2" "xc/xi2/vdd" -4.05
+cap "xc/c2" "gb3" 54.6102
+cap "c2b" "xc/xi2/vdd" -51.1353
+cap "xc/xa4/y" "c2b" 54.6102
+cap "xc/t32" "xc/xg32/vdd" -41.7984
+cap "xc/xg32/y" "xc/xg32/vdd" -1.119
+cap "xc/xt32/b" "xc/gb2" 54.6102
+cap "xc/tb3" "xc/xg32/a" 7.518
+cap "xc/tb3" "xc/xg32/a_33_44#" 4.693
+cap "xc/xg32/vdd" "xc/gb2" -401.362
+cap "xc/t32" "xc/tb3" 54.6102
+cap "xc/c2" "xc/tb3" 54.6102
+cap "xc/tb3" "xc/xg32/vdd" -204.296
+cap "xc/tb3" "xc/xg32/y" 113.596
+cap "xc/xt32/b" "xc/xt32/y" 4.693
+cap "xc/c2" "xc/xt32/y" -0.777
+cap "xc/c2" "xc/xg32/a" -2.05
+cap "xc/c2" "xc/xg32/a_33_44#" -0.777
+cap "xc/t32" "xc/xt32/b" 94.8042
+cap "xc/xt32/a_17_44#" "xc/xt32/b" 3.76
+cap "xc/c2" "xc/xt32/b" 52.5602
+cap "xc/xt32/b" "xc/xg32/vdd" -208.056
+cap "xc/tb1" "xc/gb1" 1.42109e-14
+cap "xc/xg21/vdd" "xc/c1b" -172.067
+cap "xc/xg21/vdd" "xc/tb1" -401.362
+cap "xc/xg21/vdd" "xc/gb1" -401.362
+cap "xc/xo2/y" "clk" 61.1631
+cap "clk" "xc/tb1" 61.1631
+cap "xc/xo2_2/vdd" "clk" -5.2973
+cap "xc/c1b" "clk" 61.1631
+cap "xc/xt21/a" "clk" 61.1631
+cap "xc/c1b" "xc/xo2_2/vdd" -153.155
+cap "xc/g21" "clk" 61.1631
+subcap "c3b" -1301.07
+cap "xc/c1b" "xc/c3b" 102.083
+cap "xc/c1" "xc/vdd" -208.056
+cap "xc/g21" "xc/c1" 54.6102
+cap "xc/c1" "xc/c3b" -34.598
+cap "xc/c1" "xc/c1b" 54.6102
+cap "xc/c1" "xc/xa3/a_6_44#" 15.043
+cap "xc/g21" "xc/vdd" -20.8992
+cap "xc/vdd" "xc/c3b" -401.362
+cap "xc/c1" "xc/xa3/b" 1.992
+cap "xc/c1b" "c3b" 137.421
+subcap "c3" -1502.27
+cap "xc/c3" "xc/c1b" 54.6102
+cap "xc/c1b" "c3b" 137.421
+cap "xc/c3" "xc/c3b" 113.596
+cap "xc/c3" "xc/xi1_2/vdd" -114.468
+cap "xc/xi1_2/vdd" "xc/c3b" -1.119
+cap "xc/xi3_3/vdd" "xc/a0" -208.056
+cap "xc/xm/y" "xc/c0" 113.596
+cap "xc/b0" "xc/xm/a_17_44#" 4.693
+cap "xc/xm/y" "xc/b0" 54.6102
+cap "xc/c3b" "xc/xi3_3/vdd" -8.88178e-15
+cap "xc/b0" "xc/xm/b" 7.518
+cap "xc/xi3_3/vdd" "xc/c0" -334.461
+cap "xc/xm/a_17_44#" "xc/a0" 0.376
+cap "xc/xm/y" "xc/a0" 132.311
+cap "xc/xm/a" "xc/a0" 1.992
+cap "xc/xm/y" "c3b" 137.421
+cap "xc/xi3_3/vdd" "xc/b0" -204.296
+cap "ar1" "xc/b0" 61.1631
+cap "ar1" "xc/a0" 61.1631
+cap "ar1" "xc/xm_2/vdd" -20.7397
+cap "c3b" "xc/xm_2/y" 137.421
+cap "ar1" "xc/xm/a_49_44#" 14.4311
+cap "ar1" "xc/xm_2/y" 61.1631
+cap "xc/c0" "ar1" 61.1631
+cap "xc/xm_3/y" "c3b" 70.6414
+subcap "c0b" -1549.45
+cap "xc/xi0/vdd" "xpg3/a" -104.49
+cap "xc/xi0/vdd" "c0b" -51.1353
+cap "xc/c0" "c0b" 58.986
+cap "xpg3/gb" "xpg3/b" -34.974
+cap "xc/xi0/y" "c0b" 37.9653
+cap "xc/xi0/vdd" "xpg3/b" -212.584
+cap "xpg3/a" "xpg3/xg/a" 1.378
+cap "xpg3/gb" "xc/xi0/vdd" -334.461
+cap "xpg3/gb" "xpg3/a" 2.13163e-14
+cap "xpg3/tb" "xpg3/vdd" -334.461
+subcap "p3" -883.46
+cap "xpg3/p" "xpg3/xp/a_6_44#" 60.9634
+cap "xpg3/p" "xpg3/tb" 94.8042
+cap "xpg3/p" "xpg3/xt_2/vdd" -207.132
+cap "xpg3/xt_2/vdd" "xpg3/tb" -20.8992
+cap "xpg3/p" "xpg3/xt_2/b" 21.402
+cap "p3" "xs3/vdd" -208.056
+cap "xs3/xx/a_6_44#" "s3" 2.5537
+cap "xpg3/p" "pb3" 21.402
+cap "xs3/s" "s3" 7.2
+cap "c3" "xs3/xx/a_6_44#" 69.1933
+cap "xs3/s" "c3" 8.48
+cap "xs3/xx/a_6_44#" "cr" 6.2601
+cap "xs3/s" "cr" 17.543
+cap "xs3/xx/a_6_44#" "c3b" 71.6573
+cap "xs3/xx/c" "p3" 12.422
+cap "br0" "xs3/xx/a_6_44#" 9.7376
+cap "xs3/xx/d" "c3" 12.422
+cap "xs3/xx/a" "pb3" 12.422
+cap "s3" "xs3/vdd" -7.771
+cap "c3" "xs3/vdd" -208.056
+cap "xs3/vdd" "cr" -16.454
+cap "xs3/xx/a_6_44#" "pb3" 69.1933
+cap "xs3/s" "xs3/xx/a_6_44#" 87.7024
+cap "xpg3/xi/y" "pb3" 37.9653
+cap "p3" "xs3/xx/a_6_44#" 71.6573
+cap "xs3/vdd" "c3b" -202.04
+cap "xs3/s" "p3" 6.016
+cap "br0" "xs3/vdd" -7.771
+cap "xs3/vdd" "pb3" -51.1353
+cap "c3b" "xs3/xx/b" 12.422
+cap "xs3/s" "xs3/vdd" -207.132
+cap "xs3/vdd" "pb3" -199.576
+subcap "p0" -784.541
+cap "xpg0/xt/a" "xpg0/xt/a_17_44#" 4.693
+cap "xpg0/p" "xpg0/tb" 94.8042
+cap "xpg0/p" "xpg0/xt/b" 21.402
+cap "xpg0/tb" "xs3/xx/vdd" -20.8992
+cap "xpg0/xt/b" "xs3/xx/vdd" -208.056
+cap "xpg0/xt/b" "xpg0/xt/a_17_44#" 0.376
+cap "xpg0/xt/b" "xpg0/xt/y" -0.077
+cap "xs3/xx/vdd" "xpg0/xt/a" -204.296
+cap "xpg0/tb" "xpg0/xt/b" 21.402
+cap "xpg0/p" "xs3/xx/vdd" -207.132
+cap "xpg0/p" "xpg0/xp/a_6_44#" 60.9634
+subcap "pb0" -456.974
+subcap "s0" -920.691
+cap "c0b" "xs0/xx/a_6_44#" 71.6573
+cap "s1" "xpg0/xi/vdd" -8.683
+cap "pb0" "xs0/xx/a" 12.422
+cap "c0b" "xs0/xx/b" 12.422
+cap "cr" "xpg0/xi/vdd" -208.056
+cap "s1" "xs0/xx/a_6_44#" 12.7813
+cap "xs0/xx/d" "cr" 12.422
+cap "cr" "xs0/s" 8.48
+cap "cr" "xs0/xx/a_6_44#" 69.1933
+cap "xpg0/tb" "xpg0/p" 15.66
+cap "pb0" "xpg0/xi/vdd" -250.711
+cap "pb0" "xpg0/xi/y" 37.9653
+cap "xs0/s" "xpg0/xi/vdd" -207.132
+cap "pb0" "xs0/xx/a_6_44#" 69.1933
+cap "xpg0/p" "pb0" 21.402
+cap "c0b" "xpg0/xi/vdd" -202.04
+cap "xs0/s" "xs0/xx/a_6_44#" 87.7024
+cap "xs0/xx/vdd" "p0" -208.056
+cap "xs0/xx/c" "p0" 12.422
+cap "p0" "xs0/xx/y" 6.016
+cap "p0" "xs0/xx/a_6_44#" 71.6573
+subcap "c2" -2486.2
+subcap "gb1" -2553.83
+cap "ar2" "xfa2/xi4/y" -0.934
+cap "xfa2/xi4/y" "ar2" 30.4268
+subcap "s1" -3490.44
+subcap "s1" -3220.43
+subcap "c1" -3302.2
+cap "xfc4/xt1/cn" "xfc4/d" 4.49486
+cap "xfc4/xt2/a" "c4" 52.4868
+cap "xfc4/xt2/cn" "c4" 1.2
+cap "clk" "xfc4/xi3_2/gnd" 9.2536
+subcap "cr" -3738.69
+cap "br1" "xfb1/xi4/y" 30.4268
+cap "ar3" "xfa0/xt1/b" 4.5
+cap "ar3" "xfa0/d" 3.61
+cap "ar3" "xfa0/xt1/cn" 8.06
+cap "s0" "xfs0/xt1/cn" -1.2
+cap "xfs0/xt1/cn" "xfs0/d" 4.49486
+cap "xfs0/xt1/cn" "s0" 11.08
+cap "s0" "xfs0/xt1/b" 5.39
+subcap "w_0_515#" -111682
+cap "xfa2/clk" "xfa2/xck1/vdd" -280.608
+cap "xfa2/cb" "xfa2/clk" 26.095
+cap "xfa2/m2" "clk" 70.4143
+cap "xfa2/xi1/y" "clk" 136.967
+cap "xfa2/xt3_2/vdd" "xfa2/s1f" -2.025
+cap "xfa2/xt3_2/vdd" "xfa2/q" -180.802
+cap "xfa2/s1" "xfa2/q" 54.6102
+cap "xfa2/s1" "xfa2/xt3_2/vdd" -20.8992
+cap "xfa2/q" "xfa2/s1f" 67.6642
+cap "xfc4/clk" "xfc4/cb" 26.095
+cap "xfc4/clk" "xfc4/xck1/vdd" -280.608
+cap "xfa2/q" "xfc4/xck1/vdd" -17.1777
+cap "xfa2/q" "xfa2/xi4/y" 311.988
+cap "xfa2/xi3_2/a" "xfa2/q" 61.1631
+cap "c4" "xfc4/xt1/cn" 61.1631
+cap "xfc4/m1" "c4" 61.1631
+cap "xfc4/m1" "xfc4/xt1/b" -2.84217e-14
+cap "c4" "xfc4/xt2/a" 12.758
+cap "c4" "xfc4/xt1/vdd" -147.724
+cap "xfc4/ci" "c4" 62.3631
+cap "xfc4/xt1/a" "xfc4/xt1/cn" -2.331
+cap "xfc4/xt1/a" "c4" 177.005
+cap "xfc4/xt1/cn" "c4" 68.0536
+cap "c4" "xfc4/m1f" 107.187
+cap "xfc4/ci" "xfc4/xt1/a" -2.331
+cap "xfc4/ci" "c4" 54.6102
+cap "c4" "xfc4/xt1/vdd" -22.7232
+cap "xfc4/m2" "clk" 126.064
+cap "xfc4/m2" "clk" 81.3171
+cap "xfb1/cb" "xfb1/clk" 26.095
+cap "xfb1/clk" "xfc4/xi3_2/vdd" -276.833
+cap "xfb1/m2" "clk" 42.0214
+cap "xfb1/xi1/y" "clk" 139.693
+cap "clk" "xfb1/m2" 25.6671
+cap "xfb1/q" "br1" 61.1631
+cap "xfb1/xi4/y" "br1" 304.158
+cap "xfa0/xck1/vdd" "xfb1/q" -180.802
+cap "xfa0/xck1/vdd" "xfb1/xi4/y" -2.025
+cap "xfb1/xi3_2/a" "br1" 61.1631
+cap "xfb1/xi3_2/a" "xfa0/xck1/vdd" -20.8992
+cap "xfb1/xi4/y" "xfb1/q" 76.0122
+cap "xfb1/xi3_2/a" "xfb1/q" 54.6102
+cap "xfa0/xck1/vdd" "br1" -17.1777
+cap "xfa0/clk" "xfa0/cb" 26.095
+cap "xfa0/clk" "xfa0/xck1/vdd" -280.608
+cap "xfa0/xt1/a" "ar3" 5.054
+cap "br3" "xfa0/xck2/a" 61.1631
+cap "xfa0/xt1/b" "ar3" 6.3
+cap "br3" "xfa0/xck2/vdd" -16.3847
+cap "xfa0/xck2/a" "ar3" 62.4731
+cap "ar3" "xfa0/xck2/vdd" -19.002
+cap "br3" "xfa0/m1" 61.1631
+cap "xfa0/ci" "br3" 173.922
+cap "xfa0/ci" "ar3" 72.5031
+cap "xfa0/m2" "clk" 97.6714
+cap "xfa0/xi1_2/y" "clk" 109.71
+cap "xfa0/q" "xfa0/xi3/a" 54.6102
+cap "xfa0/xt4/vdd" "xfa0/xi3/a" -20.8992
+cap "ar0" "xfa0/xi3/a" 61.1631
+cap "xfa0/s1f" "xfa0/q" 76.0122
+cap "xfa0/xt4/vdd" "xfa0/s1f" -2.025
+cap "xfa0/xt4/vdd" "xfa0/q" -180.802
+cap "ar0" "xfa0/s1f" 61.1631
+cap "xfa0/xt4/vdd" "ar0" -6.8837
+cap "xfs0/clk" "xfa0/xi3_2/vdd" -280.608
+cap "xfs0/cb" "xfs0/clk" 26.095
+cap "xfs0/xck1_2/y" "s0" 66.8536
+cap "xfs0/xck1_2/vdd" "s0" -147.724
+cap "s0" "xfs0/ci" 54.6102
+cap "xfs0/xck1_2/y" "xfs0/xt1/a" -2.331
+cap "s0" "xfs0/xt1/a" 177.005
+cap "xfs0/xt1/a" "xfs0/ci" -2.331
+cap "xfs0/xt1/b" "s0" 7.546
+cap "xfs0/xt1/cp" "s0" 78.2481
+cap "xfs0/xt2/cp" "s0" 61.1631
+cap "xfs0/xt1/cn" "s0" 0.955
+cap "s0" "xfs0/xt1/vdd" -21.915
+subcap "w_0_638#" -111682
+cap "xfa3/cb" "xfa3/clk" 26.095
+cap "xfa3/xck1/vdd" "xfa3/clk" -280.608
+cap "xfa3/m2" "clk" 70.4143
+cap "xfa3/xi1/y" "clk" 136.967
+cap "xfa3/q" "xfa3/xt3_2/b" 54.6102
+cap "xfa3/q" "xfa3/s1f" 76.0122
+cap "xfa3/xt3_2/b" "xfa3/xt3_2/vdd" -20.8992
+cap "xfa3/q" "xfa3/xt3_2/vdd" -180.802
+cap "xfa3/s1f" "xfa3/xt3_2/vdd" -2.025
+cap "xfa3/q" "xfa3/xi4/y" 7.83
+subcap "w_0_761#" -111858
+cap "xfb3/clk" "xfb3/cb" 26.095
+cap "xfb3/clk" "xfb3/xck1/vdd" -280.608
+subcap "ar3" -2598.99
+cap "xfb3/s1f" "xfb3/q" 76.0122
+cap "xfb3/xt3_2/vdd" "xfb3/xt3_2/b" -20.8992
+cap "xfb3/xt3_2/vdd" "xfb3/q" -180.802
+cap "xfb3/xt3_2/b" "xfb3/q" 54.6102
+cap "xfb3/xt3_2/vdd" "xfb3/s1f" -2.025
+cap "xfb3/xi4/y" "xfb3/q" 7.83
+cap "clk" "xfb3/m2" 70.4143
+cap "clk" "xfb3/m2" 136.967
+merge "xs0/c" "xc/c0" -1641.03 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -512 -430 -802 -533 -431 -294 0 0 0 0
+merge "xc/c0" "xfc0/q"
+merge "xfc0/q" "cr"
+merge "xfb3/xi4/vdd" "xfb3/xt3_2/vdd" -404786 0 0 0 0 -402792 -19924 0 0 0 0 0 0 0 0 -58304 -20867 0 0 0 0 0 0 0 0 0 0
+merge "xfb3/xt3_2/vdd" "xfb3/vdd"
+merge "xfb3/vdd" "xfb3/xck1_3/vdd"
+merge "xfb3/xck1_3/vdd" "xfb3/xck1/vdd"
+merge "xfb3/xck1/vdd" "w_0_761#"
+merge "w_0_761#" "xfa3/xi4/vdd"
+merge "xfa3/xi4/vdd" "xfa3/xt3_2/vdd"
+merge "xfa3/xt3_2/vdd" "xfa3/vdd"
+merge "xfa3/vdd" "xfa3/xck1_3/vdd"
+merge "xfa3/xck1_3/vdd" "xfa3/xck1/vdd"
+merge "xfa3/xck1/vdd" "w_0_638#"
+merge "w_0_638#" "xfs0/xi3_2/vdd"
+merge "xfs0/xi3_2/vdd" "xfs0/xt4/vdd"
+merge "xfs0/xt4/vdd" "xfs0/xt3/vdd"
+merge "xfs0/xt3/vdd" "xfs0/vdd"
+merge "xfs0/vdd" "xfs0/xt1/vdd"
+merge "xfs0/xt1/vdd" "xfs0/xck1_2/vdd"
+merge "xfs0/xck1_2/vdd" "xfs0/xck1/vdd"
+merge "xfs0/xck1/vdd" "xfa0/xi3_2/vdd"
+merge "xfa0/xi3_2/vdd" "xfa0/xt4/vdd"
+merge "xfa0/xt4/vdd" "xfa0/xi1_2/vdd"
+merge "xfa0/xi1_2/vdd" "xfa0/vdd"
+merge "xfa0/vdd" "xfa0/xck2/vdd"
+merge "xfa0/xck2/vdd" "xfb1/xi3_2/vdd"
+merge "xfb1/xi3_2/vdd" "xfb1/xi4/vdd"
+merge "xfb1/xi4/vdd" "xfa0/xck1/vdd"
+merge "xfa0/xck1/vdd" "xfb1/xt3_2/vdd"
+merge "xfb1/xt3_2/vdd" "xfb1/vdd"
+merge "xfb1/vdd" "xfb1/xt2/vdd"
+merge "xfb1/xt2/vdd" "xfb1/xck1_3/vdd"
+merge "xfb1/xck1_3/vdd" "xfb1/xck1/vdd"
+merge "xfb1/xck1/vdd" "xfc4/xi3_2/vdd"
+merge "xfc4/xi3_2/vdd" "xfc4/xt4/vdd"
+merge "xfc4/xt4/vdd" "xfc4/xt3/vdd"
+merge "xfc4/xt3/vdd" "xfc4/vdd"
+merge "xfc4/vdd" "xfc4/xt1/vdd"
+merge "xfc4/xt1/vdd" "xfc4/xck1_2/vdd"
+merge "xfc4/xck1_2/vdd" "xfa2/xi4/vdd"
+merge "xfa2/xi4/vdd" "xfc4/xck1/vdd"
+merge "xfc4/xck1/vdd" "xfa2/xt3_2/vdd"
+merge "xfa2/xt3_2/vdd" "xfa2/vdd"
+merge "xfa2/vdd" "xfa2/xck1_3/vdd"
+merge "xfa2/xck1_3/vdd" "xfa2/xck1/vdd"
+merge "xfa2/xck1/vdd" "w_0_515#"
+merge "w_0_515#" "xs0/vdd"
+merge "xs0/vdd" "xpg0/xi/vdd"
+merge "xpg0/xi/vdd" "xpg0/vdd"
+merge "xpg0/vdd" "xpg3/xi/vdd"
+merge "xpg3/xi/vdd" "xs3/vdd"
+merge "xs3/vdd" "xpg3/vdd"
+merge "xpg3/vdd" "xc/xi0/vdd"
+merge "xc/xi0/vdd" "xc/vdd"
+merge "xc/vdd" "xc/xo2_2/vdd"
+merge "xc/xo2_2/vdd" "xs1/vdd"
+merge "xs1/vdd" "xpg1/vdd"
+merge "xpg1/vdd" "xs2/vdd"
+merge "xs2/vdd" "xpg2/xp/vdd"
+merge "xpg2/xp/vdd" "xpg2/vdd"
+merge "xpg2/vdd" "xs0/xx/vdd"
+merge "xs0/xx/vdd" "xpg0/xp/vdd"
+merge "xpg0/xp/vdd" "xpg0/xt/vdd"
+merge "xpg0/xt/vdd" "xpg3/xp/vdd"
+merge "xpg3/xp/vdd" "xs3/xx/vdd"
+merge "xs3/xx/vdd" "xpg3/xt_2/vdd"
+merge "xpg3/xt_2/vdd" "xpg3/xg_2/vdd"
+merge "xpg3/xg_2/vdd" "xpg3/xg/vdd"
+merge "xpg3/xg/vdd" "xc/xm_3/vdd"
+merge "xc/xm_3/vdd" "xc/xm_2/vdd"
+merge "xc/xm_2/vdd" "xc/xm/vdd"
+merge "xc/xm/vdd" "xc/xi3_3/vdd"
+merge "xc/xi3_3/vdd" "xc/xi1_2/vdd"
+merge "xc/xi1_2/vdd" "xc/xa3/vdd"
+merge "xc/xa3/vdd" "xc/xt21/vdd"
+merge "xc/xt21/vdd" "xc/xo2/vdd"
+merge "xc/xo2/vdd" "xc/xg21/vdd"
+merge "xc/xg21/vdd" "xc/xg32/vdd"
+merge "xc/xg32/vdd" "xc/xi2/vdd"
+merge "xc/xi2/vdd" "xc/xi4/vdd"
+merge "xc/xi4/vdd" "xs1/xx/vdd"
+merge "xs1/xx/vdd" "xpg1/xp/vdd"
+merge "xpg1/xp/vdd" "xpg1/xt/vdd"
+merge "xpg1/xt/vdd" "xpg1/xg/vdd"
+merge "xpg1/xg/vdd" "xpg2/xi/vdd"
+merge "xpg2/xi/vdd" "xs2/xx/vdd"
+merge "xs2/xx/vdd" "xpg2/xt_2/vdd"
+merge "xpg2/xt_2/vdd" "xpg2/xg_2/vdd"
+merge "xpg2/xg_2/vdd" "xpg2/xg/vdd"
+merge "xpg2/xg/vdd" "w_0_293#"
+merge "w_0_293#" "xfs1/xi3_2/vdd"
+merge "xfs1/xi3_2/vdd" "xfs1/xt4/vdd"
+merge "xfs1/xt4/vdd" "xfs1/xt3/vdd"
+merge "xfs1/xt3/vdd" "xfs1/vdd"
+merge "xfs1/vdd" "xfs1/xt1/vdd"
+merge "xfs1/xt1/vdd" "xfs1/xck1_2/vdd"
+merge "xfs1/xck1_2/vdd" "xfs1/xck1/vdd"
+merge "xfs1/xck1/vdd" "xfc0/xi3_2/vdd"
+merge "xfc0/xi3_2/vdd" "xfc0/xt4/vdd"
+merge "xfc0/xt4/vdd" "xfc0/xi1_2/vdd"
+merge "xfc0/xi1_2/vdd" "xfc0/vdd"
+merge "xfc0/vdd" "xfc0/xck2/vdd"
+merge "xfc0/xck2/vdd" "xfa1/xi3_2/vdd"
+merge "xfa1/xi3_2/vdd" "xfc0/xck1/vdd"
+merge "xfc0/xck1/vdd" "xfa1/xi4/vdd"
+merge "xfa1/xi4/vdd" "xfa1/xt3_2/vdd"
+merge "xfa1/xt3_2/vdd" "xfa1/vdd"
+merge "xfa1/vdd" "xfa1/xt2/vdd"
+merge "xfa1/xt2/vdd" "xfa1/xck1_3/vdd"
+merge "xfa1/xck1_3/vdd" "xfa1/xck1/vdd"
+merge "xfa1/xck1/vdd" "xfs3/xi3_2/vdd"
+merge "xfs3/xi3_2/vdd" "xfs3/xt4/vdd"
+merge "xfs3/xt4/vdd" "xfs3/xt3/vdd"
+merge "xfs3/xt3/vdd" "xfs3/vdd"
+merge "xfs3/vdd" "xfs3/xt1/vdd"
+merge "xfs3/xt1/vdd" "xfs3/xck1_2/vdd"
+merge "xfs3/xck1_2/vdd" "xfs3/xck1/vdd"
+merge "xfs3/xck1/vdd" "xfs2/xi4/vdd"
+merge "xfs2/xi4/vdd" "xfs2/xt3_2/vdd"
+merge "xfs2/xt3_2/vdd" "xfs2/vdd"
+merge "xfs2/vdd" "xfs2/xck1_3/vdd"
+merge "xfs2/xck1_3/vdd" "xfs2/xck1/vdd"
+merge "xfs2/xck1/vdd" "w_0_161#"
+merge "w_0_161#" "xfb0/xi3_2/vdd"
+merge "xfb0/xi3_2/vdd" "xfb0/xt4/vdd"
+merge "xfb0/xt4/vdd" "xfb0/xi1_2/vdd"
+merge "xfb0/xi1_2/vdd" "xfb0/vdd"
+merge "xfb0/vdd" "xfb0/xck2/vdd"
+merge "xfb0/xck2/vdd" "xfb0/xck1/vdd"
+merge "xfb0/xck1/vdd" "xfb2/xi4/vdd"
+merge "xfb2/xi4/vdd" "xfb2/xt3_2/vdd"
+merge "xfb2/xt3_2/vdd" "xfb2/vdd"
+merge "xfb2/vdd" "xfb2/xck1_3/vdd"
+merge "xfb2/xck1_3/vdd" "xfb2/xck1/vdd"
+merge "xfb2/xck1/vdd" "w_0_38#"
+merge "w_0_38#" "vdd"
+merge "xc/c1" "xs1/c" -1093.71 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -415 -295 -568 -379 0 0 0 0 0 0
+merge "xs1/c" "c1"
+merge "xfb3/clk" "xfa3/clk" -7286.9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -751 -1087 -15196 -10983 -853 -575 0 0 0 0
+merge "xfa3/clk" "xfs0/clk"
+merge "xfs0/clk" "xfa0/clk"
+merge "xfa0/clk" "xfb1/clk"
+merge "xfb1/clk" "xfc4/clk"
+merge "xfc4/clk" "xfa2/clk"
+merge "xfa2/clk" "xfs1/clk"
+merge "xfs1/clk" "xfc0/clk"
+merge "xfc0/clk" "xfa1/clk"
+merge "xfa1/clk" "xfs3/clk"
+merge "xfs3/clk" "xfs2/clk"
+merge "xfs2/clk" "xfb0/clk"
+merge "xfb0/clk" "xfb2/clk"
+merge "xfb2/clk" "clk"
+merge "xfb3/xi4/gnd" "xfb3/xt3_2/gnd" -41110.4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -61875 -21521 0 0 0 0 0 0 0 0 0 0
+merge "xfb3/xt3_2/gnd" "xfb3/gnd"
+merge "xfb3/gnd" "xfb3/xck1_3/gnd"
+merge "xfb3/xck1_3/gnd" "xfb3/xck1/gnd"
+merge "xfb3/xck1/gnd" "xfa3/xi4/gnd"
+merge "xfa3/xi4/gnd" "xfa3/xt3_2/gnd"
+merge "xfa3/xt3_2/gnd" "xfa3/gnd"
+merge "xfa3/gnd" "xfa3/xck1_3/gnd"
+merge "xfa3/xck1_3/gnd" "xfa3/xck1/gnd"
+merge "xfa3/xck1/gnd" "xfs0/xi3_2/gnd"
+merge "xfs0/xi3_2/gnd" "xfs0/xt4/gnd"
+merge "xfs0/xt4/gnd" "xfs0/xt3/gnd"
+merge "xfs0/xt3/gnd" "xfs0/gnd"
+merge "xfs0/gnd" "xfs0/xt1/gnd"
+merge "xfs0/xt1/gnd" "xfs0/xck1_2/gnd"
+merge "xfs0/xck1_2/gnd" "xfs0/xck1/gnd"
+merge "xfs0/xck1/gnd" "xfa0/xi3_2/gnd"
+merge "xfa0/xi3_2/gnd" "xfa0/xt4/gnd"
+merge "xfa0/xt4/gnd" "xfa0/xi1_2/gnd"
+merge "xfa0/xi1_2/gnd" "xfa0/gnd"
+merge "xfa0/gnd" "xfa0/xck2/gnd"
+merge "xfa0/xck2/gnd" "xfb1/xi4/gnd"
+merge "xfb1/xi4/gnd" "xfa0/xck1/gnd"
+merge "xfa0/xck1/gnd" "xfb1/xt3_2/gnd"
+merge "xfb1/xt3_2/gnd" "xfb1/gnd"
+merge "xfb1/gnd" "xfb1/xt2/gnd"
+merge "xfb1/xt2/gnd" "xfb1/xck1_3/gnd"
+merge "xfb1/xck1_3/gnd" "xfb1/xck1/gnd"
+merge "xfb1/xck1/gnd" "xfc4/xi3_2/gnd"
+merge "xfc4/xi3_2/gnd" "xfc4/xt4/gnd"
+merge "xfc4/xt4/gnd" "xfc4/xt3/gnd"
+merge "xfc4/xt3/gnd" "xfc4/gnd"
+merge "xfc4/gnd" "xfc4/xt1/gnd"
+merge "xfc4/xt1/gnd" "xfc4/xck1_2/gnd"
+merge "xfc4/xck1_2/gnd" "xfa2/xi4/gnd"
+merge "xfa2/xi4/gnd" "xfc4/xck1/gnd"
+merge "xfc4/xck1/gnd" "xfa2/xt3_2/gnd"
+merge "xfa2/xt3_2/gnd" "xfa2/gnd"
+merge "xfa2/gnd" "xfa2/xck1_3/gnd"
+merge "xfa2/xck1_3/gnd" "xfa2/xck1/gnd"
+merge "xfa2/xck1/gnd" "xs0/xx/gnd"
+merge "xs0/xx/gnd" "xs0/gnd"
+merge "xs0/gnd" "xpg0/xi/gnd"
+merge "xpg0/xi/gnd" "xpg0/gnd"
+merge "xpg0/gnd" "xs3/xx/gnd"
+merge "xs3/xx/gnd" "xpg0/xt/gnd"
+merge "xpg0/xt/gnd" "xpg3/xi/gnd"
+merge "xpg3/xi/gnd" "xs3/gnd"
+merge "xs3/gnd" "xpg3/xt_2/gnd"
+merge "xpg3/xt_2/gnd" "xpg3/gnd"
+merge "xpg3/gnd" "xpg3/xg/gnd"
+merge "xpg3/xg/gnd" "xc/xi0/gnd"
+merge "xc/xi0/gnd" "xc/xm_3/gnd"
+merge "xc/xm_3/gnd" "xc/xm_2/gnd"
+merge "xc/xm_2/gnd" "xc/xi3_3/gnd"
+merge "xc/xi3_3/gnd" "xc/xi1_2/gnd"
+merge "xc/xi1_2/gnd" "xc/gnd"
+merge "xc/gnd" "xc/xo2_2/gnd"
+merge "xc/xo2_2/gnd" "xc/xg21/gnd"
+merge "xc/xg21/gnd" "xc/xg32/gnd"
+merge "xc/xg32/gnd" "xc/xi2/gnd"
+merge "xc/xi2/gnd" "xc/xi4/gnd"
+merge "xc/xi4/gnd" "xs1/gnd"
+merge "xs1/gnd" "xpg1/xp/gnd"
+merge "xpg1/xp/gnd" "xpg1/gnd"
+merge "xpg1/gnd" "xpg1/xg/gnd"
+merge "xpg1/xg/gnd" "xs2/gnd"
+merge "xs2/gnd" "xpg2/xi/gnd"
+merge "xpg2/xi/gnd" "xs2/xx/gnd"
+merge "xs2/xx/gnd" "xpg2/xp/gnd"
+merge "xpg2/xp/gnd" "xpg2/gnd"
+merge "xpg2/gnd" "xpg2/xg/gnd"
+merge "xpg2/xg/gnd" "xfs1/xi3_2/gnd"
+merge "xfs1/xi3_2/gnd" "xfs1/xt4/gnd"
+merge "xfs1/xt4/gnd" "xfs1/xt3/gnd"
+merge "xfs1/xt3/gnd" "xfs1/gnd"
+merge "xfs1/gnd" "xfs1/xt1/gnd"
+merge "xfs1/xt1/gnd" "xfs1/xck1_2/gnd"
+merge "xfs1/xck1_2/gnd" "xfs1/xck1/gnd"
+merge "xfs1/xck1/gnd" "xfc0/xi3_2/gnd"
+merge "xfc0/xi3_2/gnd" "xfc0/xt4/gnd"
+merge "xfc0/xt4/gnd" "xfc0/xi1_2/gnd"
+merge "xfc0/xi1_2/gnd" "xfc0/gnd"
+merge "xfc0/gnd" "xfc0/xck2/gnd"
+merge "xfc0/xck2/gnd" "xfc0/xck1/gnd"
+merge "xfc0/xck1/gnd" "xfa1/xi4/gnd"
+merge "xfa1/xi4/gnd" "xfa1/xt3_2/gnd"
+merge "xfa1/xt3_2/gnd" "xfa1/gnd"
+merge "xfa1/gnd" "xfa1/xt2/gnd"
+merge "xfa1/xt2/gnd" "xfa1/xck1_3/gnd"
+merge "xfa1/xck1_3/gnd" "xfa1/xck1/gnd"
+merge "xfa1/xck1/gnd" "xfs3/xi3_2/gnd"
+merge "xfs3/xi3_2/gnd" "xfs3/xt4/gnd"
+merge "xfs3/xt4/gnd" "xfs3/xt3/gnd"
+merge "xfs3/xt3/gnd" "xfs3/gnd"
+merge "xfs3/gnd" "xfs3/xt1/gnd"
+merge "xfs3/xt1/gnd" "xfs3/xck1_2/gnd"
+merge "xfs3/xck1_2/gnd" "xfs3/xck1/gnd"
+merge "xfs3/xck1/gnd" "xfs2/xi4/gnd"
+merge "xfs2/xi4/gnd" "xfs2/xt3_2/gnd"
+merge "xfs2/xt3_2/gnd" "xfs2/gnd"
+merge "xfs2/gnd" "xfs2/xck1_3/gnd"
+merge "xfs2/xck1_3/gnd" "xfs2/xck1/gnd"
+merge "xfs2/xck1/gnd" "xfb0/xi3_2/gnd"
+merge "xfb0/xi3_2/gnd" "xfb0/xt4/gnd"
+merge "xfb0/xt4/gnd" "xfb0/xi1_2/gnd"
+merge "xfb0/xi1_2/gnd" "xfb0/gnd"
+merge "xfb0/gnd" "xfb0/xck2/gnd"
+merge "xfb0/xck2/gnd" "xfb0/xck1/gnd"
+merge "xfb0/xck1/gnd" "xfb2/xi4/gnd"
+merge "xfb2/xi4/gnd" "xfb2/xt3_2/gnd"
+merge "xfb2/xt3_2/gnd" "xfb2/gnd"
+merge "xfb2/gnd" "xfb2/xck1_3/gnd"
+merge "xfb2/xck1_3/gnd" "xfb2/xck1/gnd"
+merge "xfb2/xck1/gnd" "gnd"
+merge "xc/c2b" "xs2/cb" -916.371 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -159 -280 -445 -344 0 0 0 0 0 0
+merge "xs2/cb" "c2b"
+merge "xs0/pb" "xpg0/pb" -1096.82 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -458 -326 -39 -64 0 0 0 0 0 0
+merge "xpg0/pb" "pb0"
+merge "xfb3/q" "xpg3/b" -1035.5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -106 -273 -62 -42 -418 -282 0 0 0 0
+merge "xpg3/b" "br3"
+merge "xc/c1b" "xs1/cb" -1165.21 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -465 -331 -503 -408 0 0 0 0 0 0
+merge "xs1/cb" "c1b"
+merge "xpg3/pb" "xs3/pb" -640.644 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -318 -242 -68 -66 0 0 0 0 0 0
+merge "xs3/pb" "pb3"
+merge "xs0/cb" "xc/c0b" -1393.71 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -535 -376 -79 -151 0 0 0 0 0 0
+merge "xc/c0b" "c0b"
+merge "xc/tb1" "xpg1/tb" -778.674 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -348 -244 -1200 -800 0 0 0 0 0 0
+merge "xpg1/tb" "tb1"
+merge "xfs0/d" "xs0/s" -616.87 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -27 -191 -36 -38 -12 -226 0 0 0 0
+merge "xs0/s" "s0"
+merge "xc/xt32/b" "xc/tb2" -347.512 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -216 -156 -300 -200 0 0 0 0 0 0
+merge "xc/tb2" "xpg2/tb"
+merge "xpg2/tb" "tb2"
+merge "xfb1/q" "xpg1/b" -471.845 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -183 -154 -185 -184 -324 -222 0 0 0 0
+merge "xpg1/b" "br1"
+merge "xpg3/tb" "xc/tb3" -553.664 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45 -188 -493 -392 0 0 0 0 0 0
+merge "xc/tb3" "tb3"
+merge "xc/gb1" "xpg1/gb" -788.804 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -385 -272 -556 -371 0 0 0 0 0 0
+merge "xpg1/gb" "gb1"
+merge "xpg3/gb" "xc/gb3" -596.833 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 65 -245 -315 -223 0 0 0 0 0 0
+merge "xc/gb3" "gb3"
+merge "xs1/s" "xfs1/d" -1168.72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 38 -119 -1493 -1037 -466 -314 0 0 0 0
+merge "xfs1/d" "s1"
+merge "xs2/p" "xpg2/p" -253.048 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -204 -151 0 0 0 0 0 0 0 0
+merge "xpg2/p" "p2"
+merge "xc/gb2" "xpg2/gb" -516.12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -312 -220 -600 -400 0 0 0 0 0 0
+merge "xpg2/gb" "gb2"
+merge "xs2/s" "xfs2/d" -841.377 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -136 -103 -563 -376 -358 -242 0 0 0 0
+merge "xfs2/d" "s2"
+merge "xfc4/q" "qc4" -82.5966 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 -16 0 0 0 0 0 0 0 0
+merge "xfb2/d" "b2" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfa3/q" "xpg3/a" -647.379 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -21 -161 -296 -228 -516 -350 0 0 0 0
+merge "xpg3/a" "ar3"
+merge "xs3/s" "xfs3/d" -1927.7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -151 -119 -4447 -2976 -373 -258 0 0 0 0
+merge "xfs3/d" "s3"
+merge "xs0/p" "xpg0/p" -234.58 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -84 -151 0 0 0 0 0 0 0 0
+merge "xpg0/p" "p0"
+merge "xfa2/q" "xpg2/a" -478.628 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -39 -120 -607 -410 -104 -171 0 0 0 0
+merge "xpg2/a" "ar2"
+merge "xs1/pb" "xpg1/pb" -1229.34 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -480 -350 -68 -66 0 0 0 0 0 0
+merge "xpg1/pb" "pb1"
+merge "xs1/p" "xpg1/p" -587.607 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -289 -209 -40 -73 0 0 0 0 0 0
+merge "xpg1/p" "p1"
+merge "xs3/p" "xpg3/p" -253.048 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -204 -151 0 0 0 0 0 0 0 0
+merge "xpg3/p" "p3"
+merge "xfb0/d" "b0" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xpg1/a" "xfa1/q" -795.328 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -235 -209 -39 -42 -142 -264 0 0 0 0
+merge "xfa1/q" "ar1"
+merge "xfa0/q" "xpg0/xt/a" -677.127 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -237 -196 -723 -516 -472 -318 0 0 0 0
+merge "xpg0/xt/a" "xpg0/a"
+merge "xpg0/a" "xc/a0"
+merge "xc/a0" "ar0"
+merge "xfa3/d" "a3" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfs2/q" "qs2" -81.2115 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 -16 0 0 0 0 0 0 0 0
+merge "xs3/cb" "xc/c3b" -814.963 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -285 -205 -2100 -1400 0 0 0 0 0 0
+merge "xc/c3b" "c3b"
+merge "xpg0/xt/b" "xpg0/b" -537.103 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -228 -185 -296 -210 -729 -491 0 0 0 0
+merge "xpg0/b" "xc/b0"
+merge "xc/b0" "xfb0/q"
+merge "xfb0/q" "br0"
+merge "xfa1/d" "a1" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfs0/q" "qs0" -82.5966 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 -16 0 0 0 0 0 0 0 0
+merge "xc/c2" "xs2/c" -598.458 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -223 -211 -472 -315 0 0 0 0 0 0
+merge "xs2/c" "c2"
+merge "xfc4/d" "xc/c4" -1182.53 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -472 -334 -24 -34 -412 -288 0 0 0 0
+merge "xc/c4" "c4"
+merge "xpg2/b" "xfb2/q" -671.878 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -33 -163 -637 -442 -727 -488 0 0 0 0
+merge "xfb2/q" "br2"
+merge "xs2/pb" "xpg2/pb" -1086.53 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -177 -334 -25 -24 0 0 0 0 0 0
+merge "xpg2/pb" "pb2"
+merge "xfc0/d" "c0" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfb1/d" "b1" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfa0/d" "a0" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfb3/d" "b3" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xs3/c" "xc/c3" -487.054 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -246 -179 -300 -200 0 0 0 0 0 0
+merge "xc/c3" "c3"
+merge "xfs1/q" "qs1" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfa2/d" "a2" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xfs3/q" "qs3" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0

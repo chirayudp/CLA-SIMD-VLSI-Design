@@ -1,0 +1,20 @@
+[*]
+[timestart] 0
+[size] 1500 420
+[pos] -1 -1
+[signals_width] 230
+[sst_expanded] 0
+@200
+-P.Saidarsan-2025102047-III.1-CLA4-registered
+@28
+tb_cla4_top.clk
+@28
+tb_cla4_top.a[3:0]
+@28
+tb_cla4_top.b[3:0]
+@28
+tb_cla4_top.c0
+@28
+tb_cla4_top.s[3:0]
+@28
+tb_cla4_top.c4

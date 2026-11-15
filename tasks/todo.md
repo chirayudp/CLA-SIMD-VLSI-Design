@@ -4,10 +4,12 @@
 
 - [ ] Vivado Tcl synthesis script for cla4_top and simd8_top
 - [x] SPICE: INV gate sizing and functional simulation (tpd = 35.04 ps, Pavg = 15.32 uW)
-- [ ] SPICE: NAND2, NOR2, AOI21, OAI21, AOI22, MAJ gate simulations
+- [x] SPICE & MAGIC: NAND2 cell (DRC=0, extraction, LVS match, tpd=52.41ps sch / 58.41ps pex)
+- [x] SPICE & MAGIC: NOR2 cell (DRC=0, extraction, LVS match, tpd=64.46ps sch / 71.58ps pex)
+- [ ] SPICE: AOI21, OAI21, AOI22, MAJ gate simulations
 - [ ] SPICE: CLA4 full functional simulation + tpd measurement
-- [ ] MAGIC: INV cell (DRC=0, extraction, LVS match)
-- [ ] MAGIC: NAND2 cell
+- [x] MAGIC: INV cell (DRC=0, extraction, LVS match)
+- [x] MAGIC & SPICE: NAND2 cell (DRC=0, extraction, LVS match, tpd=52.41ps sch / 58.41ps pex)
 - [ ] Architecture doc (docs/architecture.md)
 - [ ] Literature review (6–10 papers)
 

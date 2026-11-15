@@ -1,0 +1,31 @@
+
+Subcircuit summary:
+Circuit 1: maj                             |Circuit 2: maj                             
+-------------------------------------------|-------------------------------------------
+CMOSN (5)                                  |CMOSN (5)                                  
+CMOSP (5)                                  |CMOSP (5)                                  
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+CMOSP1009 vs. CMOSPMP1:
+ W circuit1: 1.8e-06   circuit2: 2.7e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: maj                             |Circuit 2: maj                             
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+a                                          |a                                          
+b                                          |b                                          
+y                                          |y                                          
+c                                          |c                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes maj and maj are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: maj

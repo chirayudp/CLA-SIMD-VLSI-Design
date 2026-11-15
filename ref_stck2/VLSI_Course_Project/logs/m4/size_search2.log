@@ -1,0 +1,21 @@
+start 941.0 ps errors 0 sizes {}
+  try carry4.xo2 x2: 906.0 ps errors 0
+KEEP carry4.xo2 x2 -> 906.0 ps
+  try carry4.xo2 x3: 908.0 ps errors 0
+  try carry4.xi2 x2: 906.0 ps errors 0
+  try carry4.xi1 x2: 906.0 ps errors 0
+  try carry4.xm x2: 921.0 ps errors 0
+  try carry4.xa4 x2: 928.0 ps errors 0
+  try carry4.xg21 x2: 914.0 ps errors 0
+  try pg.xg x2: 890.0 ps errors 0
+KEEP pg.xg x2 -> 890.0 ps
+  try pg.xg x3: 892.9 ps errors 0
+  try pg.xp x2: 908.1 ps errors 0
+  try pg0.xp x2: 897.0 ps errors 0
+  try sum.xx x2: 904.0 ps errors 0
+  try carry4.xi0 x2: 890.0 ps errors 0
+  try carry4.xi3 x2: 890.0 ps errors 0
+  try carry4.xo2 x3: 886.8 ps errors 0
+KEEP carry4.xo2 x3 -> 886.8 ps
+  try carry4.xi2 x2: 886.8 ps errors 0
+STOPPED after round 1 + first try of round 2; adopted carry4.xo2 x2, pg.xg x2 (x3 gain 3 ps not worth the area)

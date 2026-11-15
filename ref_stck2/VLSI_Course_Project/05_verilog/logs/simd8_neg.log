@@ -1,0 +1,7 @@
+MISMATCH mode=0 a=00 b=00 cin=0 got=0000000000 exp=0000010000
+MISMATCH mode=0 a=01 b=00 cin=0 got=0000000001 exp=0000010001
+MISMATCH mode=0 a=02 b=00 cin=0 got=0000000010 exp=0000010010
+MISMATCH mode=0 a=03 b=00 cin=0 got=0000000011 exp=0000010011
+MISMATCH mode=0 a=04 b=00 cin=0 got=0000000100 exp=0000010100
+RESULT tb_simd8: vectors=262144 errors=262144 FAIL
+tb/tb_simd8.v:37: $finish called at 2621440000 (1ps)

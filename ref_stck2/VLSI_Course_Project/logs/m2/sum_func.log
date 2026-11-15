@@ -1,0 +1,43 @@
+Note: No compatibility mode selected!
+Circuit: * sum_func.sp : sum block, s = p xor c (pb and cb from inverters). 9 vectors, one every 1500 ps. written by run_cla.py.
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Warning: Interpolated raw file data!
+Initial Transient Solution
+--------------------------
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+p                                            0
+c                                            0
+pb                                         1.8
+cb                                         1.8
+xs.xx.m                               0.433173
+s                                  2.97386e-08
+xs.xx.n1                           1.48693e-08
+xs.xx.n2                           1.47555e-08
+ld0                                        1.8
+vc#branch                                    0
+vp#branch                                    0
+vdd#branch                        -5.65216e-11
+No. of Data Rows : 1351
+  Measurements for Transient Analysis
+v_s_0               =  2.973860e-08
+v_s_1               =  1.799797e+00
+v_s_2               =  1.436471e-07
+v_s_3               =  1.799806e+00
+v_s_4               =  4.531692e-04
+v_s_5               =  -2.455708e-05
+v_s_6               =  3.787345e-04
+v_s_7               =  1.799792e+00
+v_s_8               =  1.799809e+00
+Total analysis time (seconds) = 0.05
+Total elapsed time (seconds) = 0.054 
+Total DRAM available = 8022.441 MB.
+DRAM currently available = 7453.590 MB.
+Maximum ngspice program size =   29.566 MB.
+Current ngspice program size =   12.367 MB.
+Shared ngspice pages =   10.191 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.242 MB.
+SUM_FUNC samples=9 errors=0 (must be 0) negative_test_errors=9 (must be 9) PASS

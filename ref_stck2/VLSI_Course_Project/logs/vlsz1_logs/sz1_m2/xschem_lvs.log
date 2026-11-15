@@ -1,0 +1,15 @@
+wrote 15 cells
+== dff
+A: 20 MOSFETs from logs/xschem/decks/dff_A.sp
+B: 20 MOSFETs from logs/xschem/decks/dff_B.sp
+LVS: MATCH | report: logs/xschem/dff/dff_A_flat_lvs_report.txt
+== cla4
+A: 150 MOSFETs from logs/xschem/decks/cla4_A.sp
+B: 150 MOSFETs from logs/xschem/decks/cla4_B.sp
+LVS: MATCH | report: logs/xschem/cla4/cla4_A_flat_lvs_report.txt
+== cla4_reg
+A: 430 MOSFETs from logs/xschem/decks/cla4_reg_A.sp
+B: 430 MOSFETs from logs/xschem/decks/cla4_reg_B.sp
+LVS: MATCH | report: logs/xschem/cla4_reg/cla4_reg_A_flat_lvs_report.txt
+== negative test (must be MISMATCH)
+LVS: MISMATCH | report: logs/xschem/cla4neg/cla4neg_A_flat_lvs_report.txt

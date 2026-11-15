@@ -1,0 +1,9 @@
+M5 demo check, 12 Nov 2026, scratch copy of the project (official logs untouched), OMP_NUM_THREADS=1
+$ python3 02_spice/dff/run_dff.py func
+FUNC errors=0/16 (must be 0)  negative_test_errors=16/16 (must be 16)  glitch_free=True
+FUNC PASS
+$ python3 02_spice/cla/run_cla.py func 751   (8.3 s)
+FUNC T=751 ps errors=0/100 (must be 0) negative_test_errors=100/100 (must be 100) PASS
+$ python3 04_postlayout/run_post.py func 983   (14.4 s)
+POST FUNC T=983 ps errors=0/100 negative_test_errors=100/100 PASS
+model md5 01_tech/TSMC_180nm.txt: b67f9cb324395399500c2eaee7bc7d2e

@@ -1,0 +1,327 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,listings,caption}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,frame=single}
+\title{4-bit carry look-ahead adder: design reference\\\large static CMOS, tallest series stack 2, final sizing (schematic, with a post-layout summary)}
+\author{P. Saidarsan, 2025102047}
+\date{EC2.201 VLSI Design, Monsoon 2026. Written by \texttt{08\_report/make\_design\_reference.py} from the netlists and logs.}
+\begin{document}
+\maketitle
+
+\section{Scope and conventions}
+This note describes the adder that is simulated in \texttt{02\_spice/lib/cla.sp}. Technology: course 180\,nm model (TT, 27\,$^\circ$C),
+$V_{DD}$ = 1.8\,V, $L = 2\lambda$ for every transistor, $\lambda$ = 0.09\,\textmu m, widths in whole $\lambda$. All delays are 50\,\% to 50\,\%
+and come from \texttt{.meas} lines in \texttt{logs/m1/}, \texttt{logs/m2/} and \texttt{logs/m4/}. Sections 2 to 5 are schematic level;
+Section~\ref{sec:post} summarises the extracted layout. All numbers are for the final sizing (parallel copies of the critical gates, Section~\ref{sec:g}).
+
+\section{Structure}
+Every gate is static CMOS and no pull-up or pull-down path has more than two transistors in series. The gate set is INV, NAND2, NOR2,
+AOI21, OAI21, AOI22 and the mirror carry gate. With $g_i = a_i b_i$, $t_i = a_i + b_i$ and $p_i = a_i \oplus b_i$:
+\begin{align*}
+\overline{g_i} &= \text{NAND2}(a_i,b_i),\quad \overline{t_i} = \text{NOR2}(a_i,b_i),\quad p_i = \text{AOI21}(a_i,b_i;\overline{t_i}) = \overline{a_i b_i + \overline{t_i}},\quad \overline{p_i} = \text{INV}(p_i)\\
+\overline{c_1} &= \overline{a_0 b_0 + c_0 (a_0 + b_0)}\ \text{(mirror carry gate)},\qquad c_1 = \text{INV}(\overline{c_1})\\
+c_2 &= \text{OAI21}(\overline{t_1},\overline{c_1};\overline{g_1}) = g_1 + t_1 c_1,\qquad \overline{c_2} = \text{INV}(c_2)\\
+G_{21} &= \text{OAI21}(\overline{t_2},\overline{g_1};\overline{g_2}) = g_2 + t_2 g_1,\qquad T_{21} = \text{NOR2}(\overline{t_2},\overline{t_1}) = t_2 t_1\\
+G_{32} &= g_3 + t_3 g_2,\qquad T_{32} = t_3 t_2 \quad\text{(same gates)}\\
+\overline{c_3} &= \text{AOI21}(T_{21},c_1;G_{21}),\quad c_3 = G_{21} + T_{21} c_1,\qquad \overline{c_4} = \text{AOI21}(T_{32},c_2;G_{32}),\quad c_4 = G_{32} + T_{32} c_2\\
+s_i &= \text{AOI22}(\overline{p_i},\overline{c_i};p_i,c_i) = p_i \oplus c_i
+\end{align*}
+The carries use $t_i$ in place of $p_i$. This is exact because $g_i + p_i c_i$ and $g_i + t_i c_i$ differ only for $a_i = b_i = 1$, where $g_i = 1$
+already. The look-ahead is done in two levels: $c_3$ and $c_4$ are formed from the 2-bit group signals $G$, $T$ and from $c_1$, $c_2$, so no gate
+needs more than two series transistors. Bit 0 has no $\overline{g_0}$ because $c_1$ comes directly from the mirror gate on $a_0$, $b_0$, $c_0$.
+The blocks are \texttt{pg0} (12 transistors), three \texttt{pg} (24 each), \texttt{carry4} (96) and four \texttt{sum} (8 each), 212 transistors in total.
+The longest path in gates is $c_0$ or $a_0$, $b_0$ to $\overline{c_1}$, $c_1$, $\overline{c_3}$, $c_3$, $s_3$ (five gates); a path of the same length runs from
+$a_2$, $b_2$ through $\overline{t_2}$, $T_{21}$, $\overline{c_3}$, $c_3$ to $s_3$, and Section~\ref{sec:t} shows that this second one is the slowest.
+
+\section{Gates and sizing}\label{sec:g}
+Table~\ref{tab:g} lists the gates with their widths. The sizing was done in two steps. First, a base set with about equal pull-up and
+pull-down strength (pMOS twice the nMOS width, series devices doubled) was scaled as a whole. In the registered circuit at $T$ = 900\,ps
+(sizing v1, 37 hand-picked transitions) the full base widths gave a worst clock-to-output time of
+813.1\,ps (largest $t_{clk-q}$ 269.1\,ps) and half the widths 756.4\,ps (largest $t_{clk-q}$ 212.6\,ps).
+The adder delay itself hardly changed (568.2 against 577.1\,ps), because every gate drives gates scaled by the same factor,
+but the wider gates loaded the input flip-flops more; the half set was kept
+(\texttt{logs/vlsz1\_logs/sz1\_m2/cand\_k1\_T900.log}, \texttt{cand\_k0.5\_T900.log}).
+Second (final sizing), the gates on the critical path are drawn $k$ times in parallel: the same cell with the same inputs and output, so the
+transistor width is $k$ times larger while the logic and the tallest stack of two stay unchanged. The copies were chosen by a greedy search on the
+extracted layout (\texttt{04\_postlayout/size\_search.py}, \texttt{logs/m4/size\_search*.log}); widening the sum gates or all adder gates made the circuit
+slower. Copies (\texttt{02\_spice/lib/sizes.json}): \texttt{carry4.Xa3} $\times$2, \texttt{carry4.Xi1} $\times$2, \texttt{carry4.Xi3} $\times$3, \texttt{carry4.Xm} $\times$3, \texttt{carry4.Xo2} $\times$2, \texttt{dff.Xck1} $\times$3, \texttt{dff.Xi1} $\times$2, \texttt{dff.Xi3} $\times$2, \texttt{dff.Xt3} $\times$2, \texttt{pg.Xg} $\times$2, \texttt{pg.Xt} $\times$2. The schematic clock limit went from 805\,ps (sizing v1) to 751\,ps,
+the post-layout limit from 1256\,ps to 983\,ps (with the compact floor plan). The cost is a larger setup time of the flip-flop, because the
+doubled master inverter loads the master node (58.3\,ps against 27.6\,ps), and more area and power.
+\begin{table}[h]\centering\small
+\caption{Gates of the adder, final sizing. Widths in $\lambda$, $L = 2\lambda$. Count includes the parallel copies; total width counts every transistor once.}\label{tab:g}
+\begin{tabular}{lrrrrrrrl}\toprule
+Gate & T & $W_p$ & $W_n$ & W/gate & Count & T total & W total & Used for \\\midrule
+\texttt{nand2} & 4 & 10 & 10 & 40 & 6 & 24 & 240 & $\overline{g_1}..\overline{g_3}$ \\
+\texttt{nor2} & 4 & 20 & 5 & 50 & 9 & 36 & 450 & $\overline{t_0}..\overline{t_3}$, $T_{21}$, $T_{32}$ \\
+\texttt{aoi21} & 6 & 20 & 5/10 & 85 & 7 & 42 & 595 & $p_0..p_3$, $\overline{c_3}$, $\overline{c_4}$ \\
+\texttt{oai21} & 6 & 10/20 & 10 & 80 & 4 & 24 & 320 & $c_2$, $G_{21}$, $G_{32}$ \\
+\texttt{aoi22} & 8 & 20 & 10 & 120 & 4 & 32 & 480 & $s_0..s_3$ \\
+\texttt{maj} & 10 & 20 & 10 & 150 & 3 & 30 & 450 & $\overline{c_1}$ \\
+\texttt{inv} & 2 & 10 & 5 & 15 & 12 & 24 & 180 & $\overline{p_i}$, $\overline{c_0}$, $c_1$, $\overline{c_2}$, $c_3$, $c_4$ \\
+\midrule
+Adder & & & & & & 212 & 2715 & \\\bottomrule
+\end{tabular}\end{table}
+
+As an area measure before layout, the adder has a total transistor width of 2715$\lambda$ = 244.35\,\textmu m, and the complete circuit of Fig.~1(i) of the handout (14 flip-flops and the adder, 632 transistors) has 8175$\lambda$ = 735.75\,\textmu m (\texttt{logs/m2/area.log}).
+
+\section{Functional verification}
+Each deck applies its vectors with 50\,ps edges, samples every checked node 1.425\,ns after the inputs change and counts a sample as wrong unless it is
+within 0.18\,V of the expected rail. Expected values come from the Boolean equations above, evaluated by the helper \texttt{02\_spice/cla/run\_cla.py}.
+Each checker is run a second time with inverted expected values and must then flag every sample (Table~\ref{tab:v}). Block outputs are loaded
+by the handout's inverter ($W_p/W_n$ = 20$\lambda$/10$\lambda$).
+\begin{table}[h]\centering\small
+\caption{Block simulations (logs \texttt{logs/m2/<deck>.log}).}\label{tab:v}
+\begin{tabular}{lp{8.2cm}rrr}\toprule
+Deck & What is checked & Samples & Errors & Negative test \\\midrule
+\texttt{gates\_func} & truth table of each of the 7 gate types, 16 input combinations & 112 & 0 & 112 of 112 \\
+\texttt{pg\_func} & \texttt{pg} and \texttt{pg0}: $\overline{g}$, $\overline{t}$, $p$, $\overline{p}$, 9 vectors & 63 & 0 & 63 of 63 \\
+\texttt{sum\_func} & \texttt{sum}: $s = p \oplus c$, 9 vectors & 9 & 0 & 9 of 9 \\
+\texttt{carry\_func} & \texttt{carry4}: all carries, their complements, $G_{21}$, $T_{21}$, $G_{32}$, $T_{32}$, all 512 $(A,B,C_0)$ & 6656 & 0 & 6656 of 6656 \\
+\texttt{cla4\_func} & \texttt{cla4}: $S_0..S_3$, $C_4$ and internal $p$, $\overline{p}$, $\overline{t}$, $\overline{g}$, all 512 $(A,B,C_0)$ & 10240 & 0 & 10240 of 10240 \\
+\bottomrule
+\end{tabular}\end{table}
+
+The registered circuit (9 input flip-flops, adder, 5 output flip-flops) was run with the handout's vector ($A$ = 1111, $B$ = 0000, $C_0$ toggling)
+followed by 16 random vectors, at $T$ = 751\,ps and at $T$ = 2000\,ps: 0 wrong samples of 100 in both runs, and 100 of 100 flagged in the negative test
+(\texttt{reg\_func\_T751.log}, \texttt{reg\_func\_T2000.log}). Figures~\ref{fig:pg} to \ref{fig:func} show waveforms.
+The Xschem drawings of the flip-flop, the adder and the registered circuit were netlisted and compared with the library by
+\texttt{tools/flat\_lvs.py}: all three match (30, 212 and 632 MOSFETs, drawn with the parallel copies), and a copy in which the pMOS on input $a$ of the NOR2, OAI21 and AOI22 cells is 30$\lambda$ wide instead of 20$\lambda$ is
+reported as a mismatch (\texttt{logs/m2/xschem\_lvs.log}).
+
+\section{Timing of the registered circuit}\label{sec:t}
+Method. Rising clock edges are at 1\,ns + $nT$; the data pins change $T/2$ before an edge; clock and data sources have 50\,ps edges.
+$t_{clk-q}$ is taken from the clock to the first launching flip-flop output, and $t_{pd}$ from there to the \emph{last} 50\,\% crossing of the slowest
+adder output, so a glitch that recovers late counts. The outputs see the D inputs of the output flip-flops.
+
+Choice of transitions. A first set of 37 hand-picked transitions (carry from $C_0$, generate and propagate changes at each bit) was not enough:
+a check with 120 random vectors found a slower transition. The transitions were therefore chosen in two steps.
+First, all 261632 input transitions were ranked by a gate-level model with rough per-gate delays (\texttt{02\_spice/cla/screen.py}; this model is only a
+filter, no number from it is reported). Second, 300 of the latest ones (200 from the top group, 100 from the next) were simulated in NGSPICE at
+$T$ = 900\,ps; the six slowest are in Table~\ref{tab:w}. The slowest transitions all end with $s_3$ rising after $a_2$ and $b_2$ have both gone to 0 while a
+carry arrives from the lower bits: $\overline{t_2}$ rises through the two series pMOS of the NOR2 while it drives four gates, then $T_{21}$,
+$\overline{c_3}$, $c_3$ and the sum gate follow. This is not a proof that no slower transition exists; it is the worst of the transitions that were simulated (300 screened, the hand-picked
+and random sets, and the post-layout worst set).
+\begin{table}[h]\centering\small
+\caption{Slowest transitions found (NGSPICE, $T$ = 900\,ps, \texttt{logs/m2/reg\_screen\_T900.log}). Vectors are $A$, $B$, $C_0$ in hex.}\label{tab:w}
+\begin{tabular}{rllrrrr}\toprule
+Rank & From & To & Output & $t_{clk-q}$ (ps) & $t_{pd}$ (ps) & clock to output (ps) \\\midrule
+1 & 7, A, 0 & B, 3, 1 & s3 & 141.2 & 557.6 & 698.8 \\
+2 & 6, A, 0 & 3, B, 1 & s3 & 144.2 & 554.3 & 698.5 \\
+3 & 7, C, 0 & B, 3, 1 & s3 & 141.2 & 553.2 & 694.4 \\
+4 & 6, D, 0 & B, 3, 1 & s3 & 141.2 & 549.6 & 690.8 \\
+5 & 2, E, 0 & B, 3, 1 & s3 & 140.4 & 543.7 & 684.1 \\
+6 & E, 3, 1 & 3, A, 1 & s3 & 144.2 & 538.4 & 682.6 \\
+\bottomrule
+\end{tabular}\end{table}
+
+Results at the clock limit ($T$ = 751\,ps, \texttt{logs/m2/reg\_crit\_T751.log}, 104 vectors, 520 samples, 0 errors: the 12 slowest screened ones as pairs, the hand-picked set, 16 random and the 13 post-layout worst pairs):
+\begin{itemize}\setlength\itemsep{0pt}
+\item Worst case: 7, A, 0 to B, 3, 1, output s3: $t_{clk-q}$ = 141.2\,ps, $t_{pd,max}$ = 555.2\,ps, clock to output 696.4\,ps. The largest $t_{clk-q}$ of any input flip-flop is 190.9\,ps (the $a_0$, $b_0$ flip-flops drive the most gates).
+\item Handout transition $A$ = 1111, $B$ = 0000: $C_0$ 0 to 1 gives $t_{pd}$ = 366.5\,ps (slowest output c4, clock to output 533.9\,ps); $C_0$ 1 to 0 gives 473.1\,ps (slowest output s3, clock to output 619.7\,ps). It is not the slowest transition.
+\item Clock limit by simulation: the smallest period, in 1\,ps steps, at which every captured output of these vectors is within 0.18\,V of the right rail is
+751\,ps (1332\,MHz); at 750\,ps 1 sample is wrong (\texttt{logs/m2/reg\_tmin\_T751.log}). 120 further random vectors at 751\,ps give 0 errors, worst clock to output 691.9\,ps (\texttt{reg\_confirm\_T751.log}).
+\item $f_{max}$ by the textbook formula (TA): $1/(t_{clk-q} + t_{pd,max} + t_{setup})$ = 1/(141.2 + 555.2 + 58.3)\,ps = 1/754.7\,ps = 1325\,MHz.
+\item $f_{max}$ as written in the handout's question 10: $1/(t_{pd,max} + t_{setup} + t_{hold})$ = 1/(555.2 + 58.3 + 24.5)\,ps = 1/638.0\,ps = 1567\,MHz. This form leaves out $t_{clk-q}$, so the circuit does not work at that frequency; the simulated limit is 751\,ps.
+\item Setup in the circuit: simulated limit minus worst clock-to-output time = 751 $-$ 696.4 = 54.6\,ps, close to the 58.3\,ps measured on the flip-flop alone with a 50\,ps data edge.
+\item Hold: the earliest change of any adder output is 212.0\,ps after the clock (F, 0, 1 to F, 0, 0), against $t_{hold}$ = 24.5\,ps: margin 187.5\,ps. The functional run at $T$ = 2000\,ps, where only a hold failure could cause an error, has 0 errors.
+\end{itemize}
+The schematic power of the whole circuit over the handout vector and 16 random vectors (19 cycles) is 5.859\,mW at $T$ = 751\,ps (\texttt{logs/m2/reg\_power\_T751.log}).
+
+\section{Post-layout summary}\label{sec:post}
+All 20 layout cells (leaf gates, flip-flop, blocks, adder, the full circuit of Fig.~1(i) and the Part II cells) have 0 DRC errors, every
+extracted transistor body on its rail, an LVS match against \texttt{02\_spice/lib}, and a deliberate one-width error reported as a mismatch
+(\texttt{logs/m4/cells.log}). The extracted full circuit (compact floor plan, 2824\,$\times$\,832\,$\lambda$ = 254\,$\times$\,75\,\textmu m) was run with the same 104
+vectors: $t_{pd,max}$ = 734.8\,ps (7, A, 0 to B, 3, 1, s3, launch $t_{clk-q}$ 187.2\,ps), worst clock to output 922.0\,ps, simulated clock limit 983\,ps (1017\,MHz; 982\,ps fails with 1 wrong sample)
+(\texttt{logs/m4/post\_crit\_T983.log}, \texttt{post\_tmin\_T983.log}). The extracted flip-flop has $t_{clk-q}$ 191.5/158.0\,ps, setup 22.5/79.1\,ps, hold -8.6/32.3\,ps (\texttt{logs/m4/dffpost\_summary.log}).
+Textbook formula: 1/(187.2 + 734.8 + 79.1)\,ps = 999\,MHz. Earliest output change 276.0\,ps after the clock against a hold time of 32.3\,ps.
+Average power at 983\,ps: 6.188\,mW, PDP = 6.188\,mW $\times$ 734.8\,ps = 4.55\,pJ (\texttt{logs/m4/post\_power\_T983.log}).
+
+\begin{figure}[p]\centering
+\includegraphics[width=0.48\textwidth]{../07_figures/m2/fig_M2_pg.pdf}\hfill\includegraphics[width=0.48\textwidth]{../07_figures/m2/fig_M2_sum.pdf}
+\caption{Left: P/G block, $a$, $b$, $\overline{g}$ and $p$ (offset by 6, 4, 2, 0\,V). Right: sum block, $p$, $c$ and $s$.}\label{fig:pg}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=0.48\textwidth]{../07_figures/m2/fig_M2_carry.pdf}\hfill\includegraphics[width=0.48\textwidth]{../07_figures/m2/fig_M2_reg_func.pdf}
+\caption{Left: carry block; between 45 and 48\,ns $A$ = 1111, $B$ = 0000 and $c_1$, $c_3$, $c_4$ follow $c_0$. Right: registered circuit with the handout vector at the clock limit: clock, $C_0$ pin, registered $S_3$ and $C_4$.}\label{fig:func}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=0.6\textwidth]{../07_figures/m2/fig_M2_reg_crit.pdf}
+\caption{Worst transition found, at the clock limit: clock, output of the $a_2$ flip-flop, $c_3$ and $s_3$. The launching edge is at 1.751\,ns.}\label{fig:crit}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=0.47\textwidth]{../07_figures/m2/sch_maj.pdf}\hfill\includegraphics[width=0.47\textwidth]{../07_figures/m2/sch_aoi22.pdf}\\[4pt]
+\includegraphics[width=0.47\textwidth]{../07_figures/m2/sch_aoi21.pdf}\hfill\includegraphics[width=0.47\textwidth]{../07_figures/m2/sch_oai21.pdf}
+\caption{Xschem drawings of the mirror carry gate, AOI22, AOI21 and OAI21 (W/L in $\lambda$).}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=0.9\textwidth]{../07_figures/m2/sch_carry4.pdf}\\[4pt]\includegraphics[width=0.9\textwidth]{../07_figures/m2/sch_cla4.pdf}
+\caption{Xschem drawings of the carry block and of the adder (with the parallel copies, suffix \_2, \_3).}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=0.85\textwidth]{../07_figures/m2/sch_cla4_reg.pdf}
+\caption{Xschem drawing of the registered circuit, Fig.~1(i) of the handout.}
+\end{figure}
+\clearpage
+\section{Netlists (from \texttt{02\_spice/lib/cla.sp} and \texttt{dff.sp}; geometry continuation lines left out)}
+\begin{lstlisting}
+.subckt dff d clk q vdd wo=1
+* D-17: Xck1 drawn 3 times in parallel (k x width)
+Xck1 clk cb vdd inv wn=10 wp=20
+Xck1_2 clk cb vdd inv wn=10 wp=20
+Xck1_3 clk cb vdd inv wn=10 wp=20
+Xck2 cb ci vdd inv wn=10 wp=20
+Xt1 d m1 cb ci vdd tg wn=10 wp=20
+* D-17: Xi1 drawn 2 times in parallel (k x width)
+Xi1 m1 m2 vdd inv wn=10 wp=20
+Xi1_2 m1 m2 vdd inv wn=10 wp=20
+Xi2 m2 m1f vdd inv wn=5 wp=10
+Xt2 m1f m1 ci cb vdd tg wn=5 wp=10
+* D-17: Xt3 drawn 2 times in parallel (k x width)
+Xt3 m2 s1 ci cb vdd tg wn=10 wp=20
+Xt3_2 m2 s1 ci cb vdd tg wn=10 wp=20
+* D-17: Xi3 drawn 2 times in parallel (k x width)
+Xi3 s1 q vdd inv wn={10*wo} wp={20*wo}
+Xi3_2 s1 q vdd inv wn={10*wo} wp={20*wo}
+Xi4 q s1f vdd inv wn=5 wp=10
+Xt4 s1f s1 cb ci vdd tg wn=5 wp=10
+.ends dff
+\end{lstlisting}
+\begin{lstlisting}
+.subckt nand2 a b y vdd
+MP1 y a vdd vdd CMOSP W={10*LAMBDA} L={2*LAMBDA}
+MP2 y b vdd vdd CMOSP W={10*LAMBDA} L={2*LAMBDA}
+MN1 y b n1 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN2 n1 a 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+.ends nand2
+
+.subckt nor2 a b y vdd
+MP1 m a vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP2 y b m vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MN1 y a 0 0 CMOSN W={5*LAMBDA} L={2*LAMBDA}
+MN2 y b 0 0 CMOSN W={5*LAMBDA} L={2*LAMBDA}
+.ends nor2
+
+.subckt aoi21 a b c y vdd
+MP1 m c vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP2 y a m vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP3 y b m vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MN1 y b n1 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN2 n1 a 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN3 y c 0 0 CMOSN W={5*LAMBDA} L={2*LAMBDA}
+.ends aoi21
+
+.subckt oai21 a b c y vdd
+MP1 m a vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP2 y b m vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP3 y c vdd vdd CMOSP W={10*LAMBDA} L={2*LAMBDA}
+MN1 y a n1 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN2 y b n1 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN3 n1 c 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+.ends oai21
+
+.subckt aoi22 a b c d y vdd
+MP1 m a vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP2 m b vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP3 y c m vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP4 y d m vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MN1 y b n1 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN2 n1 a 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN3 y d n2 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN4 n2 c 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+.ends aoi22
+
+.subckt maj a b c y vdd
+MP1 m1 a vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP2 m1 b vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP3 y c m1 vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP4 m2 b vdd vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MP5 y a m2 vdd CMOSP W={20*LAMBDA} L={2*LAMBDA}
+MN1 n1 a 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN2 n1 b 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN3 y c n1 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN4 n2 b 0 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+MN5 y a n2 0 CMOSN W={10*LAMBDA} L={2*LAMBDA}
+.ends maj
+\end{lstlisting}
+\begin{lstlisting}
+.subckt pg a b gb tb p pb vdd
+* D-17: Xg drawn 2 times in parallel (k x width)
+Xg a b gb vdd nand2
+Xg_2 a b gb vdd nand2
+* D-17: Xt drawn 2 times in parallel (k x width)
+Xt a b tb vdd nor2
+Xt_2 a b tb vdd nor2
+Xp a b tb p vdd aoi21
+Xi p pb vdd inv wn=5 wp=10
+.ends pg
+
+.subckt pg0 a b tb p pb vdd
+Xt a b tb vdd nor2
+Xp a b tb p vdd aoi21
+Xi p pb vdd inv wn=5 wp=10
+.ends pg0
+
+.subckt carry4 a0 b0 c0 gb1 gb2 gb3 tb1 tb2 tb3 c0b c1b c1 c2b c2 c3b c3 c4 vdd
+Xi0 c0 c0b vdd inv wn=5 wp=10
+* D-17: Xm drawn 3 times in parallel (k x width)
+Xm a0 b0 c0 c1b vdd maj
+Xm_2 a0 b0 c0 c1b vdd maj
+Xm_3 a0 b0 c0 c1b vdd maj
+* D-17: Xi1 drawn 2 times in parallel (k x width)
+Xi1 c1b c1 vdd inv wn=5 wp=10
+Xi1_2 c1b c1 vdd inv wn=5 wp=10
+* D-17: Xo2 drawn 2 times in parallel (k x width)
+Xo2 tb1 c1b gb1 c2 vdd oai21
+Xo2_2 tb1 c1b gb1 c2 vdd oai21
+Xi2 c2 c2b vdd inv wn=5 wp=10
+Xg21 tb2 gb1 gb2 g21 vdd oai21
+Xt21 tb2 tb1 t21 vdd nor2
+Xg32 tb3 gb2 gb3 g32 vdd oai21
+Xt32 tb3 tb2 t32 vdd nor2
+* D-17: Xa3 drawn 2 times in parallel (k x width)
+Xa3 t21 c1 g21 c3b vdd aoi21
+Xa3_2 t21 c1 g21 c3b vdd aoi21
+* D-17: Xi3 drawn 3 times in parallel (k x width)
+Xi3 c3b c3 vdd inv wn=5 wp=10
+Xi3_2 c3b c3 vdd inv wn=5 wp=10
+Xi3_3 c3b c3 vdd inv wn=5 wp=10
+Xa4 t32 c2 g32 c4b vdd aoi21
+Xi4 c4b c4 vdd inv wn=5 wp=10
+.ends carry4
+
+.subckt sum pb cb p c s vdd
+Xx pb cb p c s vdd aoi22
+.ends sum
+
+.subckt cla4 a0 a1 a2 a3 b0 b1 b2 b3 c0 s0 s1 s2 s3 c4 vdd
+Xpg0 a0 b0 tb0 p0 pb0 vdd pg0
+Xpg1 a1 b1 gb1 tb1 p1 pb1 vdd pg
+Xpg2 a2 b2 gb2 tb2 p2 pb2 vdd pg
+Xpg3 a3 b3 gb3 tb3 p3 pb3 vdd pg
+Xc a0 b0 c0 gb1 gb2 gb3 tb1 tb2 tb3 c0b c1b c1 c2b c2 c3b c3 c4 vdd carry4
+Xs0 pb0 c0b p0 c0 s0 vdd sum
+Xs1 pb1 c1b p1 c1 s1 vdd sum
+Xs2 pb2 c2b p2 c2 s2 vdd sum
+Xs3 pb3 c3b p3 c3 s3 vdd sum
+.ends cla4
+
+.subckt cla4_reg a0 a1 a2 a3 b0 b1 b2 b3 c0 clk qs0 qs1 qs2 qs3 qc4 vdd
+Xfa0 a0 clk ar0 vdd dff
+Xfa1 a1 clk ar1 vdd dff
+Xfa2 a2 clk ar2 vdd dff
+Xfa3 a3 clk ar3 vdd dff
+Xfb0 b0 clk br0 vdd dff
+Xfb1 b1 clk br1 vdd dff
+Xfb2 b2 clk br2 vdd dff
+Xfb3 b3 clk br3 vdd dff
+Xfc0 c0 clk cr vdd dff
+Xadd ar0 ar1 ar2 ar3 br0 br1 br2 br3 cr s0 s1 s2 s3 c4 vdd cla4
+Xfs0 s0 clk qs0 vdd dff
+Xfs1 s1 clk qs1 vdd dff
+Xfs2 s2 clk qs2 vdd dff
+Xfs3 s3 clk qs3 vdd dff
+Xfc4 c4 clk qc4 vdd dff
+.ends cla4_reg
+\end{lstlisting}
+
+\end{document}

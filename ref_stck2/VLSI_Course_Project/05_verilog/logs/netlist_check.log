@@ -1,0 +1,12 @@
+block pg     instances=4
+block pg0    instances=3
+block carry4 instances=13
+block sum    instances=1
+block cla4   instances=9
+block nand2  instances=0
+block nor2   instances=0
+block aoi21  instances=0
+block oai21  instances=0
+block aoi22  instances=0
+block maj    instances=0
+RESULT check_netlist: instances compared=30 differences=0 MATCH

@@ -1,0 +1,75 @@
+======================================================================
+LAYOUT-VERSUS-SCHEMATIC (LVS) REPORT: REFERENCE INVERTER (inv_10_20)
+======================================================================
+Date / Time     : 2026-11-15
+Layout Cell     : 03_magic/cells/inv_10_20.mag (extracted to inv_10_20_lvs.spice)
+Schematic Subckt: spice/gates/inv.sp (.subckt inv in out vdd)
+Technology      : TSMC 180nm SCMOS DEEP (SCN6M_DEEP.09.tech27)
+
+1. SUBCIRCUIT COMPARISON SUMMARY
+----------------------------------------------------------------------
+Parameter                 Schematic (inv)          Layout (inv_10_20)
+----------------------------------------------------------------------
+Subcircuit Name           inv                      inv_10_20
+Total Devices             2                        2
+  - NMOS (CMOSN)          1                        1
+  - PMOS (CMOSP)          1                        1
+Total Electrical Nets     4 (in, out, vdd, 0)      4 (a, y, vdd, gnd)
+Power Supplies            vdd                      vdd
+Ground References         0 (gnd)                  gnd
+
+2. PIN CORRESPONDENCE & MAPPING
+----------------------------------------------------------------------
+Schematic Pin             Layout Port              Direction / Function
+----------------------------------------------------------------------
+in                        a                        Input Gate Terminal
+out                       y                        Output Drain Terminal
+vdd                       vdd                      Power Rail (1.8 V)
+0                         gnd                      Ground Rail (0.0 V)
+
+Pin mapping is 1-to-1 bijective and structurally equivalent.
+
+3. DEVICE-BY-DEVICE TOPOLOGICAL & GEOMETRIC VERIFICATION
+----------------------------------------------------------------------
+[Device 1: PMOS Pull-Up]
+  Schematic Instance : MP
+  Layout Instance    : M1001
+  Model Type         : CMOSP (BSIM3v3.2 Level 8)
+  Gate Connection    : in  <--> a       (MATCH)
+  Drain Connection   : out <--> y       (MATCH)
+  Source Connection  : vdd <--> vdd     (MATCH)
+  Bulk Connection    : vdd <--> vdd     (MATCH - tied to N-well tap)
+  Channel Width (W)  : 20 * 0.09u = 1.80 um  <--> 1.80 um  (MATCH)
+  Channel Length (L) :  2 * 0.09u = 0.18 um  <--> 0.18 um  (MATCH)
+  Result             : EXACT MATCH
+
+[Device 2: NMOS Pull-Down]
+  Schematic Instance : MN
+  Layout Instance    : M1000
+  Model Type         : CMOSN (BSIM3v3.2 Level 8)
+  Gate Connection    : in  <--> a       (MATCH)
+  Drain Connection   : out <--> y       (MATCH)
+  Source Connection  : 0   <--> gnd     (MATCH)
+  Bulk Connection    : 0   <--> gnd     (MATCH - tied to P-substrate tap)
+  Channel Width (W)  : 10 * 0.09u = 0.90 um  <--> 0.90 um  (MATCH)
+  Channel Length (L) :  2 * 0.09u = 0.18 um  <--> 0.18 um  (MATCH)
+  Result             : EXACT MATCH
+
+4. PARASITIC EXTRACTION SUMMARY
+----------------------------------------------------------------------
+Extraction File     : magic/extracted/inv_10_20_pex.sp
+Extracted Devices   : 1 NMOS, 1 PMOS
+Extracted Caps      : 7 parasitic lumped capacitances (C0 to C6)
+  - C_vdd_gnd       : 1.33 fF
+  - C_a_gnd         : 0.23 fF
+  - C_y_gnd         : 0.13 fF
+  - C_y_a           : 0.07 fF (gate-drain overlap/coupling)
+  - C_vdd_a         : 0.06 fF
+  - C_vdd_y         : 0.02 fF
+  - C_gnd_gnd       : 0.02 fF
+
+5. FINAL VERDICT
+----------------------------------------------------------------------
+LVS STATUS : MATCH (Circuits and Netlists match uniquely)
+DRC STATUS : CLEAN (0 errors)
+======================================================================

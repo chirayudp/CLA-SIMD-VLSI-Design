@@ -1,0 +1,72 @@
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: * =============================================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+vhi                                        1.8
+vlo                                          0
+xaoi21.m                                   1.8
+y_aoi21                                    1.8
+xaoi21.n1                               1.4174
+ld1                                8.24396e-09
+xoai21.m                                   1.8
+y_oai21                                    1.8
+xoai21.n1                          1.51118e-08
+ld2                                7.11606e-09
+xaoi22.m                                   1.8
+y_aoi22                                    1.8
+xaoi22.n1                              1.41468
+xaoi22.n2                            0.0387755
+ld3                                7.11605e-09
+xmaj.m1                                    1.8
+y_maj                                      1.8
+xmaj.m2                                    1.8
+xmaj.n1                            7.55588e-09
+xmaj.n2                            7.55588e-09
+ld4                                7.11606e-09
+vlo#branch                                   0
+vhi#branch                                   0
+va#branch                                    0
+vdd#branch                        -1.44246e-10
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1426
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+tphl_aoi21          =  6.623985e-11 targ=  2.066240e-09 trig=  2.000000e-09
+tplh_aoi21          =  1.012322e-10 targ=  4.101232e-09 trig=  4.000000e-09
+tphl_oai21          =  7.895595e-11 targ=  2.078956e-09 trig=  2.000000e-09
+tplh_oai21          =  9.820449e-11 targ=  4.098204e-09 trig=  4.000000e-09
+tphl_aoi22          =  1.093916e-10 targ=  2.109392e-09 trig=  2.000000e-09
+tplh_aoi22          =  1.073052e-10 targ=  4.107305e-09 trig=  4.000000e-09
+tphl_maj            =  9.944953e-11 targ=  2.099450e-09 trig=  2.000000e-09
+tplh_maj            =  9.409345e-11 targ=  4.094093e-09 trig=  4.000000e-09
+tphl_aoi21 = 6.623985e-11
+tplh_aoi21 = 1.012322e-10
+tpd_aoi21 = 8.373602e-11
+tphl_oai21 = 7.895595e-11
+tplh_oai21 = 9.820449e-11
+tpd_oai21 = 8.858022e-11
+tphl_aoi22 = 1.093916e-10
+tplh_aoi22 = 1.073052e-10
+tpd_aoi22 = 1.083484e-10
+tphl_maj = 9.944953e-11
+tplh_maj = 9.409345e-11
+tpd_maj = 9.677149e-11
+pavg_total          =  6.459401e-05 from=  0.000000e+00 to=  6.002500e-09
+
+The file "07_figures/complex_gates_waveform.eps" may be printed on a postscript printer.
+ngspice-42 done

@@ -1,0 +1,62 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * post-layout copy written by 04_postlayout/run_dff_post.py
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.m2                            8.36965e-09
+xdut.m1                                    1.8
+xdut.m1f                                   1.8
+q                                          1.8
+xdut.s1                            2.23853e-08
+xdut.s1f                             1.632e-08
+xdut.ci                            7.35324e-09
+ql                                 7.11605e-09
+vd#branch                         -5.40018e-12
+vclk#branch                                  0
+vdd#branch                        -1.71446e-10
+
+ Reference value :  6.56000e-12
+ Reference value :  3.85600e-11
+ Reference value :  7.05600e-11
+ Reference value :  4.18560e-10
+ Reference value :  4.52560e-10
+ Reference value :  4.84560e-10
+ Reference value :  5.16560e-10
+ Reference value :  2.59600e-09
+ Reference value :  4.06400e-09
+No. of Data Rows : 2139
+
+  Measurements for Transient Analysis
+
+tcq                 =  1.579881e-10 targ=  3.157988e-09 trig=  3.000000e-09
+tdcm                =  8.000000e-10 targ=  3.000000e-09 trig=  2.200000e-09
+qend                =  4.670893e-08
+
+
+Total analysis time (seconds) = 2.373
+
+Total elapsed time (seconds) = 2.382 
+
+Total DRAM available = 8022.441 MB.
+DRAM currently available = 7362.645 MB.
+Maximum ngspice program size =   29.828 MB.
+Current ngspice program size =   12.566 MB.
+
+Shared ngspice pages =   10.191 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.504 MB.
+

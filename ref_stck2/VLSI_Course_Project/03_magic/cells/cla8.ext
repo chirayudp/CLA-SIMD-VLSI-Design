@@ -1,0 +1,256 @@
+timestamp 1794443362
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use cla4 xlo 1 0 0 0 1 0
+use cla4 xhi 1 0 0 0 1 205
+port "b3" 12 1856 26 1856 26 m2
+port "a3" 4 1840 26 1840 26 m2
+port "cin" 17 1552 30 1552 30 m2
+port "a0" 1 1536 30 1536 30 m2
+port "b0" 9 1520 30 1520 30 m2
+port "s0" 18 2376 36 2376 36 m2
+port "s3" 21 2152 36 2152 36 m2
+port "b1" 10 400 26 400 26 m2
+port "a1" 2 384 26 384 26 m2
+port "b2" 11 32 26 32 26 m2
+port "a2" 3 16 26 16 26 m2
+port "s1" 19 696 36 696 36 m2
+port "s2" 20 328 36 328 36 m2
+port "b7" 16 1856 231 1856 231 m2
+port "a7" 8 1840 231 1840 231 m2
+port "c8" 27 760 227 760 227 m2
+port "s4" 22 2376 241 2376 241 m2
+port "s7" 25 2152 241 2152 241 m2
+port "a4" 5 1536 235 1536 235 m2
+port "b4" 13 1520 235 1520 235 m2
+port "b5" 14 400 231 400 231 m2
+port "a5" 6 384 231 384 231 m2
+port "b6" 15 32 231 32 231 m2
+port "a6" 7 16 231 16 231 m2
+port "s5" 23 696 241 696 241 m2
+port "s6" 24 328 241 328 241 m2
+port "c4" 26 760 22 760 22 m2
+port "gnd" 29 1208 3 1208 3 m1
+port "vdd" 28 1208 73 1208 73 m1
+node "b3" 0 85.8285 1856 26 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a3" 0 85.8285 1840 26 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "cin" 0 85.8285 1552 30 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a0" 0 85.8285 1536 30 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b0" 0 85.8285 1520 30 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s0" 0 59.2668 2376 36 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s3" 0 59.2668 2152 36 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b1" 0 85.8285 400 26 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a1" 0 85.8285 384 26 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b2" 0 85.8285 32 26 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a2" 0 85.8285 16 26 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s1" 0 59.2668 696 36 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s2" 0 59.2668 328 36 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b7" 0 85.8285 1856 231 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a7" 0 85.8285 1840 231 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "c8" 0 85.8285 760 227 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s4" 0 59.2668 2376 241 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s7" 0 59.2668 2152 241 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a4" 0 85.8285 1536 235 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b4" 0 85.8285 1520 235 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b5" 0 85.8285 400 231 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a5" 0 85.8285 384 231 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "b6" 0 85.8285 32 231 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "a6" 0 85.8285 16 231 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s5" 0 59.2668 696 241 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "s6" 0 59.2668 328 241 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "c4" 36 3632.93 760 22 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1022 688 2446 1632 650 434 0 0 0 0
+node "gnd" 67 19723.5 1208 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 30330 10122 0 0 0 0 0 0 0 0 0 0
+node "vdd" 67 881.59 1208 73 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 30330 10122 0 0 0 0 0 0 0 0 0 0
+node "w_0_38#" 54743 99491.8 0 38 nw 0 0 0 0 99056 4914 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_243#" 54743 99491.8 0 243 nw 0 0 0 0 99056 4914 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "w_0_38#" "c4" 381.56
+cap "vdd" "gnd" 82.476
+cap "w_0_38#" "s3" 26.5617
+cap "s6" "w_0_243#" 26.5617
+cap "s7" "w_0_243#" 26.5617
+cap "vdd" "w_0_243#" 9420.95
+cap "s4" "w_0_243#" 26.5617
+cap "s5" "w_0_243#" 26.5617
+cap "gnd" "c4" 9.7182
+cap "w_0_38#" "s2" 26.5617
+cap "s1" "w_0_38#" 26.5617
+cap "vdd" "w_0_38#" 9420.95
+cap "c4" "w_0_243#" 411.87
+cap "vdd" "c4" 201.947
+cap "w_0_38#" "s0" 26.5617
+subcap "w_0_38#" -95868.3
+cap "xlo/xs2/vdd" "xlo/s2" -26.5617
+subcap "s1" -109.373
+subcap "c4" -3208.93
+cap "xlo/c4" "xlo/xs1/vdd" -90.9072
+cap "xlo/xc/c4b" "xlo/c4" 107.611
+cap "xlo/s1" "xlo/xs1/vdd" -26.5617
+cap "xlo/xc/c2" "xlo/xs1/vdd" 5.68434e-14
+subcap "gnd" -19366.3
+cap "xlo/xpg3/xi/vdd" "xlo/s3" -26.5617
+cap "xlo/xpg0/xi/vdd" "xlo/s0" -26.5617
+cap "c4" "xlo/tb1" 54.6102
+cap "xlo/tb2" "c4" 54.6102
+cap "c4" "xlo/gb1" 54.6102
+cap "xlo/c2" "c4" 54.6102
+cap "xlo/c1b" "c4" 54.6102
+cap "c4" "xlo/gb2" 54.6102
+cap "xlo/c1" "c4" 96.6316
+cap "c4" "xlo/c2b" 54.6102
+cap "c4" "xlo/c1" 136.286
+cap "c4" "xlo/c1" 136.286
+cap "c4" "xlo/c1" 136.286
+cap "xlo/c1" "c4" 136.286
+cap "xlo/c1" "c4" 86.9957
+subcap "w_0_243#" -95868.3
+cap "xhi/xs2/vdd" "xhi/s2" -26.5617
+subcap "s5" -109.373
+cap "xhi/xs1/vdd" "xhi/s1" -26.5617
+cap "c4" "xhi/a0" 122.326
+cap "xhi/b0" "c4" 122.326
+cap "c4" "xhi/xc/xm/y" 412.961
+cap "xhi/xc/xi3_3/vdd" "xhi/c0" -477.674
+cap "c4" "xhi/xc/xi3_3/gnd" -3.7064
+cap "c4" "xhi/xc/xi3_3/vdd" -30.0078
+cap "xhi/s3" "xhi/xpg3/xi/vdd" -26.5617
+cap "xhi/s0" "xhi/xpg0/xi/vdd" -26.5617
+cap "xhi/c0" "xhi/b0" 61.1631
+cap "xhi/c0" "xhi/c3b" 61.1631
+cap "xhi/c0" "xhi/c3" 61.1631
+cap "xhi/c0" "xhi/xc/c1b" 79.9308
+cap "xhi/c0" "xhi/tb3" 61.1631
+cap "xhi/c0" "xhi/gb3" 61.1631
+cap "xhi/c0" "xhi/a0" 61.1631
+merge "xhi/xs0/xx/vdd" "xhi/xpg0/xi/vdd" -199736 0 0 0 0 -198112 -9828 0 0 0 0 0 0 0 0 -29292 -9888 0 0 0 0 0 0 0 0 0 0
+merge "xhi/xpg0/xi/vdd" "xhi/xpg0/vdd"
+merge "xhi/xpg0/vdd" "xhi/xpg3/xi/vdd"
+merge "xhi/xpg3/xi/vdd" "xhi/xpg3/xt_2/vdd"
+merge "xhi/xpg3/xt_2/vdd" "xhi/xpg3/vdd"
+merge "xhi/xpg3/vdd" "xhi/xc/xi0/vdd"
+merge "xhi/xc/xi0/vdd" "xhi/xc/xm_3/vdd"
+merge "xhi/xc/xm_3/vdd" "xhi/xc/xm_2/vdd"
+merge "xhi/xc/xm_2/vdd" "xhi/xc/xi3_3/vdd"
+merge "xhi/xc/xi3_3/vdd" "xhi/xc/xi1_2/vdd"
+merge "xhi/xc/xi1_2/vdd" "xhi/xc/vdd"
+merge "xhi/xc/vdd" "xhi/vdd"
+merge "xhi/vdd" "xhi/xc/xo2_2/vdd"
+merge "xhi/xc/xo2_2/vdd" "xhi/xc/xg21/vdd"
+merge "xhi/xc/xg21/vdd" "xhi/xc/xg32/vdd"
+merge "xhi/xc/xg32/vdd" "xhi/xc/xi2/vdd"
+merge "xhi/xc/xi2/vdd" "xhi/xs1/vdd"
+merge "xhi/xs1/vdd" "xhi/xpg1/xp/vdd"
+merge "xhi/xpg1/xp/vdd" "xhi/xpg1/vdd"
+merge "xhi/xpg1/vdd" "xhi/xpg1/xg/vdd"
+merge "xhi/xpg1/xg/vdd" "xhi/xs2/vdd"
+merge "xhi/xs2/vdd" "xhi/xpg2/xp/vdd"
+merge "xhi/xpg2/xp/vdd" "xhi/xpg2/vdd"
+merge "xhi/xpg2/vdd" "xhi/xpg2/xg/vdd"
+merge "xhi/xpg2/xg/vdd" "w_0_243#"
+merge "w_0_243#" "xlo/xs0/xx/vdd"
+merge "xlo/xs0/xx/vdd" "xlo/xpg0/xi/vdd"
+merge "xlo/xpg0/xi/vdd" "xlo/xpg0/vdd"
+merge "xlo/xpg0/vdd" "xlo/xpg3/xi/vdd"
+merge "xlo/xpg3/xi/vdd" "xlo/xpg3/xt_2/vdd"
+merge "xlo/xpg3/xt_2/vdd" "xlo/xpg3/vdd"
+merge "xlo/xpg3/vdd" "xlo/xc/xi0/vdd"
+merge "xlo/xc/xi0/vdd" "xlo/xc/xm_3/vdd"
+merge "xlo/xc/xm_3/vdd" "xlo/xc/xm_2/vdd"
+merge "xlo/xc/xm_2/vdd" "xlo/xc/xi3_3/vdd"
+merge "xlo/xc/xi3_3/vdd" "xlo/xc/xi1_2/vdd"
+merge "xlo/xc/xi1_2/vdd" "xlo/xc/vdd"
+merge "xlo/xc/vdd" "xlo/vdd"
+merge "xlo/vdd" "xlo/xc/xo2_2/vdd"
+merge "xlo/xc/xo2_2/vdd" "xlo/xc/xg21/vdd"
+merge "xlo/xc/xg21/vdd" "xlo/xc/xg32/vdd"
+merge "xlo/xc/xg32/vdd" "xlo/xc/xi2/vdd"
+merge "xlo/xc/xi2/vdd" "xlo/xs1/vdd"
+merge "xlo/xs1/vdd" "xlo/xpg1/xp/vdd"
+merge "xlo/xpg1/xp/vdd" "xlo/xpg1/vdd"
+merge "xlo/xpg1/vdd" "xlo/xpg1/xg/vdd"
+merge "xlo/xpg1/xg/vdd" "xlo/xs2/vdd"
+merge "xlo/xs2/vdd" "xlo/xpg2/xp/vdd"
+merge "xlo/xpg2/xp/vdd" "xlo/xpg2/vdd"
+merge "xlo/xpg2/vdd" "xlo/xpg2/xg/vdd"
+merge "xlo/xpg2/xg/vdd" "w_0_38#"
+merge "w_0_38#" "vdd"
+merge "xhi/xs0/xx/gnd" "xhi/xpg0/xi/gnd" -15066.9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16966 -9688 0 0 0 0 0 0 0 0 0 0
+merge "xhi/xpg0/xi/gnd" "xhi/xpg0/gnd"
+merge "xhi/xpg0/gnd" "xhi/xpg3/xi/gnd"
+merge "xhi/xpg3/xi/gnd" "xhi/xpg3/xt_2/gnd"
+merge "xhi/xpg3/xt_2/gnd" "xhi/xpg3/gnd"
+merge "xhi/xpg3/gnd" "xhi/xc/xi0/gnd"
+merge "xhi/xc/xi0/gnd" "xhi/xc/xm_3/gnd"
+merge "xhi/xc/xm_3/gnd" "xhi/xc/xm_2/gnd"
+merge "xhi/xc/xm_2/gnd" "xhi/xc/xi3_3/gnd"
+merge "xhi/xc/xi3_3/gnd" "xhi/xc/xi1_2/gnd"
+merge "xhi/xc/xi1_2/gnd" "xhi/xc/gnd"
+merge "xhi/xc/gnd" "xhi/gnd"
+merge "xhi/gnd" "xhi/xc/xo2_2/gnd"
+merge "xhi/xc/xo2_2/gnd" "xhi/xc/xg21/gnd"
+merge "xhi/xc/xg21/gnd" "xhi/xc/xg32/gnd"
+merge "xhi/xc/xg32/gnd" "xhi/xc/xi2/gnd"
+merge "xhi/xc/xi2/gnd" "xhi/xs1/gnd"
+merge "xhi/xs1/gnd" "xhi/xpg1/xp/gnd"
+merge "xhi/xpg1/xp/gnd" "xhi/xpg1/gnd"
+merge "xhi/xpg1/gnd" "xhi/xpg1/xg/gnd"
+merge "xhi/xpg1/xg/gnd" "xhi/xs2/gnd"
+merge "xhi/xs2/gnd" "xhi/xpg2/xp/gnd"
+merge "xhi/xpg2/xp/gnd" "xhi/xpg2/gnd"
+merge "xhi/xpg2/gnd" "xhi/xpg2/xg/gnd"
+merge "xhi/xpg2/xg/gnd" "xlo/xs0/xx/gnd"
+merge "xlo/xs0/xx/gnd" "xlo/xpg0/xi/gnd"
+merge "xlo/xpg0/xi/gnd" "xlo/xpg0/gnd"
+merge "xlo/xpg0/gnd" "xlo/xpg3/xi/gnd"
+merge "xlo/xpg3/xi/gnd" "xlo/xpg3/xt_2/gnd"
+merge "xlo/xpg3/xt_2/gnd" "xlo/xpg3/gnd"
+merge "xlo/xpg3/gnd" "xlo/xc/xi0/gnd"
+merge "xlo/xc/xi0/gnd" "xlo/xc/xm_3/gnd"
+merge "xlo/xc/xm_3/gnd" "xlo/xc/xm_2/gnd"
+merge "xlo/xc/xm_2/gnd" "xlo/xc/xi3_3/gnd"
+merge "xlo/xc/xi3_3/gnd" "xlo/xc/xi1_2/gnd"
+merge "xlo/xc/xi1_2/gnd" "xlo/xc/gnd"
+merge "xlo/xc/gnd" "xlo/gnd"
+merge "xlo/gnd" "xlo/xc/xo2_2/gnd"
+merge "xlo/xc/xo2_2/gnd" "xlo/xc/xg21/gnd"
+merge "xlo/xc/xg21/gnd" "xlo/xc/xg32/gnd"
+merge "xlo/xc/xg32/gnd" "xlo/xc/xi2/gnd"
+merge "xlo/xc/xi2/gnd" "xlo/xs1/gnd"
+merge "xlo/xs1/gnd" "xlo/xpg1/xp/gnd"
+merge "xlo/xpg1/xp/gnd" "xlo/xpg1/gnd"
+merge "xlo/xpg1/gnd" "xlo/xpg1/xg/gnd"
+merge "xlo/xpg1/xg/gnd" "xlo/xs2/gnd"
+merge "xlo/xs2/gnd" "xlo/xpg2/xp/gnd"
+merge "xlo/xpg2/xp/gnd" "xlo/xpg2/gnd"
+merge "xlo/xpg2/gnd" "xlo/xpg2/xg/gnd"
+merge "xlo/xpg2/xg/gnd" "gnd"
+merge "xlo/s0" "s0" -59.2668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/s1" "s1" -53.8803 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20 -16 0 0 0 0 0 0 0 0
+merge "xlo/s2" "s2" -59.2668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/s3" "s3" -59.2668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/s0" "s4" -59.2668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/c0" "cin" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/s1" "s5" -53.8803 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20 -16 0 0 0 0 0 0 0 0
+merge "xhi/s2" "s6" -59.2668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/s3" "s7" -59.2668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/b0" "b0" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/b1" "b1" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/a0" "a0" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/b2" "b2" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/a1" "a1" -84.2895 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5 -16 0 0 0 0 0 0 0 0
+merge "xlo/a2" "a2" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/c0" "xlo/c4" -2929.45 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -703 -481 -2384 -1590 -352 -235 0 0 0 0
+merge "xlo/c4" "c4"
+merge "xlo/b3" "b3" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xlo/a3" "a3" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/b0" "b4" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/a0" "a4" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/b1" "b5" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/a1" "a5" -84.2895 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5 -16 0 0 0 0 0 0 0 0
+merge "xhi/b2" "b6" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/b3" "b7" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/c4" "c8" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/a2" "a6" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xhi/a3" "a7" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0

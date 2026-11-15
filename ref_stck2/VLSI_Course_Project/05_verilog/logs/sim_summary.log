@@ -1,0 +1,10 @@
+[cla4] RESULT tb_cla4: vectors=512 errors=0 PASS
+[cla4_top] RESULT tb_cla4_top: vectors=520 errors=0 PASS
+[simd8] RESULT tb_simd8: vectors=262144 errors=0 PASS
+[simd8_top] RESULT tb_simd8_top: vectors=262152 errors=0 PASS
+[cla4_neg] RESULT tb_cla4: vectors=512 errors=512 FAIL
+[cla4_top_neg] RESULT tb_cla4_top: vectors=520 errors=520 FAIL
+[simd8_neg] RESULT tb_simd8: vectors=262144 errors=262144 FAIL
+[simd8_top_neg] RESULT tb_simd8_top: vectors=262152 errors=262152 FAIL
+[netlist] RESULT check_netlist: instances compared=30 differences=0 MATCH
+[netlist_neg] RESULT check_netlist: instances compared=30 differences=1 MISMATCH

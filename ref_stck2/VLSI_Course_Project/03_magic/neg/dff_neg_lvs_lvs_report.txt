@@ -1,0 +1,67 @@
+Flattening unmatched subcell inv_10_20 in circuit dff (0)(8 instances)
+Flattening unmatched subcell inv_5_10 in circuit dff (0)(2 instances)
+Flattening unmatched subcell tg_10_20 in circuit dff (0)(3 instances)
+Flattening unmatched subcell tg_5_10 in circuit dff (0)(2 instances)
+Class dff:  Merged 10 devices.
+Class dff:  Merged 10 devices.
+
+Subcircuit summary:
+Circuit 1: dff                             |Circuit 2: dff                             
+-------------------------------------------|-------------------------------------------
+CMOSN (10)                                 |CMOSN (10)                                 
+CMOSP (10)                                 |CMOSP (10)                                 
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Circuit 1 parallel/series network does not match Circuit 2
+Circuit 1 instance inv_10_20xck1_2/CMOSP1001 network:
+  ps = 5.22e-06
+  as = 1.458e-12
+  pd = 5.22e-06
+  ad = 1.458e-12
+  l = 1.8e-07
+  w = 1.8e-06
+  M = 3
+Circuit 2 instance CMOSPxck1_MP network:
+  l = 1.8e-07
+  w = 1.8e-06
+  M = 1
+  l = 1.8e-07
+  w = 2.7e-06
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+inv_10_20xck1_2/CMOSP1001 vs. CMOSPxck1_MP:
+ W circuit1: 1.8e-06   circuit2: 2.7e-06   (delta=40%, cutoff=0.1%)
+ M circuit1: 3   circuit2: 1   (delta=2, cutoff=0)
+Circuit 1 parallel/series network does not match Circuit 2
+Circuit 1 instance inv_10_20xck1_2/CMOSP1001 network:
+  ps = 5.22e-06
+  as = 1.458e-12
+  pd = 5.22e-06
+  ad = 1.458e-12
+  l = 1.8e-07
+  w = 1.8e-06
+  M = 3
+Circuit 2 instance CMOSPxck1_MP network:
+  l = 1.8e-07
+  w = 2.7e-06
+  l = 1.8e-07
+  w = 1.8e-06
+  M = 1
+
+Subcircuit pins:
+Circuit 1: dff                             |Circuit 2: dff                             
+-------------------------------------------|-------------------------------------------
+q                                          |q                                          
+clk                                        |clk                                        
+d                                          |d                                          
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dff and dff are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: dff

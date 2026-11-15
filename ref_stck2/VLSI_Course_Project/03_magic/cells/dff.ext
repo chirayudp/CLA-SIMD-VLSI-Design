@@ -1,0 +1,196 @@
+timestamp 1794443354
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use inv_10_20 xck1 1 0 0 0 1 0
+use inv_10_20 xck1_2 1 0 32 0 1 0
+use inv_10_20 xck1_3 1 0 64 0 1 0
+use inv_10_20 xck2 1 0 96 0 1 0
+use tg_10_20 xt1 1 0 128 0 1 0
+use tg_5_10 xt2 1 0 176 0 1 0
+use inv_5_10 xi2 1 0 224 0 1 0
+use inv_10_20 xi1 1 0 256 0 1 0
+use inv_10_20 xi1_2 1 0 288 0 1 0
+use tg_10_20 xt3 1 0 320 0 1 0
+use tg_10_20 xt3_2 1 0 368 0 1 0
+use tg_5_10 xt4 1 0 416 0 1 0
+use inv_5_10 xi4 1 0 464 0 1 0
+use inv_10_20 xi3_2 1 0 528 0 1 0
+use inv_10_20 xi3 1 0 496 0 1 0
+port "q" 3 480 32 480 32 m2
+port "d" 1 143 11 143 11 m2
+port "clk" 2 16 32 16 32 m2
+port "gnd" 5 280 3 280 3 m1
+port "vdd" 4 280 73 280 73 m1
+node "q" 5 1214.41 480 32 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 306 214 261 172 0 0 0 0 0 0
+node "s1f" 4 1209.53 429 58 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 311 214 206 138 0 0 0 0 0 0
+node "s1" 13 3083.32 348 67 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 869 596 647 424 0 0 0 0 0 0
+node "d" 0 85.8285 143 11 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "ci" 15 2376.71 118 49 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 567 398 1083 712 0 0 0 0 0 0
+node "clk" 4 992.488 16 32 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 246 174 237 156 0 0 0 0 0 0
+node "cb" 21 4319.36 22 58 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1071 744 1293 844 0 0 0 0 0 0
+node "m1" 10 2367.41 156 67 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 670 460 493 324 0 0 0 0 0 0
+node "m1f" 5 1449.36 189 76 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 419 286 206 138 0 0 0 0 0 0
+node "m2" 14 3997.83 238 85 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1136 774 494 322 0 0 0 0 0 0
+node "gnd" 7 2195.69 280 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3360 1132 0 0 0 0 0 0 0 0 0 0
+node "vdd" 7 2195.69 280 73 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3360 1132 0 0 0 0 0 0 0 0 0 0
+cap "m1f" "cb" 109.22
+cap "m2" "ci" 287.965
+cap "cb" "s1" 319.443
+cap "ci" "m1" 246.529
+cap "m2" "m1" 289.832
+cap "m2" "vdd" 480.573
+cap "s1f" "cb" 16.65
+cap "m1f" "ci" 116.678
+cap "s1f" "s1" 157.96
+cap "q" "s1" 214.664
+cap "m2" "m1f" 187.558
+cap "vdd" "m1" 1176.04
+cap "cb" "ci" 826.623
+cap "clk" "cb" 370.736
+cap "ci" "s1" 191.919
+cap "m2" "cb" 273.051
+cap "m2" "s1" 54.6102
+cap "m1f" "m1" 212.57
+cap "vdd" "m1f" 245.509
+cap "q" "s1f" 131.182
+cap "cb" "m1" 507.992
+cap "s1f" "ci" 105.49
+cap "vdd" "s1" 1615.14
+subcap "clk" -136.112
+subcap "cb" -3728.63
+cap "xck1/y" "xck1/a" 45.29
+cap "xck1/vdd" "xck1/y" 538.858
+cap "xck1/vdd" "xck1/a" 238.633
+subcap "ci" -1638.03
+subcap "m1" -2199.41
+subcap "m1f" -1115.98
+cap "xck1_3/vdd" "xck2/y" 501.683
+cap "xt1/b" "xck2/y" 5.88386
+cap "xck2/a" "xck2/y" 53.4483
+cap "xck1_3/vdd" "xt2/a" 294.738
+cap "xt1/a" "xck2/y" 6.216
+cap "xck2/a" "xck1_3/vdd" 464.926
+cap "xt1/b" "xck1_3/vdd" 216.868
+cap "xt1/b" "xck2/a" 3.885
+cap "xt2/a" "xck2/y" 12.0981
+cap "xt1/a" "xck2/a" 6.216
+cap "xt2/cp" "xck2/y" 2.746
+subcap "m2" -3208.41
+subcap "gnd" -1853.81
+cap "xi2/a" "xt2/a" 7.91
+cap "xt2/vdd" "xt2/cp" 434.941
+cap "ci" "xt2/a" 3.885
+cap "xi2/a" "ci" 4.581
+cap "xt2/vdd" "xt2/b" 472.912
+cap "xi2/a" "xt2/cp" 3.885
+cap "xt2/cp" "ci" -2.088
+cap "xi2/a" "xt2/b" 13.21
+cap "xt2/vdd" "xt2/a" 308.539
+cap "xt2/b" "ci" 4.581
+cap "xt2/vdd" "xi2/a" 507.368
+cap "xt2/vdd" "ci" 77.1708
+cap "xt2/b" "xt2/cp" 2.69486
+subcap "s1" -2574.07
+cap "xt3/cn" "xt3/cp" 5.492
+cap "xt3/cp" "xi1_2/vdd" 291.266
+cap "xt3/cn" "xi1_2/a" 0.696
+cap "xt3/cp" "xt3/b" 11.1463
+cap "xi1_2/a" "xi1_2/vdd" 146.987
+cap "xi1_2/y" "xt3/cp" 11.655
+cap "xt3/cn" "xi1_2/vdd" 453.242
+cap "xi1_2/y" "xi1_2/a" 13.21
+cap "xt3/cn" "xt3/b" 7.77
+cap "xi1_2/gnd" "xt3/b" 1.42109e-14
+cap "xt3/cn" "xi1_2/y" 57.6116
+cap "xi1_2/vdd" "xt3/b" 388.812
+cap "xi1_2/y" "xi1_2/vdd" 701.506
+cap "xi1_2/a" "xt3/cp" 0.696
+subcap "q" -928.952
+subcap "s1f" -729.771
+cap "xt3_2/b" "xt3_2/vdd" 211.628
+cap "xt4/a" "xt3_2/cp" 8.21314
+cap "xt3_2/gnd" "xt3_2/b" -5.32907e-15
+cap "xt3_2/cp" "xt3_2/vdd" 585.349
+cap "xt4/cp" "xt3_2/b" 3.80486
+cap "xt4/a" "xt3_2/vdd" 522.992
+cap "xt4/a" "xi4/a" 12.857
+cap "xt4/a" "xt4/cp" 3.885
+cap "xt3_2/vdd" "xi4/a" 92.9584
+cap "xt3_2/cp" "xt3_2/b" -4.85957
+cap "xt4/cp" "xt3_2/vdd" 185.546
+cap "xi4/vdd" "xi3_2/y" 212.682
+cap "xi3_2/y" "xi3_2/a" 27.812
+cap "xi4/vdd" "xi3_2/a" 332.65
+merge "xi3_2/gnd" "xi3/gnd" -2348.86 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3312 -1300 0 0 0 0 0 0 0 0 0 0
+merge "xi3/gnd" "xi4/gnd"
+merge "xi4/gnd" "xt4/gnd"
+merge "xt4/gnd" "xt3_2/gnd"
+merge "xt3_2/gnd" "xt3/gnd"
+merge "xt3/gnd" "xi1_2/gnd"
+merge "xi1_2/gnd" "xi1/gnd"
+merge "xi1/gnd" "xi2/gnd"
+merge "xi2/gnd" "xt2/gnd"
+merge "xt2/gnd" "xt1/gnd"
+merge "xt1/gnd" "xck2/gnd"
+merge "xck2/gnd" "xck1_3/gnd"
+merge "xck1_3/gnd" "xck1_2/gnd"
+merge "xck1_2/gnd" "xck1/gnd"
+merge "xck1/gnd" "gnd"
+merge "xt3_2/a" "xt3/a" -2715.34 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -75 -80 0 0 0 0 0 0 0 0
+merge "xt3/a" "xi1_2/y"
+merge "xi1_2/y" "xi1/y"
+merge "xi1/y" "xi2/a"
+merge "xi2/a" "m2"
+merge "xi3_2/vdd" "xi3/vdd" -1999.38 0 0 0 0 328 -1148 0 0 0 0 0 0 0 0 -3312 -1300 0 0 0 0 0 0 0 0 0 0
+merge "xi3/vdd" "xi4/vdd"
+merge "xi4/vdd" "xt4/vdd"
+merge "xt4/vdd" "xt3_2/vdd"
+merge "xt3_2/vdd" "xt3/vdd"
+merge "xt3/vdd" "xi1_2/vdd"
+merge "xi1_2/vdd" "xi1/vdd"
+merge "xi1/vdd" "xi2/vdd"
+merge "xi2/vdd" "xt2/vdd"
+merge "xt2/vdd" "xt1/vdd"
+merge "xt1/vdd" "xck2/vdd"
+merge "xck2/vdd" "xck1_3/vdd"
+merge "xck1_3/vdd" "xck1_2/vdd"
+merge "xck1_2/vdd" "xck1/vdd"
+merge "xck1/vdd" "vdd"
+merge "xt4/cp" "xt3_2/cn" -1955.05 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -90 -96 -300 -200 0 0 0 0 0 0
+merge "xt3_2/cn" "xt3/cn"
+merge "xt3/cn" "xt2/cn"
+merge "xt2/cn" "xt1/cp"
+merge "xt1/cp" "xck2/y"
+merge "xck2/y" "ci"
+merge "xi3/a" "xi3_2/a" -2603.09 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -75 -85 0 0 0 0 0 0 0 0
+merge "xi3_2/a" "xt4/b"
+merge "xt4/b" "xt3_2/b"
+merge "xt3_2/b" "xt3/b"
+merge "xt3/b" "s1"
+merge "xt4/cn" "xt3_2/cp" -3838.95 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100 -144 0 0 0 0 0 0 0 0
+merge "xt3_2/cp" "xt3/cp"
+merge "xt3/cp" "xt2/cp"
+merge "xt2/cp" "xt1/cn"
+merge "xt1/cn" "xck2/a"
+merge "xck2/a" "xck1_3/y"
+merge "xck1_3/y" "xck1_2/y"
+merge "xck1_2/y" "xck1/y"
+merge "xck1/y" "cb"
+merge "xck1_3/a" "xck1_2/a" -912.803 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45 -48 0 0 0 0 0 0 0 0
+merge "xck1_2/a" "xck1/a"
+merge "xck1/a" "clk"
+merge "xi3/y" "xi3_2/y" -1050.05 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45 -48 0 0 0 0 0 0 0 0
+merge "xi3_2/y" "xi4/a"
+merge "xi4/a" "q"
+merge "xi2/y" "xt2/a" -1147.76 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 -32 0 0 0 0 0 0 0 0
+merge "xt2/a" "m1f"
+merge "xt1/a" "d" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xi1_2/a" "xi1/a" -2058.59 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -64 0 0 0 0 0 0 0 0
+merge "xi1/a" "xt2/b"
+merge "xt2/b" "xt1/b"
+merge "xt1/b" "m1"
+merge "xi4/y" "xt4/a" -1026.83 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "xt4/a" "s1f"

@@ -1,0 +1,35 @@
+Flattening unmatched subcell inv_5_10 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell nor2 in circuit pg0 (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: pg0                             |Circuit 2: pg0                             
+-------------------------------------------|-------------------------------------------
+CMOSN (6)                                  |CMOSN (6)                                  
+CMOSP (6)                                  |CMOSP (6)                                  
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+nor2xt/CMOSP1003 vs. CMOSPxt_MP1:
+ W circuit1: 1.8e-06   circuit2: 2.7e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: pg0                             |Circuit 2: pg0                             
+-------------------------------------------|-------------------------------------------
+tb                                         |tb                                         
+a                                          |a                                          
+b                                          |b                                          
+pb                                         |pb                                         
+p                                          |p                                          
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pg0 and pg0 are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: pg0

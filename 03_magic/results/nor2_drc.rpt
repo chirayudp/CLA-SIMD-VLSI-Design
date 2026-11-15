@@ -1,0 +1,81 @@
+======================================================================
+DRC & GEOMETRY VALIDATION REPORT: 2-INPUT NOR GATE (nor2)
+======================================================================
+Date / Time     : 2026-11-15
+Cell Path       : 03_magic/cells/nor2.mag
+Technology File : 01_tech/SCN6M_DEEP.09.tech27
+Technology Name : scmos (TSMC 180nm SCMOS DEEP, lambda = 0.09 um)
+Tool            : Magic v8.3 revision 105
+
+1. GEOMETRY & BOUNDING BOX
+----------------------------------------------------------------------
+Bounding Box (lambda) : (0, 0) to (48, 79)
+Bounding Box (microns): (0.00 um, 0.00 um) to (4.32 um, 7.11 um)
+Cell Width            : 48 lambda = 4.32 um
+Cell Height           : 79 lambda = 7.11 um (Matched standard-cell height)
+Cell Area             : 3792 lambda^2 = 30.72 um^2
+
+2. TRANSISTOR SIZING & PLACEMENT
+----------------------------------------------------------------------
+PMOS (Series Pull-Up Stack):
+  - PMOS_a Channel Box  : rect 15 44 17 64  (W = 20 lambda = 1.80 um, L = 2 lambda = 0.18 um)
+  - PMOS_b Channel Box  : rect 31 44 33 64  (W = 20 lambda = 1.80 um, L = 2 lambda = 0.18 um)
+  - Well Enclosure      : Within N-well (rect 0 38 48 79)
+  - Source of PMOS_a    : pdcontact (rect 6 60 10 64) connected to VDD rail
+  - Internal Node m     : Shared uninterrupted p-diffusion (rect 17 44 31 64) between PMOS_a and PMOS_b
+  - Drain of PMOS_b     : pdcontact (rect 38 44 42 48) connected to output node y
+  - Stack Height        : 2 (Satisfies max stack = 2 constraint)
+
+NMOS (Parallel Pull-Down Network):
+  - NMOS_a Channel Box  : rect 15 15 17 20  (W = 5 lambda = 0.45 um, L = 2 lambda = 0.18 um)
+  - NMOS_b Channel Box  : rect 31 15 33 20  (W = 5 lambda = 0.45 um, L = 2 lambda = 0.18 um)
+  - Substrate           : P-substrate (un-welled region y < 38)
+  - Shared Source       : Central ndcontact (rect 22 15 26 19) tied to GND rail
+  - Outer Drains        : Connected via Metal1 strap to output node y
+
+3. DRC VERIFICATION
+----------------------------------------------------------------------
+DRC Violations Count   : 0
+DRC Status             : CLEAN (No errors found)
+Total DRC errors found : 0
+
+4. FORMAL PORT & LABEL ASSIGNMENTS
+----------------------------------------------------------------------
+Port 1:
+  - Name        : vdd
+  - Layer       : nsubstratencontact (N-well tap)
+  - Coordinates : (24, 73)
+  - Port Index  : 1
+  - Directions  : nesw
+
+Port 2:
+  - Name        : gnd
+  - Layer       : psubstratepcontact (P-substrate tap)
+  - Coordinates : (24, 3)
+  - Port Index  : 2
+  - Directions  : nesw
+
+Port 3:
+  - Name        : a (Input Gate A)
+  - Layer       : pm12contact (Poly-to-Metal1 contact)
+  - Coordinates : (16, 34)
+  - Port Index  : 3
+  - Directions  : nesw
+
+Port 4:
+  - Name        : b (Input Gate B)
+  - Layer       : pm12contact (Poly-to-Metal1 contact)
+  - Coordinates : (32, 34)
+  - Port Index  : 4
+  - Directions  : nesw
+
+Port 5:
+  - Name        : y (Output Drain Terminal)
+  - Layer       : m2contact (Metal1-to-Metal2 contact)
+  - Coordinates : (40, 24)
+  - Port Index  : 5
+  - Directions  : nesw
+
+======================================================================
+STATUS: CLEAN & FULLY VALIDATED
+======================================================================

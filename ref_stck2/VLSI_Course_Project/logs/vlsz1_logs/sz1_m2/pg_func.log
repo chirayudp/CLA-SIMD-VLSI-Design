@@ -1,0 +1,111 @@
+Note: No compatibility mode selected!
+Circuit: * pg_func.sp : p/g blocks pg (bits 1 to 3) and pg0 (bit 0). 9 vectors, one every 1500 ps. written by run_cla.py.
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Warning: Interpolated raw file data!
+Initial Transient Solution
+--------------------------
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                            0
+gb                                         1.8
+xpg.xg.n1                            0.0396635
+xpg.xt.m                                   1.8
+tb                                         1.8
+xpg.xp.m                              0.416013
+p                                  1.77137e-08
+xpg.xp.n1                          8.81055e-09
+pb                                         1.8
+xpg0.xt.m                                  1.8
+tb0                                        1.8
+xpg0.xp.m                             0.416013
+p0                                 1.77137e-08
+xpg0.xp.n1                         8.81054e-09
+pb0                                        1.8
+ld0                                7.11605e-09
+ld1                                7.11605e-09
+ld2                                        1.8
+ld3                                7.11605e-09
+ld4                                7.11605e-09
+ld5                                        1.8
+ld6                                7.11605e-09
+vb#branch                                    0
+va#branch                                    0
+vdd#branch                        -1.80284e-10
+No. of Data Rows : 1351
+  Measurements for Transient Analysis
+v_gb_0              =  1.800000e+00
+v_tb_0              =  1.800000e+00
+v_p_0               =  1.771369e-08
+v_pb_0              =  1.800000e+00
+v_tb0_0             =  1.800000e+00
+v_p0_0              =  1.771368e-08
+v_pb0_0             =  1.800000e+00
+v_gb_1              =  1.800000e+00
+v_tb_1              =  1.802393e-04
+v_p_1               =  1.799998e+00
+v_pb_1              =  -2.520871e-09
+v_tb0_1             =  1.802393e-04
+v_p0_1              =  1.799998e+00
+v_pb0_1             =  -2.520930e-09
+v_gb_2              =  3.376819e-08
+v_tb_2              =  1.213015e-09
+v_p_2               =  2.678054e-08
+v_pb_2              =  1.800000e+00
+v_tb0_2             =  1.213015e-09
+v_p0_2              =  2.678054e-08
+v_pb0_2             =  1.800000e+00
+v_gb_3              =  1.799815e+00
+v_tb_3              =  2.770622e-07
+v_p_3               =  1.799794e+00
+v_pb_3              =  1.504820e-07
+v_tb0_3             =  2.770622e-07
+v_p0_3              =  1.799794e+00
+v_pb0_3             =  1.504820e-07
+v_gb_4              =  1.800000e+00
+v_tb_4              =  1.799911e+00
+v_p_4               =  3.031591e-04
+v_pb_4              =  1.799999e+00
+v_tb0_4             =  1.799911e+00
+v_p0_4              =  3.031591e-04
+v_pb0_4             =  1.799999e+00
+v_gb_5              =  2.545730e-07
+v_tb_5              =  8.450863e-05
+v_p_5               =  1.006050e-07
+v_pb_5              =  1.800000e+00
+v_tb0_5             =  8.450863e-05
+v_p0_5              =  1.006050e-07
+v_pb0_5             =  1.800000e+00
+v_gb_6              =  1.799932e+00
+v_tb_6              =  1.799917e+00
+v_p_6               =  2.383432e-04
+v_pb_6              =  1.799999e+00
+v_tb0_6             =  1.799917e+00
+v_p0_6              =  2.383432e-04
+v_pb0_6             =  1.799999e+00
+v_gb_7              =  1.799826e+00
+v_tb_7              =  2.567527e-07
+v_p_7               =  1.799775e+00
+v_pb_7              =  2.519698e-07
+v_tb0_7             =  2.567527e-07
+v_p0_7              =  1.799775e+00
+v_pb0_7             =  2.519698e-07
+v_gb_8              =  1.800000e+00
+v_tb_8              =  1.700436e-04
+v_p_8               =  1.799999e+00
+v_pb_8              =  4.397043e-09
+v_tb0_8             =  1.700436e-04
+v_p0_8              =  1.799999e+00
+v_pb0_8             =  4.397044e-09
+Total analysis time (seconds) = 0.097
+Total elapsed time (seconds) = 0.102 
+Total DRAM available = 8022.441 MB.
+DRAM currently available = 7614.609 MB.
+Maximum ngspice program size =   29.836 MB.
+Current ngspice program size =   12.551 MB.
+Shared ngspice pages =   10.145 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.512 MB.
+PG_FUNC samples=63 errors=0 (must be 0) negative_test_errors=63 (must be 63) PASS

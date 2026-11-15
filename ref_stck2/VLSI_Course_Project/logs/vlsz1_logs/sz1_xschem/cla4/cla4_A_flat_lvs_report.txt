@@ -1,0 +1,35 @@
+
+Subcircuit summary:
+Circuit 1: cla4                            |Circuit 2: cla4                            
+-------------------------------------------|-------------------------------------------
+CMOSP (75)                                 |CMOSP (75)                                 
+CMOSN (75)                                 |CMOSN (75)                                 
+Number of devices: 150                     |Number of devices: 150                     
+Number of nets: 86                         |Number of nets: 86                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cla4                            |Circuit 2: cla4                            
+-------------------------------------------|-------------------------------------------
+a1                                         |a1                                         
+b1                                         |b1                                         
+a2                                         |a2                                         
+b2                                         |b2                                         
+a3                                         |a3                                         
+b3                                         |b3                                         
+c0                                         |c0                                         
+s0                                         |s0                                         
+s1                                         |s1                                         
+s2                                         |s2                                         
+s3                                         |s3                                         
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+a0                                         |a0                                         
+b0                                         |b0                                         
+c4                                         |c4                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla4 and cla4 are equivalent.
+Circuits match uniquely.

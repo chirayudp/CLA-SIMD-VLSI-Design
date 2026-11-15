@@ -1,0 +1,100 @@
+magic
+tech scmos
+timestamp 1794443356
+<< checkpaint >>
+rect -67 -67 355 146
+<< metal1 >>
+rect 0 70 288 76
+rect 0 0 288 6
+<< metal2 >>
+rect 15 24 18 49
+rect 31 24 34 58
+rect 39 34 42 67
+rect 63 24 66 49
+rect 79 24 82 58
+rect 87 34 90 67
+rect 111 32 114 49
+rect 127 32 130 58
+rect 135 22 138 67
+rect 159 32 162 49
+rect 175 32 178 58
+rect 183 22 186 67
+rect 207 24 210 49
+rect 223 24 226 58
+rect 231 34 234 49
+rect 239 24 242 67
+rect 271 30 274 49
+rect 279 20 282 25
+<< m3contact >>
+rect 38 67 43 72
+rect 86 67 91 72
+rect 134 67 139 72
+rect 182 67 187 72
+rect 238 67 243 72
+rect 30 58 35 63
+rect 14 49 19 54
+rect 78 58 83 63
+rect 62 49 67 54
+rect 126 58 131 63
+rect 110 49 115 54
+rect 174 58 179 63
+rect 158 49 163 54
+rect 222 58 227 63
+rect 206 49 211 54
+rect 230 49 235 54
+rect 270 49 275 54
+<< metal3 >>
+rect 43 68 86 71
+rect 139 68 182 71
+rect 187 68 238 71
+rect 35 59 78 62
+rect 83 59 126 62
+rect 131 59 174 62
+rect 179 59 222 62
+rect 19 50 62 53
+rect 67 50 110 53
+rect 115 50 158 53
+rect 163 50 206 53
+rect 235 50 270 53
+use inv_5_10  xi
+timestamp 1794443347
+transform 1 0 256 0 1 0
+box 0 0 32 79
+use aoi21  xp
+timestamp 1794443351
+transform 1 0 192 0 1 0
+box 0 0 64 79
+use nor2  xt_2
+timestamp 1794443350
+transform 1 0 144 0 1 0
+box 0 0 48 79
+use nor2  xt
+timestamp 1794443350
+transform 1 0 96 0 1 0
+box 0 0 48 79
+use nand2  xg_2
+timestamp 1794443349
+transform 1 0 48 0 1 0
+box 0 0 48 79
+use nand2  xg
+timestamp 1794443349
+transform 1 0 0 0 1 0
+box 0 0 48 79
+<< labels >>
+rlabel metal2 16 26 16 26 0 a
+port 1 nsew
+rlabel metal2 32 26 32 26 0 b
+port 2 nsew
+rlabel metal2 40 36 40 36 0 gb
+port 3 nsew
+rlabel metal2 136 24 136 24 0 tb
+port 4 nsew
+rlabel metal2 232 36 232 36 0 p
+port 5 nsew
+rlabel metal2 280 22 280 22 0 pb
+port 6 nsew
+rlabel metal1 144 73 144 73 0 vdd
+port 7 nsew
+rlabel metal1 144 3 144 3 0 gnd
+port 8 nsew
+<< end >>

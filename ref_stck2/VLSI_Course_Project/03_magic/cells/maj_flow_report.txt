@@ -1,0 +1,6 @@
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Simulation netlist: maj_pex.sp (top subckt maj_pex, no .global)
+Devices: 5 nfet, 5 pfet (all bulks checked)
+Parasitic capacitors in netlist: 27
+RESULT: PASS

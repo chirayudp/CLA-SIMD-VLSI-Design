@@ -1,0 +1,310 @@
+Note: No compatibility mode selected!
+Circuit: * simd_power_post_cla8_m0.sp : part ii cla8 (post), vector every 1400 ps, written by run_simd.py
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Initial Transient Solution
+--------------------------
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0                                         1.8
+a1                                           0
+a2                                         1.8
+a3                                           0
+a4                                           0
+a5                                         1.8
+a6                                           0
+a7                                         1.8
+b0                                         1.8
+b1                                           0
+b2                                         1.8
+b3                                         1.8
+b4                                           0
+b5                                           0
+b6                                         1.8
+b7                                           0
+cin                                        1.8
+xdut.xxhi.pb0                              1.8
+xdut.xxhi.p0                       1.77472e-08
+xdut.xxhi.xpg0/tb                          1.8
+xdut.xhi/tb1                       1.40214e-08
+xdut.xhi/gb1                               1.8
+xdut.xxhi.pb1                      8.23301e-09
+xdut.xxhi.p1                               1.8
+xdut.xhi/tb2                       1.39298e-08
+xdut.xhi/gb2                               1.8
+xdut.xxhi.pb2                      8.23301e-09
+xdut.xxhi.p2                               1.8
+xdut.xhi/tb3                       1.40214e-08
+xdut.xhi/gb3                               1.8
+xdut.xxhi.pb3                      8.23301e-09
+xdut.xxhi.p3                               1.8
+xdut.xhi/c2                        2.34104e-08
+xdut.xhi/c1b                               1.8
+xdut.xxhi.c0b                        8.233e-09
+c4                                         1.8
+xdut.xxhi.xxc.t21                          1.8
+xdut.xxhi.xc/g21                   2.34104e-08
+xdut.xhi/c3b                               1.8
+xdut.xhi/c1                        8.23301e-09
+xdut.xhi/c2b                               1.8
+xdut.xhi/c3                        8.23301e-09
+c8                                 8.23301e-09
+xdut.xhi/xc/c4b                            1.8
+xdut.xxhi.xc/t32                           1.8
+xdut.xxhi.xc/g32                   2.34104e-08
+s4                                         1.8
+s5                                         1.8
+s6                                         1.8
+s7                                         1.8
+xdut.xxlo.pb0                              1.8
+xdut.xxlo.p0                       2.94247e-08
+xdut.xxlo.xpg0/tb                    2.259e-09
+xdut.xlo/tb1                               1.8
+xdut.xlo/gb1                               1.8
+xdut.xxlo.pb1                              1.8
+xdut.xxlo.p1                       1.77472e-08
+xdut.xlo/tb2                         2.259e-09
+xdut.xlo/gb2                       1.73959e-08
+xdut.xxlo.pb2                              1.8
+xdut.xxlo.p2                       2.94247e-08
+xdut.xlo/tb3                       1.39298e-08
+xdut.xlo/gb3                               1.8
+xdut.xxlo.pb3                      8.23301e-09
+xdut.xxlo.p3                               1.8
+xdut.xlo/c2                        2.35071e-08
+xdut.xlo/c1b                       4.83134e-09
+xdut.xxlo.c0b                        8.233e-09
+xdut.xxlo.xxc.t21                  1.39298e-08
+xdut.xxlo.xc/g21                           1.8
+xdut.xlo/c3b                       1.75728e-08
+xdut.xlo/c1                                1.8
+xdut.xlo/c2b                               1.8
+xdut.xlo/c3                                1.8
+xdut.xlo/xc/c4b                    1.75728e-08
+xdut.xxlo.xc/t32                           1.8
+xdut.xxlo.xc/g32                           1.8
+s0                                         1.8
+s1                                         1.8
+s2                                 2.97914e-08
+s3                                 2.84776e-08
+ls0                                7.11606e-09
+ls1                                7.11606e-09
+ls2                                        1.8
+ls3                                        1.8
+ls4                                7.11606e-09
+ls5                                7.11606e-09
+ls6                                7.11606e-09
+ls7                                7.11606e-09
+lc4                                7.11605e-09
+lc8                                        1.8
+vcin#branch                                  0
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                         -1.6714e-09
+No. of Data Rows : 8436
+  Measurements for Transient Analysis
+v_s0_0              =  1.800000e+00
+v_s1_0              =  1.800000e+00
+v_s2_0              =  2.979144e-08
+v_s3_0              =  2.847758e-08
+v_s4_0              =  1.800000e+00
+v_s5_0              =  1.800000e+00
+v_s6_0              =  1.800000e+00
+v_s7_0              =  1.800000e+00
+v_c4_0              =  1.800000e+00
+v_c8_0              =  8.233009e-09
+v_s0_1              =  1.799764e+00
+v_s1_1              =  6.466865e-04
+v_s2_1              =  1.799743e+00
+v_s3_1              =  1.799651e+00
+v_s4_1              =  1.799442e+00
+v_s5_1              =  1.798710e+00
+v_s6_1              =  2.548069e-03
+v_s7_1              =  8.086026e-04
+v_c4_1              =  6.710225e-05
+v_c8_1              =  -6.206333e-07
+tl_s1_1             =   2.62202e-09
+tl_s2_1             =   2.74269e-09
+tl_s3_1             =   2.89709e-09
+tl_s4_1             =   2.98497e-09
+tl_s5_1             =   3.27169e-09
+tl_s6_1             =   3.37503e-09
+tl_s7_1             =   2.89216e-09
+tl_c4_1             =   2.85720e-09
+v_s0_2              =  6.420109e-04
+v_s1_2              =  -1.309634e-06
+v_s2_2              =  2.234258e-07
+v_s3_2              =  1.799695e+00
+v_s4_2              =  1.799287e+00
+v_s5_2              =  -6.111102e-08
+v_s6_2              =  1.799683e+00
+v_s7_2              =  1.799685e+00
+v_c4_2              =  1.800316e+00
+v_c8_2              =  2.375767e-07
+tl_s0_2             =   4.08281e-09
+tl_s1_2             =   4.06866e-09
+tl_s2_2             =   4.17100e-09
+tl_s3_2             =   4.17419e-09
+tl_s4_2             =   4.56247e-09
+tl_s5_2             =   4.08035e-09
+tl_s6_2             =   4.25851e-09
+tl_s7_2             =   4.26291e-09
+tl_c4_2             =   4.29536e-09
+v_s0_3              =  -8.602636e-07
+v_s1_3              =  -9.424729e-07
+v_s2_3              =  7.380550e-08
+v_s3_3              =  -8.872609e-08
+v_s4_3              =  -6.527154e-07
+v_s5_3              =  3.653155e-07
+v_s6_3              =  1.799894e+00
+v_s7_3              =  7.558225e-04
+v_c4_3              =  1.799997e+00
+v_c8_3              =  5.569262e-08
+tl_s3_3             =   5.41831e-09
+tl_s4_3             =   5.38736e-09
+tl_s7_3             =   5.68380e-09
+v_s0_4              =  1.799780e+00
+v_s1_4              =  6.054583e-04
+v_s2_4              =  2.540474e-06
+v_s3_4              =  1.799708e+00
+v_s4_4              =  1.799302e+00
+v_s5_4              =  1.797323e+00
+v_s6_4              =  1.797695e+00
+v_s7_4              =  1.773968e+00
+v_c4_4              =  1.614591e-04
+v_c8_4              =  1.246188e-05
+tl_s0_4             =   6.66354e-09
+tl_s3_4             =   6.97168e-09
+tl_s4_4             =   7.24864e-09
+tl_s5_4             =   7.53993e-09
+tl_s6_4             =   7.50766e-09
+tl_s7_4             =   7.69969e-09
+tl_c4_4             =   7.11983e-09
+tl_c8_4             =   7.57697e-09
+v_s0_5              =  1.799909e+00
+v_s1_5              =  1.799738e+00
+v_s2_5              =  1.799903e+00
+v_s3_5              =  8.272663e-04
+v_s4_5              =  1.239031e-04
+v_s5_5              =  9.885836e-06
+v_s6_5              =  7.324116e-05
+v_s7_5              =  5.236441e-05
+v_c4_5              =  1.796995e+00
+v_c8_5              =  1.799994e+00
+tl_s1_5             =   8.31198e-09
+tl_s2_5             =   8.26863e-09
+tl_s3_5             =   8.45809e-09
+tl_s4_5             =   8.61745e-09
+tl_s5_5             =   8.87466e-09
+tl_s6_5             =   8.89348e-09
+tl_s7_5             =   9.01624e-09
+tl_c4_5             =   8.51203e-09
+tl_c8_5             =   8.95737e-09
+v_s0_6              =  1.799943e+00
+v_s1_6              =  5.937085e-04
+v_s2_6              =  1.943942e-06
+v_s3_6              =  -6.400426e-07
+v_s4_6              =  1.799801e+00
+v_s5_6              =  1.799777e+00
+v_s6_6              =  4.874026e-08
+v_s7_6              =  1.799705e+00
+v_c4_6              =  1.800037e+00
+v_c8_6              =  4.548740e-07
+tl_s1_6             =   9.66579e-09
+tl_s2_6             =   9.69246e-09
+tl_s3_6             =   9.89251e-09
+tl_s4_6             =   9.57719e-09
+tl_s5_6             =   9.57019e-09
+tl_s7_6             =   9.76800e-09
+tl_c8_6             =   9.78564e-09
+v_s0_7              =  6.394708e-04
+v_s1_7              =  -2.303742e-06
+v_s2_7              =  1.799704e+00
+v_s3_7              =  9.322900e-04
+v_s4_7              =  -5.255636e-08
+v_s5_7              =  1.799806e+00
+v_s6_7              =  1.799882e+00
+v_s7_7              =  1.799592e+00
+v_c4_7              =  1.799993e+00
+v_c8_7              =  2.447752e-08
+tl_s0_7             =   1.10793e-08
+tl_s2_7             =   1.12152e-08
+tl_s3_7             =   1.13313e-08
+tl_s4_7             =   1.10034e-08
+tl_s5_7             =   1.10614e-08
+tl_s6_7             =   1.11469e-08
+tl_s7_7             =   1.13551e-08
+v_s0_8              =  -8.685194e-07
+v_s1_8              =  -9.514447e-07
+v_s2_8              =  1.799907e+00
+v_s3_8              =  1.799714e+00
+v_s4_8              =  1.799249e+00
+v_s5_8              =  1.714058e-03
+v_s6_8              =  1.799925e+00
+v_s7_8              =  7.961022e-04
+v_c4_8              =  3.054152e-04
+v_c8_8              =  1.503019e-07
+tl_s3_8             =   1.25718e-08
+tl_s4_8             =   1.28641e-08
+tl_s5_8             =   1.30310e-08
+tl_s7_8             =   1.26834e-08
+tl_c4_8             =   1.27352e-08
+v_s0_9              =  1.799780e+00
+v_s1_9              =  1.799716e+00
+v_s2_9              =  1.799713e+00
+v_s3_9              =  1.799654e+00
+v_s4_9              =  1.799871e+00
+v_s5_9              =  2.743053e-04
+v_s6_9              =  5.574374e-04
+v_s7_9              =  -4.150234e-07
+v_c4_9              =  1.373869e-06
+v_c8_9              =  1.799998e+00
+tl_s0_9             =   1.36635e-08
+tl_s1_9             =   1.39146e-08
+tl_s3_9             =   1.40611e-08
+tl_s6_9             =   1.38686e-08
+tl_c8_9             =   1.40172e-08
+v_s0_10             =  1.799909e+00
+v_s1_10             =  8.665980e-04
+v_s2_10             =  6.347490e-04
+v_s3_10             =  1.799677e+00
+v_s4_10             =  1.799360e+00
+v_s5_10             =  1.799932e+00
+v_s6_10             =  1.799738e+00
+v_s7_10             =  1.799643e+00
+v_c4_10             =  1.800262e+00
+v_c8_10             =  3.394842e-09
+tl_s1_10            =   1.55060e-08
+tl_s2_10            =   1.52738e-08
+tl_s3_10            =   1.53993e-08
+tl_s4_10            =   1.57333e-08
+tl_s5_10            =   1.52100e-08
+tl_s6_10            =   1.53363e-08
+tl_s7_10            =   1.54793e-08
+tl_c4_10            =   1.54669e-08
+tl_c8_10            =   1.53472e-08
+ivdd                =  -7.516990e-04 from=  2.400000e-09 to=  1.640200e-08
+Total analysis time (seconds) = 7.027
+Total elapsed time (seconds) = 7.048 
+Total DRAM available = 8022.441 MB.
+DRAM currently available = 7656.664 MB.
+Maximum ngspice program size =   33.688 MB.
+Current ngspice program size =   16.699 MB.
+Shared ngspice pages =   10.430 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   14.363 MB.

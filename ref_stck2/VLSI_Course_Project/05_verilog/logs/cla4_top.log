@@ -1,0 +1,4 @@
+VCD info: dumpfile cla4_top.vcd opened for output.
+INFO tb_cla4_top: directed vectors=8 errors=0
+RESULT tb_cla4_top: vectors=520 errors=0 PASS
+tb/tb_cla4_top.v:80: $finish called at 5450000 (1ps)

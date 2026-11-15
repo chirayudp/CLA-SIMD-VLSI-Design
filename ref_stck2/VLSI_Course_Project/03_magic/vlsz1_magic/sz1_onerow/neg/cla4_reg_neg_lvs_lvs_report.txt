@@ -1,0 +1,65 @@
+Flattening unmatched subcell inv_5_10 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell nor2 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell nand2 in circuit pg (0)(1 instance)
+Flattening unmatched subcell inv_5_10 in circuit pg (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg (0)(1 instance)
+Flattening unmatched subcell nor2 in circuit pg (0)(1 instance)
+Flattening unmatched subcell oai21 in circuit carry4 (0)(3 instances)
+Flattening unmatched subcell inv_5_10 in circuit carry4 (0)(5 instances)
+Flattening unmatched subcell aoi21 in circuit carry4 (0)(2 instances)
+Flattening unmatched subcell nor2 in circuit carry4 (0)(2 instances)
+Flattening unmatched subcell maj in circuit carry4 (0)(1 instance)
+Flattening unmatched subcell aoi22 in circuit sum (0)(1 instance)
+Flattening unmatched subcell inv_10_20 in circuit dff (0)(4 instances)
+Flattening unmatched subcell inv_5_10 in circuit dff (0)(2 instances)
+Flattening unmatched subcell tg_10_20 in circuit dff (0)(2 instances)
+Flattening unmatched subcell tg_5_10 in circuit dff (0)(2 instances)
+Flattening unmatched subcell pg0 in circuit cla4 (0)(1 instance)
+Flattening unmatched subcell pg in circuit cla4 (0)(3 instances)
+Flattening unmatched subcell carry4 in circuit cla4 (0)(1 instance)
+Flattening unmatched subcell sum in circuit cla4 (0)(4 instances)
+Flattening unmatched subcell dff in circuit cla4_reg (0)(14 instances)
+Flattening unmatched subcell cla4 in circuit cla4_reg (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: cla4_reg                        |Circuit 2: cla4_reg                        
+-------------------------------------------|-------------------------------------------
+CMOSN (215)                                |CMOSN (215)                                
+CMOSP (215)                                |CMOSP (215)                                
+Number of devices: 430                     |Number of devices: 430                     
+Number of nets: 199                        |Number of nets: 199                        
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+dffxfa0/inv_10_20xck1/CMOSP1001 vs. CMOSPxfa0_xck1_MP:
+ W circuit1: 1.8e-06   circuit2: 2.7e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: cla4_reg                        |Circuit 2: cla4_reg                        
+-------------------------------------------|-------------------------------------------
+a0                                         |a0                                         
+b0                                         |b0                                         
+a2                                         |a2                                         
+a3                                         |a3                                         
+b3                                         |b3                                         
+a1                                         |a1                                         
+b2                                         |b2                                         
+b1                                         |b1                                         
+c0                                         |c0                                         
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+qs3                                        |qs3                                        
+qs1                                        |qs1                                        
+qs0                                        |qs0                                        
+qs2                                        |qs2                                        
+qc4                                        |qc4                                        
+clk                                        |clk                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla4_reg and cla4_reg are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: cla4_reg

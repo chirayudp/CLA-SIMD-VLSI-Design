@@ -1,0 +1,54 @@
+% One-page progress summary for the mid-evaluation (M5). Numbers: STATE.md (ids in brackets).
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.6cm]{geometry}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{booktabs}\usepackage{amsmath}
+\pagestyle{empty}\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}
+\begin{document}
+{\large\textbf{Mid-evaluation progress summary: registered 4-bit CLA and SIMD 8-bit adder}}\\
+P. Saidarsan, 2025102047. EC2.201 VLSI Design, Monsoon 2026, IIIT Hyderabad. Course 180\,nm model, $V_{DD}$ = 1.8\,V, $L = 2\lambda$, TT, 27\,$^\circ$C.
+
+\textbf{Architecture (final).} Fig.~1(i) of the handout: 9 input flip-flops (A, B and C$_0$ registered), the 4-bit CLA, 5 output flip-flops;
+632 transistors. Every gate is static CMOS with at most two transistors in series (INV, NAND2, NOR2, AOI21, OAI21, AOI22, mirror carry gate,
+transmission gates). The carries use $t_i = a_i + b_i$ instead of $p_i$ (exact, because the two differ only when $g_i = 1$); $c_3$ and $c_4$
+come from 2-bit group signals in two levels; sums are one AOI22 each. The flip-flop is a static transmission-gate master-slave design.
+Final sizing: the critical-path gates are drawn as 2 or 3 parallel copies (same logic and stack), adder 212 transistors.
+Part II: two identical CLA4 blocks and a gating cell $c_{in1} = C_{out0}\cdot\overline{\text{SIMD\_MODE}}$ (INV, NAND2, INV), no flip-flop
+between the halves.
+
+\textbf{SPICE (Part I complete at schematic and post-layout level).} Each gate, block and the adder are checked exhaustively in NGSPICE
+(e.g. the adder over all 512 input combinations, 10\,240 samples, 0 errors); every checker is also run with inverted expected values and flags
+every sample. The worst case was searched by ranking all 261\,632 transitions with a gate-level model and simulating the slowest; the
+slowest found is 7,A,0 $\to$ B,3,1 ($s_3$ rising through $\overline{t_2}$, $T_{21}$, $\overline{c_3}$, $c_3$), not the handout's $C_0$ ripple.
+
+\begin{center}\small
+\begin{tabular}{lrr}\toprule
+Quantity & Schematic & Post-layout (extracted)\\\midrule
+DFF $t_{clk\text{-}q}$ (Q rise / fall) & 144.7 / 124.7\,ps & 191.5 / 158.0\,ps\\
+DFF $t_{setup}$ / $t_{hold}$ (worst) & 58.3 / 24.5\,ps & 79.1 / 32.3\,ps\\
+$t_{pd,max}$ (worst transition found) & 555.2\,ps & 734.8\,ps\\
+Simulated clock limit (1\,ps steps, 520 samples) & 751\,ps = 1332\,MHz & 983\,ps = 1017\,MHz\\
+$f_{max} = 1/(t_{clk\text{-}q} + t_{pd,max} + t_{setup})$ & 1325\,MHz & 999\,MHz\\
+$P_{avg}$ at the own limit, PDP & 5.859\,mW, 3.25\,pJ & 6.188\,mW, 4.55\,pJ\\\bottomrule
+\end{tabular}\end{center}
+
+\textbf{MAGIC layout.} One cell template (79\,$\lambda$ high, shared rails, well and substrate taps in every cell). 20 cells from the inverter
+to the full Fig.~1(i) circuit (254\,$\times$\,75\,\textmu m) and the Part II simd8 and baseline cla8: DRC 0, every transistor body on its rail,
+LVS match against the SPICE library, and a deliberate width error reported as a mismatch for each cell. The compact floor plan and the
+parallel-copy sizing took the post-layout limit from 1256\,ps (one-row layout) to 983\,ps. Part II post-layout: worst delay in mode 0
+1198.8\,ps, in mode 1 602.8\,ps; penalty against a direct 8-bit CLA on the handout transition 26.2\,ps = 2.6\,\% (schematic 2.8\,\%);
+power +1.3\,\% in mode 0, $-$12.3\,\% in mode 1; EDP +6.6\,\%.
+
+\textbf{Verilog and synthesis.} The 4-bit CLA is written gate by gate with the same instance and net names as the transistor netlist
+(a script compares all 30 instances: match). Exhaustive Icarus Verilog tests: CLA4 512, registered CLA4 520, SIMD8 262\,144, registered
+SIMD8 262\,152 vectors, all 0 errors, negative tests fail as intended. A one-command Vivado batch script (Boolean board, XC7S50, 100\,MHz)
+produces synthesis, timing, utilization and post-synthesis simulation reports; \textbf{the Vivado run is still pending} and its results
+will be added to the post-synthesis analysis.
+
+\textbf{Literature review.} Ten papers from the TA's folder were read: prefix adders (Brent--Kung), static CMOS adder surveys and selective
+sizing (Nagendra \emph{et al.}), CMOS versus pass-transistor logic (Zimmermann--Fichtner), energy-delay optimization and domino CLAs
+(Zlatanovici \emph{et al.}, Wang \emph{et al.}) and reconfigurable adders (Li--Huang, Kumar \emph{et al.}, Allwin--Chen). Li and Huang report a
+2.7\,\% delay penalty for a partitionable 64-bit CLA, the same order as the 2.6\,\% measured here.
+
+\textbf{Remaining work to 1 Dec.} Vivado run and post-synthesis analysis; FPGA lab (pin check, bitstream, oscilloscope waveforms);
+final report with annotated figures, schematic versus post-layout tables and the limits of the results (worst case is the slowest
+simulated transition, not a proof; TT corner only; extraction without wire resistance).
+\end{document}

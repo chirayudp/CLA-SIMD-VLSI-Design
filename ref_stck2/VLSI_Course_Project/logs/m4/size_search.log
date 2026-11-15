@@ -1,0 +1,76 @@
+start 1055.3 ps errors 0 sizes {}
+  try pg.xt x2: 1055.2 ps errors 0
+  try pg.xp x2: 1082.4 ps errors 0
+  try pg.xi x2: 1055.4 ps errors 0
+  try pg.xg x2: 1059.9 ps errors 0
+  try pg0.xt x2: 1069.6 ps errors 0
+  try pg0.xp x2: 1069.4 ps errors 0
+  try pg0.xi x2: 1055.4 ps errors 0
+  try sum.xx x2: 1147.0 ps errors 0
+  try dff.xi3 x2: 1039.4 ps errors 0
+KEEP dff.xi3 x2 -> 1039.4 ps
+  try dff.xi3 x3: 1057.4 ps errors 0
+  try dff.xck1 x2: 1011.4 ps errors 0
+KEEP dff.xck1 x2 -> 1011.4 ps
+  try dff.xck1 x3: 1001.9 ps errors 0
+KEEP dff.xck1 x3 -> 1001.9 ps
+  try dff.xck2 x2: 1007.4 ps errors 0
+  try dff.xt3 x2: 995.4 ps errors 0
+KEEP dff.xt3 x2 -> 995.4 ps
+  try dff.xt3 x3: 996.4 ps errors 0
+  try dff.xi1 x2: 983.9 ps errors 0
+KEEP dff.xi1 x2 -> 983.9 ps
+  try dff.xi1 x3: 988.1 ps errors 0
+  try dff.xt1 x2: 1040.9 ps errors 0
+  try carry4.xi0 x2: 983.8 ps errors 0
+  try carry4.xm x2: 984.3 ps errors 0
+  try carry4.xi1 x2: 985.4 ps errors 0
+  try carry4.xo2 x2: 1012.8 ps errors 0
+  try carry4.xi2 x2: 983.9 ps errors 0
+  try carry4.xg21 x2: 1005.4 ps errors 0
+  try carry4.xt21 x2: 999.8 ps errors 0
+  try carry4.xg32 x2: 983.9 ps errors 0
+  try carry4.xt32 x2: 1013.5 ps errors 0
+  try carry4.xa3 x2: 988.1 ps errors 0
+  try carry4.xi3 x2: 957.5 ps errors 0
+KEEP carry4.xi3 x2 -> 957.5 ps
+  try carry4.xi3 x3: 956.0 ps errors 0
+  try carry4.xa4 x2: 956.8 ps errors 0
+  try carry4.xi4 x2: 957.6 ps errors 0
+  try pg.xt x2: 953.3 ps errors 0
+KEEP pg.xt x2 -> 953.3 ps
+  try pg.xt x3: 953.3 ps errors 0
+  try pg.xp x2: 953.3 ps errors 0
+  try pg.xi x2: 953.3 ps errors 0
+  try pg.xg x2: 953.3 ps errors 0
+  try pg0.xt x2: 960.8 ps errors 0
+  try pg0.xp x2: 960.7 ps errors 0
+  try pg0.xi x2: 953.3 ps errors 0
+  try sum.xx x2: 1016.8 ps errors 0
+  try dff.xi3 x3: 951.5 ps errors 0
+  try dff.xck2 x2: 956.0 ps errors 0
+  try dff.xt3 x3: 951.7 ps errors 0
+  try dff.xi1 x3: 956.5 ps errors 0
+  try dff.xt1 x2: 1009.9 ps errors 0
+  try carry4.xi0 x2: 953.3 ps errors 0
+  try carry4.xm x2: 910.6 ps errors 0
+KEEP carry4.xm x2 -> 910.6 ps
+  try carry4.xm x3: 906.3 ps errors 0
+KEEP carry4.xm x3 -> 906.3 ps
+  try carry4.xi1 x2: 886.0 ps errors 0
+KEEP carry4.xi1 x2 -> 886.0 ps
+  try carry4.xi1 x3: 888.4 ps errors 0
+  try carry4.xo2 x2: 885.7 ps errors 0
+  try carry4.xi2 x2: 886.0 ps errors 0
+  try carry4.xg21 x2: 903.2 ps errors 0
+  try carry4.xt21 x2: 892.9 ps errors 0
+  try carry4.xg32 x2: 886.0 ps errors 0
+  try carry4.xt32 x2: 903.3 ps errors 0
+  try carry4.xa3 x2: 883.4 ps errors 0
+KEEP carry4.xa3 x2 -> 883.4 ps
+  try carry4.xa3 x3: 900.5 ps errors 0
+  try carry4.xi3 x3: 875.4 ps errors 0
+KEEP carry4.xi3 x3 -> 875.4 ps
+  try carry4.xa4 x2: 905.9 ps errors 0
+  try carry4.xi4 x2: 875.6 ps errors 0
+FINAL 875.4200000000003 {"dff.xi3": 2, "dff.xck1": 3, "dff.xt3": 2, "dff.xi1": 2, "carry4.xi3": 3, "pg.xt": 2, "carry4.xm": 3, "carry4.xi1": 2, "carry4.xa3": 2}

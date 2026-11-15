@@ -1,0 +1,73 @@
+
+Magic 8.3 revision 105 - Compiled on Mon, 06 Dec 2021 22:32:27 +0200.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Input style lambda=0.09(p): scaleFactor=9, multiplier=1
+01_tech/SCN6M_DEEP.09.tech27: line 13178: section drc:
+	OK types "space" in more than one plane.
+	Assuming same plane (active) as edge.
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Processing system .magicrc file
+Loading "03_magic/scripts/validate_inv_drc.tcl" from command line.
+======================================================================
+Stage B: Reference Inverter DRC and Geometry Validation
+Cell: 03_magic/cells/inv_10_20.mag
+Technology: 01_tech/SCN6M_DEEP.09.tech27
+======================================================================
+
+(1) Technology and Cell Information:
+    Technology file : 01_tech/SCN6M_DEEP.09.tech27
+    Technology name : scmos
+    Cell name       : inv_10_20
+
+(2) Cell Bounding Box and Dimensions:
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:    2.88 x 7.11    (  0.00,  0.00 ), (  2.88,  7.11 )  20.48     
+lambda:       32 x 79      (     0,  0    ), (    32,  79   )  2528      
+    Lambda coordinates (llx lly urx ury): 0 0 32 79
+
+(3) Design Rule Check (DRC):
+Total DRC errors found: 0
+    DRC count output : 
+No errors found.
+    DRC why output   : 
+No errors found.
+    DRC listall why  : 
+
+(4) Formal Port Definitions & Labels:
+    Port 'vdd' at (16, 73):
+        Index       : 1
+        Name        : vdd
+        Class       : default
+        Use         : default
+        Connections : nesw
+    Port 'gnd' at (16, 3):
+        Index       : 2
+        Name        : gnd
+        Class       : default
+        Use         : default
+        Connections : nesw
+    Port 'a' at (16, 32):
+        Index       : 3
+        Name        : a
+        Class       : default
+        Use         : default
+        Connections : nesw
+    Port 'y' at (24, 22):
+        Index       : 4
+        Name        : y
+        Class       : default
+        Use         : default
+        Connections : nesw
+
+======================================================================
+Validation complete. Exiting.
+======================================================================

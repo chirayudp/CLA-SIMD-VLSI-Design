@@ -1,0 +1,6 @@
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Simulation netlist: aoi22_pex.sp (top subckt aoi22_pex, no .global)
+Devices: 4 nfet, 4 pfet (all bulks checked)
+Parasitic capacitors in netlist: 21
+RESULT: PASS

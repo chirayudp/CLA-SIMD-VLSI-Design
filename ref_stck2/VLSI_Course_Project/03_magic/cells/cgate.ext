@@ -1,0 +1,46 @@
+timestamp 1794443360
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use inv_5_10 xim 1 0 0 0 1 0
+use nand2 xn 1 0 32 0 1 0
+use inv_10_20 xio 1 0 80 0 1 0
+port "cin1" 3 104 22 104 22 m2
+port "c4" 1 48 26 48 26 m2
+port "mode" 2 16 32 16 32 m2
+port "gnd" 5 56 3 56 3 m1
+port "vdd" 4 56 73 56 73 m1
+node "cin1" 0 85.8285 104 22 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "c4" 0 85.8285 48 26 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "mode" 0 85.8285 16 32 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "mb" 3 838.881 22 49 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 212 148 155 104 0 0 0 0 0 0
+node "nb" 3 804.631 70 58 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 206 144 107 72 0 0 0 0 0 0
+node "gnd" 1 448.757 56 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 672 236 0 0 0 0 0 0 0 0 0 0
+node "vdd" 1 448.757 56 73 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 672 236 0 0 0 0 0 0 0 0 0 0
+cap "mode" "mb" 10.44
+cap "mb" "nb" 44.37
+subcap "cin1" -107.585
+subcap "mb" -303.545
+subcap "nb" -375.421
+subcap "gnd" -104.662
+cap "xim/y" "xn/a" 2.746
+cap "xn/y" "xim/y" 80.6123
+cap "xim/vdd" "xim/y" 230.888
+cap "xio/y" "xn/y" 13.816
+cap "xim/a" "xim/y" 2.61
+cap "xim/vdd" "xn/y" 342.546
+merge "xio/vdd" "xn/vdd" -472.805 0 0 0 0 0 -164 0 0 0 0 0 0 0 0 -672 -260 0 0 0 0 0 0 0 0 0 0
+merge "xn/vdd" "xim/vdd"
+merge "xim/vdd" "vdd"
+merge "xn/a" "c4" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xn/b" "xim/y" -691.49 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "xim/y" "mb"
+merge "xio/y" "cin1" -83.52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 0 0 0 0 0 0 0 0
+merge "xio/gnd" "xn/gnd" -472.805 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -672 -260 0 0 0 0 0 0 0 0 0 0
+merge "xn/gnd" "xim/gnd"
+merge "xim/gnd" "gnd"
+merge "xim/a" "mode" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0
+merge "xio/a" "xn/y" -776.531 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -32 0 0 0 0 0 0 0 0
+merge "xn/y" "nb"

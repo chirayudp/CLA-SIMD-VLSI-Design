@@ -1,0 +1,1868 @@
+ERROR: (external)  no graphics interface;
+ please check if X-server is running,
+ or ngspice is compiled properly (see INSTALL)
+
+Note: No compatibility mode selected!
+
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  2.510764e-10 targ=  3.251076e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  2.103291e-10 targ=  3.210329e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.45000e-09
+No. of Data Rows : 2139
+tcq                 =  1.969403e-10 targ=  3.196940e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.898764e-10 targ=  3.189876e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.56400e-09
+No. of Data Rows : 2139
+tcq                 =  1.854640e-10 targ=  3.185464e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.823909e-10 targ=  3.182391e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.43600e-09
+No. of Data Rows : 2139
+tcq                 =  1.800819e-10 targ=  3.180082e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.782491e-10 targ=  3.178249e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.59800e-09
+No. of Data Rows : 2139
+tcq                 =  1.767330e-10 targ=  3.176733e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.754385e-10 targ=  3.175439e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.78600e-09
+No. of Data Rows : 2139
+tcq                 =  1.743045e-10 targ=  3.174304e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.732926e-10 targ=  3.173293e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.79400e-09
+No. of Data Rows : 2139
+tcq                 =  1.723769e-10 targ=  3.172377e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.715412e-10 targ=  3.171541e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.12800e-09
+No. of Data Rows : 2139
+tcq                 =  1.707743e-10 targ=  3.170774e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.700688e-10 targ=  3.170069e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.19200e-09
+No. of Data Rows : 2139
+tcq                 =  1.694096e-10 targ=  3.169410e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.687921e-10 targ=  3.168792e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  8.64560e-10
+No. of Data Rows : 2139
+tcq                 =  1.682056e-10 targ=  3.168206e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.676442e-10 targ=  3.167644e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  6.05600e-11
+No. of Data Rows : 2136
+tcq                 =  1.671066e-10 targ=  3.167107e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.60400e-09
+No. of Data Rows : 2139
+tcq                 =  1.665931e-10 targ=  3.166593e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.661019e-10 targ=  3.166102e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.72600e-09
+No. of Data Rows : 2139
+tcq                 =  1.656312e-10 targ=  3.165631e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.651822e-10 targ=  3.165182e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.20800e-09
+No. of Data Rows : 2139
+tcq                 =  1.647544e-10 targ=  3.164754e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.643469e-10 targ=  3.164347e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  6.24560e-10
+No. of Data Rows : 2139
+tcq                 =  1.639592e-10 targ=  3.163959e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.635895e-10 targ=  3.163590e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.30560e-10
+No. of Data Rows : 2139
+tcq                 =  1.632386e-10 targ=  3.163239e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  4.14000e-09
+No. of Data Rows : 2139
+tcq                 =  1.629057e-10 targ=  3.162906e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.625899e-10 targ=  3.162590e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.73000e-09
+No. of Data Rows : 2139
+tcq                 =  1.622920e-10 targ=  3.162292e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.620117e-10 targ=  3.162012e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.30400e-09
+No. of Data Rows : 2139
+tcq                 =  1.617482e-10 targ=  3.161748e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.615018e-10 targ=  3.161502e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.93800e-09
+No. of Data Rows : 2139
+tcq                 =  1.612718e-10 targ=  3.161272e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.610591e-10 targ=  3.161059e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.47400e-09
+No. of Data Rows : 2139
+tcq                 =  1.608631e-10 targ=  3.160863e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.606837e-10 targ=  3.160684e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.03000e-09
+No. of Data Rows : 2139
+tcq                 =  1.605202e-10 targ=  3.160520e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.603719e-10 targ=  3.160372e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.51600e-09
+No. of Data Rows : 2139
+tcq                 =  1.602389e-10 targ=  3.160239e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.601211e-10 targ=  3.160121e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  8.54560e-10
+No. of Data Rows : 2139
+tcq                 =  1.600171e-10 targ=  3.160017e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.55400e-09
+No. of Data Rows : 2139
+tcq                 =  1.599266e-10 targ=  3.159927e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.598495e-10 targ=  3.159849e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  2.05000e-09
+No. of Data Rows : 2139
+tcq                 =  1.597842e-10 targ=  3.159784e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.597302e-10 targ=  3.159730e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  1.22800e-09
+No. of Data Rows : 2139
+tcq                 =  1.596870e-10 targ=  3.159687e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.596528e-10 targ=  3.159653e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.14560e-10
+No. of Data Rows : 2139
+tcq                 =  1.596276e-10 targ=  3.159628e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  4.01200e-09
+No. of Data Rows : 2139
+tcq                 =  1.596096e-10 targ=  3.159610e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.595976e-10 targ=  3.159598e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+ Reference value :  3.26200e-09
+No. of Data Rows : 2139
+tcq                 =  1.595907e-10 targ=  3.159591e-09 trig=  3.000000e-09
+Reset re-loads circuit * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Circuit: * fig_setup_sweep.sp : dff_setup.sp with pol=0 (falling d, worst setup) for the tcq against tdc sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35323e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -1.27084e-10
+
+
+No. of Data Rows : 2139
+tcq                 =  1.595882e-10 targ=  3.159588e-09 trig=  3.000000e-09
+                                   Anonymous
+                                   unknown  Wed Nov 11 04:47:46  2026
+--------------------------------------------------------------------------------
+Index   off_ps          tcq_ps          
+--------------------------------------------------------------------------------
+0	1.000000e+01	2.510760e+02	
+1	1.200000e+01	2.103290e+02	
+2	1.400000e+01	1.969400e+02	
+3	1.600000e+01	1.898760e+02	
+4	1.800000e+01	1.854640e+02	
+5	2.000000e+01	1.823910e+02	
+6	2.200000e+01	1.800820e+02	
+7	2.400000e+01	1.782490e+02	
+8	2.600000e+01	1.767330e+02	
+9	2.800000e+01	1.754390e+02	
+10	3.000000e+01	1.743040e+02	
+11	3.200000e+01	1.732930e+02	
+12	3.400000e+01	1.723770e+02	
+13	3.600000e+01	1.715410e+02	
+14	3.800000e+01	1.707740e+02	
+15	4.000000e+01	1.700690e+02	
+16	4.200000e+01	1.694100e+02	
+17	4.400000e+01	1.687920e+02	
+18	4.600000e+01	1.682060e+02	
+19	4.800000e+01	1.676440e+02	
+20	5.000000e+01	1.671070e+02	
+21	5.200000e+01	1.665930e+02	
+22	5.400000e+01	1.661020e+02	
+23	5.600000e+01	1.656310e+02	
+24	5.800000e+01	1.651820e+02	
+25	6.000000e+01	1.647540e+02	
+26	6.200000e+01	1.643470e+02	
+27	6.400000e+01	1.639590e+02	
+28	6.600000e+01	1.635900e+02	
+29	6.800000e+01	1.632390e+02	
+30	7.000000e+01	1.629060e+02	
+31	7.200000e+01	1.625900e+02	
+32	7.400000e+01	1.622920e+02	
+33	7.600000e+01	1.620120e+02	
+34	7.800000e+01	1.617480e+02	
+35	8.000000e+01	1.615020e+02	
+36	8.200000e+01	1.612720e+02	
+37	8.400000e+01	1.610590e+02	
+38	8.600000e+01	1.608630e+02	
+39	8.800000e+01	1.606840e+02	
+40	9.000000e+01	1.605200e+02	
+41	9.200000e+01	1.603720e+02	
+42	9.400000e+01	1.602390e+02	
+43	9.600000e+01	1.601210e+02	
+44	9.800000e+01	1.600170e+02	
+45	1.000000e+02	1.599270e+02	
+46	1.020000e+02	1.598500e+02	
+47	1.040000e+02	1.597840e+02	
+48	1.060000e+02	1.597300e+02	
+49	1.080000e+02	1.596870e+02	
+50	1.100000e+02	1.596530e+02	
+51	1.120000e+02	1.596280e+02	
+52	1.140000e+02	1.596100e+02	
+53	1.160000e+02	1.595980e+02	
+54	1.180000e+02	1.595910e+02	
+
+Index   off_ps          tcq_ps          
+--------------------------------------------------------------------------------
+55	1.200000e+02	1.595880e+02	
+
+The file "07_figures/m1/fig_M1_dff_setup.eps" may be printed on a postscript printer.
+ngspice-42 done

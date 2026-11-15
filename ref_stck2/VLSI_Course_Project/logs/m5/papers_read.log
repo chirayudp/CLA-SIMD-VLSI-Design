@@ -1,0 +1,17 @@
+M5 literature review: papers opened (text extracted with pdftotext, key pages read; Li-Huang page 2 viewed as an image because its equations are glyphs).
+Folder: references/ta_drive/Reference_Papers/
+CITED (10):
+[1] brent-kung.pdf                      Brent, Kung, IEEE TC C-31(3) 260-264, 1982
+[2] Power-delay_characteristics_of_CMOS_adders.pdf   Nagendra, Owens, Irwin, IEEE TVLSI 2(3) 377-381, 1994
+[3] Area-time-power_tradeoffs_in_parallel_adders.pdf Nagendra, Irwin, Owens, IEEE TCAS-II 43(10) 689-702, 1996
+[4] low_power_logic_styles_cmos_vs_pass_JSSC1997.pdf Zimmermann, Fichtner, IEEE JSSC 32(7), 1997 (copy carries no journal page numbers)
+[5] EnergyDelay_Optimization_of_64-Bit_...pdf        Zlatanovici, Kao, Nikolic, IEEE JSSC 44(2) 569-583, 2009
+[6] A_1.0-GHz_0.6-um_8-bit_CLA_..._ANT_logic (1).pdf Wang, Huang, Tsai, IEEE TCAS-II 47(2) 133-135, 2000
+[7] A_Low_Power_High-Speed_8-Bit_Pipelining_CLA_...pdf Wang, Huang, Lee, Cheng, IEEE TVLSI 16(5) 594-598, 2008
+[8] A Design Methodology for Carry-Lookahead Adders with Reconfigurability.pdf  Li, Huang, NCU Taiwan, 2004 (no venue printed on the copy)
+[9] A_Prefix_Based_Reconfigurable_Adder.pdf           Kumar V et al., IEEE ISVLSI 2011, pp. 347-349 (copy has 2 of 3 pages)
+[10] A_Low-Area_Low-Power_Dynamically_Reconfigurable_64.pdf Allwin, Chen, J. Comput. Commun. 9, 54-69, 2021
+OPENED, NOT CITED: RAP-CLA (approximate adder, 15 nm FinFET, outside scope); Low-power_design_techniques_for_high-performance_CMOS_adders (Ko, Balsara, Lee, TVLSI 1995; kept to 10);
+  A_1.25_GHz_32-bit tree ANT, A_32-bit dual-path all-N, Designing_High-Speed_Adders_in_Power-Constrained, New_High-Speed_Multioutput_CLA (first pages only).
+NOT OPENED (not cited): ARITH8_Han_Carlson (scanned, no text layer), Comparative Ladner-Fischer/Han-Carlson, Constant_Delay_Logic_Style, DyCML, DCVS 32-bit, Fast_adders enhanced MODL,
+  High Speed CMOS circuit technique, Hybrid_Logical_Effort, RB-to-2's-complement converter, Ultrafast 32-bit MODL.

@@ -1,0 +1,50 @@
+== dff
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Devices: 4 nfet, 4 pfet (all bulks checked)
+RESULT: PASS
+LVS: MATCH | report: 03_magic/cells/dff_lvs_lvs_report.txt
+negative test (one W x1.5): LVS: MISMATCH | report: 03_magic/neg/dff_neg_lvs_lvs_report.txt
+== sum
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Devices: 4 nfet, 4 pfet (all bulks checked)
+RESULT: PASS
+LVS: MATCH | report: 03_magic/cells/sum_lvs_lvs_report.txt
+negative test (one W x1.5): LVS: MISMATCH | report: 03_magic/neg/sum_neg_lvs_lvs_report.txt
+== pg
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Devices: 8 nfet, 8 pfet (all bulks checked)
+RESULT: PASS
+LVS: MATCH | report: 03_magic/cells/pg_lvs_lvs_report.txt
+negative test (one W x1.5): LVS: MISMATCH | report: 03_magic/neg/pg_neg_lvs_lvs_report.txt
+== pg0
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Devices: 6 nfet, 6 pfet (all bulks checked)
+RESULT: PASS
+LVS: MATCH | report: 03_magic/cells/pg0_lvs_lvs_report.txt
+negative test (one W x1.5): LVS: MISMATCH | report: 03_magic/neg/pg0_neg_lvs_lvs_report.txt
+== carry4
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Devices: 14 nfet, 14 pfet (all bulks checked)
+RESULT: PASS
+LVS: MATCH | report: 03_magic/cells/carry4_lvs_lvs_report.txt
+negative test (one W x1.5): LVS: MISMATCH | report: 03_magic/neg/carry4_neg_lvs_lvs_report.txt
+== cla4
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Devices: 20 nfet, 20 pfet (all bulks checked)
+RESULT: PASS
+LVS: MATCH | report: 03_magic/cells/cla4_lvs_lvs_report.txt
+negative test (one W x1.5): LVS: MISMATCH | report: 03_magic/neg/cla4_neg_lvs_lvs_report.txt
+== cla4_reg
+DRC count: 0
+Units/size check: real units, all W multiples of lambda, all L = 2 lambda OK
+Devices: 23 nfet, 23 pfet (all bulks checked)
+RESULT: PASS
+LVS: MATCH | report: 03_magic/cells/cla4_reg_lvs_lvs_report.txt
+negative test (one W x1.5): LVS: MISMATCH | report: 03_magic/neg/cla4_reg_neg_lvs_lvs_report.txt
+negative test dff (TG xt1 clock pins swapped): LVS: MISMATCH | report: 03_magic/neg/dff_neg2_lvs_lvs_report.txt

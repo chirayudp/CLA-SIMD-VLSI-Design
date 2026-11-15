@@ -1,0 +1,5 @@
+II.4b post cla8 mode 0: T=1400 ps, 10 cycles (2400..16400 ps), same 11 vectors (seed 7), outputs correct 110/110, Pavg = 1.353 mW
+II.4b post simd8 mode 0: T=1400 ps, 10 cycles (2400..16400 ps), same 11 vectors (seed 7), outputs correct 110/110, Pavg = 1.370 mW
+II.4b post simd8 mode 1: T=1400 ps, 10 cycles (2400..16400 ps), same 11 vectors (seed 7), outputs correct 110/110, Pavg = 1.186 mW
+II.4b post penalty simd8 mode 0 vs baseline: +0.017 mW = +1.3 %
+II.4b post penalty simd8 mode 1 vs baseline: -0.167 mW = -12.3 %

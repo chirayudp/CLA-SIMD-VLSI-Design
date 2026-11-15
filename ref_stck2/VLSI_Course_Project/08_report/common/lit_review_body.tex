@@ -1,0 +1,32 @@
+% Literature review body (M5). Only papers opened from references/ta_drive/Reference_Papers (logs/m5/papers_read.log).
+% Numbers of this design: STATE.md R-25, R-42, R-48, R-49, D-17.
+\textbf{Carry look-ahead structure and sizing.} Brent and Kung~\cite{bk} treat the carries as a prefix computation and show that
+$n$-bit addition can be laid out regularly in time proportional to $\log n$ and area proportional to $n$. The adder of this project uses
+the first level of such a tree: 2-bit group signals $G_{21}$, $T_{21}$, $G_{32}$, $T_{32}$ produce $c_3$ and $c_4$ in two gate levels
+instead of one wide gate per carry, which keeps every series stack at two transistors. Nagendra, Irwin and Owens compared ripple,
+carry-skip, carry-select, carry look-ahead and signed-digit adders with one static CMOS layout style and HSPICE~\cite{nag96}, and showed
+that sizing transistors only where they speed up the critical path gives a large speed gain for a small power increase, so a better
+power-delay product~\cite{nag94}. The final sizing here follows that rule: only the critical-path gates are widened, by drawing them as
+parallel copies, which moved the schematic clock limit from 805\,ps to 751\,ps.
+
+\textbf{Logic style.} Zimmermann and Fichtner~\cite{zf97} found complementary CMOS better than complementary pass-transistor logic in
+most cases for speed, area, power and power-delay product; their 32-bit CMOS adder has less than half the power-delay product of the
+pass-transistor version, and CMOS is more robust to voltage scaling and to transistor sizing. This supports the choice of static CMOS for
+every gate. The faster published adders use dynamic logic. Wang \emph{et al.} built an 8-bit CLA in two-phase dynamic all-N-transistor
+logic that runs at 1.0\,GHz in 0.6\,\textmu m at 5\,V with the result after two cycles~\cite{wang00}, and later a pipelined 8-bit CLA
+in dual-threshold domino logic whose measured dynamic power is more than 10\,\% lower~\cite{wang08}. Zlatanovici, Kao and
+Nikoli\'c~\cite{zl09} put a static timer inside a numerical optimizer to size 64-bit CLAs under an energy constraint and compare static
+CMOS with domino families; their fastest design is a 240\,ps Ling sparse domino adder in 90\,nm at 1\,V. The greedy search used here for
+the final sizing is a much smaller version of the same idea (SPICE on the extracted layout inside the search loop, delay only). These
+numbers are not directly comparable with this design (other node, supply and pipelining): the registered 4-bit adder here reaches
+1017\,MHz after layout in one cycle with static gates only.
+
+\textbf{Reconfigurable (SIMD) adders.} Li and Huang~\cite{li04} make a CLA partitionable by ANDing a partition signal into the block
+generate and propagate signals inside the look-ahead unit; a 64-bit reconfigurable CLA in 0.18\,\textmu m costs 4.7\,\% area and 2.7\,\%
+delay. Kumar \emph{et al.}~\cite{kumar11} build a 64-bit reconfigurable adder from 8-bit Sklansky prefix blocks and a prefix carry-grouping
+stage in TSMC 180\,nm and report up to 27\,\% lower power-delay product than an earlier design. Allwin and Chen~\cite{allwin21} switch off the
+sub-blocks a mode does not use; their 64-bit adder in 180\,nm at 1.8\,V has 15.7\,\% less area and 59.2\,\% less power than the
+reference media adder. Part II here uses the simplest partition, as the handout asks: one gating cell (INV, NAND2, INV) on the carry
+between two identical 4-bit CLAs. Its delay penalty on the handout transition is 2.8\,\% (schematic) and 2.6\,\% (post-layout), the same
+order as the 2.7\,\% of~\cite{li04}, and in the two-4-bit mode the power falls by 11.9\,\% and 12.3\,\% because no carry enters the upper
+half, the effect that~\cite{allwin21} uses on purpose.

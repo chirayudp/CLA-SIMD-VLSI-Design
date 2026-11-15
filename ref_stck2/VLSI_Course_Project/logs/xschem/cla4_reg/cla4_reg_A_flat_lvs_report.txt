@@ -1,0 +1,38 @@
+Class cla4_reg:  Merged 160 devices.
+Class cla4_reg:  Merged 160 devices.
+
+Subcircuit summary:
+Circuit 1: cla4_reg                        |Circuit 2: cla4_reg                        
+-------------------------------------------|-------------------------------------------
+CMOSP (236)                                |CMOSP (236)                                
+CMOSN (236)                                |CMOSN (236)                                
+Number of devices: 472                     |Number of devices: 472                     
+Number of nets: 217                        |Number of nets: 217                        
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: cla4_reg                        |Circuit 2: cla4_reg                        
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+qs3                                        |qs3                                        
+qs2                                        |qs2                                        
+qs1                                        |qs1                                        
+qs0                                        |qs0                                        
+qc4                                        |qc4                                        
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+b0                                         |b0                                         
+a0                                         |a0                                         
+b3                                         |b3                                         
+b2                                         |b2                                         
+b1                                         |b1                                         
+a3                                         |a3                                         
+a2                                         |a2                                         
+a1                                         |a1                                         
+c0                                         |c0                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla4_reg and cla4_reg are equivalent.
+Circuits match uniquely.

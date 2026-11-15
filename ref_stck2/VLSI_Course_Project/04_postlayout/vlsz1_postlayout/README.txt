@@ -1,0 +1,1 @@
+vlsz1 = sizing version 1 layout: the first one-row cla4_reg (STATE.md D-M4-3, R-32..R-37, 796 MHz post-layout), superseded on 12 Nov by the compact floor plan (D-M4-4) and the final sizing (D-17). Kept for comparison only.

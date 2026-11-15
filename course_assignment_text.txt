@@ -1,0 +1,190 @@
+VLSI Design : Course Project
+Monsoon 2026, IIIT Hyderabad (Instructor: Prof. Abhishek Srivastava, CVEST)
+Release Date: 19-Oct-26, Due date : 1-Dec-26 (18:00 hrs), Demo/Viva date: 3rd & 4th Dec 2026
+Instructions:
+1. Submit your assignment as a single file in pdf format (Name RollNo.pdf)
+2. Use the given 180 nm technology file for the NGSPICE simulations and SCN 6M DEEP.09.tech27 for MAGIC
+layout
+3. Consider lengths of NMOS and PMOS to be equal (Ln = Lp ), and VDD = 1.8V until stated otherwise
+4. Use ‘set curplottitle= Your-name-roll-question-number-part’ for every plot in your report so that it is printed on the
+top of each plot
+5. Answers should be complete and must be presented in a systematic way with explanation, plots, annotations netlists and HDL description
+6. Utilize moodle platform to discuss and clear your questions. Discussion is highly encouraged.
+7. Demo and viva will be conducted on 3rd & 4th Dec 2026. Please book your tickets for 6th Dec onwards.
+
+Part-I: 4-bit Carry Look Ahead Adder (40 Marks)
+You are asked to design a 4-bit carry look ahead (CLA) adder as shown in Fig. 1(i). Different modules of the CLA-adder
+are shown in Fig. 1(ii). Each output sum bit needs to drive an inverter of size Wp /Wn = 20λ/10λ, channel-length = 2λ,
+where λ = 0.09µm. As shown in Fig. 1(iii), consider that input bits are available before the rising edge of the clock and
+the output should be computed and present at the next rising edge of the clock. You can choose any logic style (static,
+dynamic, mix) to implement the circuit.
+a
+
+4-bit
+
+D Q
+CLK
+
+b
+
+4-bit
+
+4-bit carry look ahead adder
+
+CLK
+
+D Q
+
+D Q
+
+CLK
+
+CLK
+
+clock (fclk)
+a
+b
+cin
+
+cout
+
+D Q
+
+sum
+4-bit
+
+(i)
+
+Propagate &
+Generate (P/G)
+
+P
+G
+
+Carry look
+ahead (CLA)
+
+carry
+
+sum
+
+Sum
+block
+
+cout
+
+(ii)
+Tclk
+
+Input available
+here
+
+Output must
+appear here
+(iii)
+
+Figure 1
+CLA-Adder: If the numbers to be added are a3 a2 a1 a0 and b3 b2 b1 b0 , then the propagate (pi ) and generate (gi ) signals
+for each bit position can be defined as (for i = 0, 1, 2, 3):
+pi = ai ⊕ bi
+gi = ai · bi
+and the carry out (ci+1 ) of the ith bit position can be written as (assuming input carry c0 ):
+ci+1 = gi + pi · ci ,
+
+i = 0, 1, 2, 3
+
+Thus, ci+1 can be expressed entirely in terms of the pi and gi functions, and the sum bit Si can be represented as:
+Si = pi ⊕ ci ,
+
+i = 0, 1, 2, 3
+
+1. Briefly discuss your proposed structure for the adder.
+2. Give design details (topology and sizing) of each block (D-flip-flop, adder modules).
+3. Simulate each block and verify its functionality using NGSPICE.
+4. For D-flip-flop, find its setup time, hold time and clock to Q delay from NGSPICE simulations.
+5. Layout each block using MAGIC layout editor and previously given technology file. Perform post layout extraction
+and compare the results with schematic simulation.
+6. Integrate different block designed in previous steps and write the netlist for the full circuit shown in figure 1(i). Use
+NGSPICE and verify the functionality of the circuit. Attach the properly annotated waveforms. Report the worst
+case delay of your adder and maximum clock speed for which your design operates correctly.
+7. Give the floor plan of the layout for the complete circuit. Identify the horizontal and vertical pitches in the regular
+structures.
+8. Make layout of the complete circuit and extract the spice netlist. Repeat the simulations discussed above on the
+extracted netlist. Give a table comparing the schematic and postlayout simulation results.
+9. Critical Path Delay (Post-Layout): Identify the worst-case input vector transition (e.g., A = 11112 , B = 00002
+with C0 toggling 0 → 1) and report the worst-case propagation delay (tpd,max ) by using post layout simulations.
+(Hint: When C0 flips to 1, A and B remain constant, so Pi and Gi stay unchanged. The change in C0 must evaluate
+through every level of the Carry Lookahead Generator and Sum logic. The sum vector flips from S = 11112 to
+S = 00002 , with C4 = 1. Measure the time from the 50% VDD point of the rising C0 edge to the 50% VDD point
+of the slowest transitioning output bit. Check both tpLH and tpHL across S0 . . . S3 and C4 ; the longest transition
+time defines the critical path delay (tpd,max ). You may use .meas command in ngspice to characterize delays.)
+1
+10. Report (Post-Layout) the maximum clock frequency fmax = tpd,max +tsetup
++thold at which your circuit operates
+reliably. Attach necessary simulation plots.
+
+11. Power Analysis (Post-Layout): Measure average dynamic power dissipation at fmax and calculate the Power-Delay
+R T2
+Product (PDP = Pavg × tpd,max , Pavg = VDD
+I
+(t) dt) .
+T
+T1 VDD
+
+Part-II: SIMD-Reconfigurable 8-bit Adder Design (30 Marks)
+Graphical Processing Units (GPUs) often operate on Single Instruction, Multiple Data (SIMD) execution units where a
+single wide datapath can be dynamically reconfigured into multiple narrower sub-words (e.g., one 8-bit operation vs. two
+independent 4-bit operations for INT4 inference). (Ref: John L. Hennessy and David A. Patterson, Computer Architecture:
+A Quantitative Approach).
+1. Using two instances of your previously designed 4-bit CLA module (CLA0 and CLA1 ), design (netlist and layout)
+an 8-bit SIMD-Reconfigurable Adder with a control signal SIMD MODE with following modes of operation:
+• 8-bit Mode (SIMD MODE = 0): CLA0 and CLA1 operate as a single 8-bit adder. Output carry (Cout ) from
+CLA0 propagates into Cin of CLA1 .
+• Dual 4-bit Mode (SIMD MODE = 1): Inter-block carry (Cout from CLA0 ) is forced to 0, allowing CLA0 and
+CLA1 to execute two independent 4-bit additions in parallel.
+2. Implement (netlist and layout) the carry-gating cell using suitable CMOS logic.
+3. Post layout simulations: Measure and compare the worst-case propagation delay (tpd ) in both SIMD MODE = 0 and
+SIMD MODE = 1 while driving the specified Wp /Wn = 20λ/10λ inverter loads.
+4. Using Post layout simulations, calculate the power and delay penalty introduced by the SIMD MODE gating multiplexer compared to a standard 8-bit CLA. Adding reconfigurability to a fixed data path introduces hardware
+overhead. The carry-gating cell inserted on the inter-block carry line between CLA0 and CLA1 adds extra parasitic
+capacitance, gate delay, and dynamic switching power. To quantify these architectural penalties, perform a comparative SPICE analysis between a Baseline Direct 8-bit CLA (where Cout from CLA0 ) connects directly to Cin
+of CLA1 without gating logic) and your SIMD-Reconfigurable 8-bit CLA:
+(a) Delay Penalty (∆tpd ): Under the worst-case carry propagation vector (A = 0xFF, B = 0x00, with Cin,0
+toggling 0 → 1), measure the propagation delay from Cin,0 to the most significant sum bit S7 for both
+the baseline and reconfigurable adders (SIMD MODE = 0). Report the absolute delay penalty (∆tpd ) in
+picoseconds and as a percentage overhead:
+
+
+tpd,SIMD − tpd,baseline
+Delay Penalty (%) =
+× 100%
+tpd,baseline
+
+2
+
+(b) Power Penalty (∆Pavg ): Simulate the average power consumption (Pavg ) over 10 clock cycles at maximum operating frequency fmax under identical input switching activity. Compare Pbaseline , PSIMD, mode 0 , and
+PSIMD, mode 1 . Report the percentage power penalty introduced by the gating cell in 8-bit mode:
+
+
+PSIMD, mode0 − Pbaseline
+Power Penalty (%) =
+× 100%
+Pbaseline
+(c) Energy-Delay Product (EDP): Compute and compare the Energy-Delay Product (EDP = Pavg × t2pd ) for both
+baseline and reconfigurable circuits to evaluate the overall performance trade-off.
+
+Part-III: Verilog & FPGA Implementation (30 Marks)
+1. Using Verilog HDL write the behavioural description of 4-bit CLA circuit & SIMD Reconfigurable 8-bit adder.
+Show the correctness of the functionality using simulations. Clearly describe your test vectors for the proper
+verification of the designs in all modes. Attach the necessary wave forms and annotate properly.
+2. Perform Verilog synthesis and implement both the circuits (Part-I & II) on FPGA. Submit the hardware experimental results by attaching the oscilloscope waveforms. Clearly explain the test scenarios used in hardware validation.
+Use the same FPGA which is allocated earlier.
+Suggested references:
+1. Digital Logic and Computer Design by Morris Mano.
+2. Computer Architecture and Organization by John P. Hayes.
+3. CMOS VLSI Design (fourth edition) by Weste and Harris.
+4. Fundamentals of Digital Logic with Verilog Design by Brown and Vranesic.
+
+3
+
+

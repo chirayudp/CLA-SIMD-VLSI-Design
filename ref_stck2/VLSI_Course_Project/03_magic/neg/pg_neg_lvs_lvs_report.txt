@@ -1,0 +1,67 @@
+Flattening unmatched subcell nor2 in circuit pg (0)(2 instances)
+Flattening unmatched subcell nand2 in circuit pg (0)(2 instances)
+Flattening unmatched subcell inv_5_10 in circuit pg (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg (0)(1 instance)
+Class pg:  Merged 4 devices.
+Class pg:  Merged 4 devices.
+
+Subcircuit summary:
+Circuit 1: pg                              |Circuit 2: pg                              
+-------------------------------------------|-------------------------------------------
+CMOSN (10)                                 |CMOSN (10)                                 
+CMOSP (10)                                 |CMOSP (10)                                 
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Circuit 1 parallel/series network does not match Circuit 2
+Circuit 1 instance nand2xg_2/CMOSP1002 network:
+  ps = 0
+  as = 0
+  pd = 0
+  ad = 0
+  l = 1.8e-07
+  w = 9e-07
+  M = 2
+Circuit 2 instance CMOSPxg_MP1 network:
+  l = 1.8e-07
+  w = 9e-07
+  l = 1.8e-07
+  w = 1.35e-06
+Netlists match with 6 symmetries.
+Circuits match correctly.
+There were property errors.
+nand2xg_2/CMOSP1002 vs. CMOSPxg_MP1:
+ W circuit1: 9e-07   circuit2: 1.35e-06   (delta=40%, cutoff=0.1%)
+ M circuit1: 2   circuit2: 1   (delta=1, cutoff=0)
+Circuit 1 parallel/series network does not match Circuit 2
+Circuit 1 instance nand2xg_2/CMOSP1002 network:
+  ps = 0
+  as = 0
+  pd = 0
+  ad = 0
+  l = 1.8e-07
+  w = 9e-07
+  M = 2
+Circuit 2 instance CMOSPxg_MP1 network:
+  l = 1.8e-07
+  w = 1.35e-06
+  l = 1.8e-07
+  w = 9e-07
+
+Subcircuit pins:
+Circuit 1: pg                              |Circuit 2: pg                              
+-------------------------------------------|-------------------------------------------
+pb                                         |pb                                         
+gb                                         |gb                                         
+tb                                         |tb                                         
+p                                          |p                                          
+a                                          |a                                          
+b                                          |b                                          
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pg and pg are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: pg

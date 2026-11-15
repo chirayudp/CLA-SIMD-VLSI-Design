@@ -1,0 +1,3 @@
+AREA cla4: 150 transistors (75 nMOS, 75 pMOS); total W = 1935 lambda = 174.15 um (nMOS 615, pMOS 1320 lambda); W x L = 31.347 um^2
+AREA cla4_reg: 430 transistors (215 nMOS, 215 pMOS); total W = 5295 lambda = 476.55 um (nMOS 1735, pMOS 3560 lambda); W x L = 85.779 um^2
+AREA dff: 20 transistors (10 nMOS, 10 pMOS); total W = 240 lambda = 21.60 um (nMOS 80, pMOS 160 lambda); W x L = 3.888 um^2

@@ -1,0 +1,8 @@
+MISMATCH t=220000 got=00000 exp=00001
+MISMATCH t=230000 got=01111 exp=01110
+MISMATCH t=240000 got=10000 exp=10001
+MISMATCH t=250000 got=01111 exp=01110
+MISMATCH t=260000 got=10000 exp=10001
+INFO tb_cla4_top: directed vectors=8 errors=8
+RESULT tb_cla4_top: vectors=520 errors=520 FAIL
+tb/tb_cla4_top.v:80: $finish called at 5450000 (1ps)

@@ -1,0 +1,67 @@
+timestamp 1794443356
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use nor2 xt 1 0 0 0 1 0
+use aoi21 xp 1 0 48 0 1 0
+use inv_5_10 xi 1 0 112 0 1 0
+port "pb" 5 136 22 136 22 m2
+port "p" 4 88 36 88 36 m2
+port "a" 1 16 34 16 34 m2
+port "b" 2 32 34 32 34 m2
+port "tb" 3 40 24 40 24 m2
+port "gnd" 7 72 3 72 3 m1
+port "vdd" 6 72 73 72 73 m1
+node "pb" 0 85.8285 136 22 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 16 0 0 0 0 0 0 0 0
+node "p" 3 618.514 88 36 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 152 108 155 104 0 0 0 0 0 0
+node "a" 3 709.617 16 34 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 176 124 179 120 0 0 0 0 0 0
+node "b" 4 908.181 32 34 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 230 160 179 120 0 0 0 0 0 0
+node "tb" 4 1104.1 40 24 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 314 216 203 136 0 0 0 0 0 0
+node "gnd" 2 573.538 72 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 864 300 0 0 0 0 0 0 0 0 0 0
+node "vdd" 2 573.538 72 73 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 864 300 0 0 0 0 0 0 0 0 0 0
+cap "tb" "vdd" 535.217
+cap "p" "b" 44.37
+cap "b" "a" 116.62
+cap "p" "tb" 98.9802
+cap "a" "tb" 54.6102
+cap "b" "tb" 196.678
+subcap "p" -497.221
+subcap "a" -96.3237
+subcap "b" -305.482
+subcap "tb" -497.679
+subcap "gnd" -262.316
+cap "xt/a" "xt/y" 3.885
+cap "xt/a" "xp/a_6_44#" 12.422
+cap "xt/b" "xt/a" 1.766
+cap "xp/y" "xt/vdd" 50.3808
+cap "xt/b" "xt/a_17_44#" 10.283
+cap "xp/y" "xt/a" 9.046
+cap "xt/a" "xt/vdd" 142.126
+cap "xt/y" "xp/a_6_44#" 7.52
+cap "xt/b" "xt/y" 18.841
+cap "xt/b" "xp/a_6_44#" 254.434
+cap "xt/a" "xt/a_17_44#" 17.677
+cap "xp/y" "xt/y" 3.306
+cap "xt/y" "xt/vdd" 384.302
+cap "xp/y" "xp/a_6_44#" 22.654
+cap "xp/y" "xt/b" 77.9243
+cap "xt/b" "xt/vdd" 114.039
+cap "xi/a" "xi/y" 7.832
+cap "xi/a" "xp/vdd" 131.912
+merge "xi/gnd" "xp/gnd" -597.586 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -864 -324 0 0 0 0 0 0 0 0 0 0
+merge "xp/gnd" "xt/gnd"
+merge "xt/gnd" "gnd"
+merge "xp/a" "xt/a" -614.118 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "xt/a" "a"
+merge "xp/b" "xt/b" -823.276 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "xt/b" "b"
+merge "xi/a" "xp/y" -587.794 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "xp/y" "p"
+merge "xi/vdd" "xp/vdd" -597.586 0 0 0 0 0 -164 0 0 0 0 0 0 0 0 -864 -324 0 0 0 0 0 0 0 0 0 0
+merge "xp/vdd" "xt/vdd"
+merge "xt/vdd" "vdd"
+merge "xp/c" "xt/y" -957.608 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -32 0 0 0 0 0 0 0 0
+merge "xt/y" "tb"
+merge "xi/y" "pb" -85.8285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -16 0 0 0 0 0 0 0 0

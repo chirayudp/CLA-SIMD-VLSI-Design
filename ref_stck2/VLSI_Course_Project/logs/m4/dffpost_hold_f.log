@@ -1,0 +1,118 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * post-layout copy written by 04_postlayout/run_dff_post.py
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.m2                            8.36965e-09
+xdut.m1                                    1.8
+xdut.m1f                                   1.8
+q                                          1.8
+xdut.s1                            2.23853e-08
+xdut.s1f                             1.632e-08
+xdut.ci                            7.35324e-09
+ql                                 7.11605e-09
+vd#branch                         -5.40018e-12
+vclk#branch                                  0
+vdd#branch                        -1.71446e-10
+
+ Reference value :  4.56000e-12
+ Reference value :  3.65600e-11
+ Reference value :  6.85600e-11
+ Reference value :  1.00560e-10
+ Reference value :  1.34560e-10
+ Reference value :  1.66560e-10
+ Reference value :  1.98560e-10
+ Reference value :  2.30560e-10
+ Reference value :  2.62560e-10
+ Reference value :  2.94560e-10
+ Reference value :  3.28560e-10
+ Reference value :  3.60560e-10
+ Reference value :  3.92560e-10
+ Reference value :  4.24560e-10
+ Reference value :  4.56560e-10
+ Reference value :  4.88560e-10
+ Reference value :  5.20560e-10
+ Reference value :  5.52560e-10
+ Reference value :  5.84560e-10
+ Reference value :  6.16560e-10
+ Reference value :  6.48560e-10
+ Reference value :  6.80560e-10
+ Reference value :  7.12560e-10
+ Reference value :  7.44560e-10
+ Reference value :  7.76560e-10
+ Reference value :  8.08560e-10
+ Reference value :  8.40560e-10
+ Reference value :  8.72560e-10
+ Reference value :  9.04560e-10
+ Reference value :  9.38560e-10
+ Reference value :  9.70560e-10
+ Reference value :  9.96000e-10
+ Reference value :  1.02500e-09
+ Reference value :  1.05200e-09
+ Reference value :  1.08200e-09
+ Reference value :  1.11400e-09
+ Reference value :  1.14600e-09
+ Reference value :  1.17800e-09
+ Reference value :  1.21000e-09
+ Reference value :  1.24200e-09
+ Reference value :  1.27400e-09
+ Reference value :  1.30600e-09
+ Reference value :  1.33800e-09
+ Reference value :  1.37000e-09
+ Reference value :  1.40200e-09
+ Reference value :  1.43400e-09
+ Reference value :  1.46600e-09
+ Reference value :  1.49800e-09
+ Reference value :  1.53000e-09
+ Reference value :  1.56200e-09
+ Reference value :  1.59400e-09
+ Reference value :  1.62600e-09
+ Reference value :  1.66000e-09
+ Reference value :  1.69200e-09
+ Reference value :  1.72400e-09
+ Reference value :  1.75600e-09
+ Reference value :  1.78800e-09
+ Reference value :  1.82000e-09
+ Reference value :  1.85200e-09
+ Reference value :  1.88400e-09
+ Reference value :  1.91600e-09
+ Reference value :  1.94800e-09
+ Reference value :  1.97560e-09
+ Reference value :  2.16800e-09
+ Reference value :  3.83630e-09
+No. of Data Rows : 2139
+
+  Measurements for Transient Analysis
+
+tcq                 =  1.736863e-10 targ=  3.173686e-09 trig=  3.000000e-09
+thm                 =  3.230000e-11 targ=  3.032300e-09 trig=  3.000000e-09
+qend                =  2.069252e-07
+
+
+Total analysis time (seconds) = 16.788
+
+Total elapsed time (seconds) = 16.793 
+
+Total DRAM available = 8022.441 MB.
+DRAM currently available = 7363.441 MB.
+Maximum ngspice program size =   29.832 MB.
+Current ngspice program size =   12.684 MB.
+
+Shared ngspice pages =   10.309 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.508 MB.
+

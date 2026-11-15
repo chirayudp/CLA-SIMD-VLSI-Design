@@ -1,0 +1,58 @@
+Flattening unmatched subcell inv_5_10 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell nor2 in circuit pg0 (0)(1 instance)
+Flattening unmatched subcell nand2 in circuit pg (0)(1 instance)
+Flattening unmatched subcell inv_5_10 in circuit pg (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg (0)(1 instance)
+Flattening unmatched subcell nor2 in circuit pg (0)(1 instance)
+Flattening unmatched subcell oai21 in circuit carry4 (0)(3 instances)
+Flattening unmatched subcell inv_5_10 in circuit carry4 (0)(5 instances)
+Flattening unmatched subcell aoi21 in circuit carry4 (0)(2 instances)
+Flattening unmatched subcell nor2 in circuit carry4 (0)(2 instances)
+Flattening unmatched subcell maj in circuit carry4 (0)(1 instance)
+Flattening unmatched subcell aoi22 in circuit sum (0)(1 instance)
+Flattening unmatched subcell pg0 in circuit cla4 (0)(1 instance)
+Flattening unmatched subcell pg in circuit cla4 (0)(3 instances)
+Flattening unmatched subcell carry4 in circuit cla4 (0)(1 instance)
+Flattening unmatched subcell sum in circuit cla4 (0)(4 instances)
+
+Subcircuit summary:
+Circuit 1: cla4                            |Circuit 2: cla4                            
+-------------------------------------------|-------------------------------------------
+CMOSN (75)                                 |CMOSN (75)                                 
+CMOSP (75)                                 |CMOSP (75)                                 
+Number of devices: 150                     |Number of devices: 150                     
+Number of nets: 86                         |Number of nets: 86                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+pg0xpg0/nor2xt/CMOSP1003 vs. CMOSPxpg0_xt_MP1:
+ W circuit1: 1.8e-06   circuit2: 2.7e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: cla4                            |Circuit 2: cla4                            
+-------------------------------------------|-------------------------------------------
+c4                                         |c4                                         
+a1                                         |a1                                         
+b1                                         |b1                                         
+a2                                         |a2                                         
+b2                                         |b2                                         
+a3                                         |a3                                         
+b3                                         |b3                                         
+c0                                         |c0                                         
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+s0                                         |s0                                         
+s1                                         |s1                                         
+s2                                         |s2                                         
+s3                                         |s3                                         
+a0                                         |a0                                         
+b0                                         |b0                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla4 and cla4 are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: cla4

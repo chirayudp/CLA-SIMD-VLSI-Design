@@ -1,0 +1,54 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * dff_setup.sp : clock-to-q and setup test. data edge is tdc before the 2nd rising clock edge (3 ns).
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35333e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -2.21176e-10
+
+
+No. of Data Rows : 2139
+
+  Measurements for Transient Analysis
+
+tcq                 =  1.246598e-10 targ=  3.124660e-09 trig=  3.000000e-09
+tdcm                =  8.000000e-10 targ=  3.000000e-09 trig=  2.200000e-09
+qend                =  2.500294e-07
+
+
+Total analysis time (seconds) = 0.08
+
+Total elapsed time (seconds) = 0.083 
+
+Total DRAM available = 15692.535 MB.
+DRAM currently available = 1216.781 MB.
+Maximum ngspice program size =   29.625 MB.
+Current ngspice program size =   12.727 MB.
+
+Shared ngspice pages =   10.438 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.363 MB.
+

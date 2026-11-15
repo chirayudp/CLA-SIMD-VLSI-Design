@@ -1,0 +1,33 @@
+Flattening unmatched subcell nand2 in circuit cgate (0)(1 instance)
+Flattening unmatched subcell inv_5_10 in circuit cgate (0)(1 instance)
+Flattening unmatched subcell inv_10_20 in circuit cgate (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: cgate                           |Circuit 2: cgate                           
+-------------------------------------------|-------------------------------------------
+CMOSN (4)                                  |CMOSN (4)                                  
+CMOSP (4)                                  |CMOSP (4)                                  
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+inv_5_10xim/CMOSP1001 vs. CMOSPxim_MP:
+ W circuit1: 9e-07   circuit2: 1.35e-06   (delta=40%, cutoff=0.1%)
+
+Subcircuit pins:
+Circuit 1: cgate                           |Circuit 2: cgate                           
+-------------------------------------------|-------------------------------------------
+mode                                       |mode                                       
+c4                                         |c4                                         
+cin1                                       |cin1                                       
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cgate and cgate are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: cgate

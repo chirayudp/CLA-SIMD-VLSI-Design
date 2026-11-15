@@ -1,0 +1,160 @@
+% Mid-evaluation slides (M5). Every number from 00_admin/STATE.md (result ids in comments); figures only from tools (FIGURE_RULES).
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{default}\usecolortheme{seahorse}\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\scriptsize P. Saidarsan, 2025102047 \quad \insertframenumber/\inserttotalframenumber\hspace*{4mm}\vspace{2mm}}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{booktabs}\usepackage{graphicx}
+\graphicspath{{../07_figures/}{../05_verilog/figures/}}
+\newcommand{\lay}[3]{\includegraphics[width=#2,trim=#3,clip]{m4/#1.png}}
+\title{Registered 4-bit CLA and SIMD 8-bit adder in 180\,nm CMOS}
+\subtitle{EC2.201 VLSI Design course project: mid-evaluation}
+\author{P. Saidarsan, 2025102047}\institute{IIIT Hyderabad, Monsoon 2026}\date{14--16 Nov 2026}
+\begin{document}
+
+\begin{frame}\titlepage\vspace{-6mm}
+\begin{center}\scriptsize
+\resizebox{0.9\linewidth}{!}{\begin{tabular}{llll}\toprule
+Part & Asked by the TA for the mid-eval & Status & Key number\\\midrule
+Architecture & final & done (D-13, D-14, D-17) & 212 T adder, 632 T circuit\\
+SPICE & progress & Part I schematic complete & 751\,ps = 1332\,MHz\\
+MAGIC & progress & all cells + full chip + Part II, DRC 0, LVS match & 983\,ps = 1017\,MHz post-layout\\
+Verilog & complete & RTL done, exhaustive tests 0 errors & 2$^{18}$ SIMD vectors\\
+Post-synthesis & complete & script ready, Vivado run pending & slide 7\\
+Literature & review & 10 papers read and cited & slide 8\\\bottomrule
+\end{tabular}}\end{center}
+\end{frame}
+
+\begin{frame}{1. Architecture (Part I and Part II)}
+\begin{columns}[T]\begin{column}{0.5\textwidth}\small
+\begin{itemize}\setlength\itemsep{2pt}
+\item All inputs (A, B, C$_0$) and outputs registered: 9 + 5 positive-edge DFFs (handout Fig.~1(i), TA).
+\item Static CMOS only, tallest series stack 2: INV, NAND2, NOR2, AOI21, OAI21, AOI22, mirror carry gate, TG (D-13).
+\item Carries use $t_i = a_i + b_i$ (one NOR) instead of $p_i$; $c_3$, $c_4$ from 2-bit groups $G_{21}, T_{21}, G_{32}, T_{32}$ (D-9, D-14).
+\item Sum $s_i = p_i \oplus c_i$ as one AOI22 with both polarities.
+\item Part II: two identical CLA4 + gating cell $c_{in1} = C_{out0}\cdot\overline{\mathrm{SIMD}}$ (INV, NAND2, INV), no DFF between the halves (D-11, TA).
+\end{itemize}
+\end{column}\begin{column}{0.5\textwidth}
+\includegraphics[width=\linewidth,trim=40 20 40 70,clip]{m2/sch_cla4_reg.pdf}\\[-1mm]{\scriptsize Xschem drawing of Fig.~1(i): 9 input DFFs, cla4, 5 output DFFs, 632 transistors (LVS-matched to the netlist, R-29).}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}{2. D flip-flop: TG master-slave, static (D-1 to D-4)}
+\begin{columns}[T]\begin{column}{0.48\textwidth}\small
+20 base transistors + parallel copies on the clock buffer, master and slave stages (30 T, D-17). One clock pin, local clock inverters.\\[2mm]
+\scriptsize\resizebox{\linewidth}{!}{\begin{tabular}{lrr}\toprule
+Quantity (worst polarity) & Schematic & Post-layout\\\midrule
+$t_{clk\text{-}q}$ (Q rise / fall) & 144.7 / 124.7\,ps & 191.5 / 158.0\,ps\\
+$t_{setup}$ (D fall) & 58.3\,ps & 79.1\,ps\\
+$t_{hold}$ (0 captured) & 24.5\,ps & 32.3\,ps\\
+Functional, 8 edges + glitches & 0 / 16 errors & --\\\bottomrule
+\end{tabular}}\\[1mm]
+Setup / hold: bisection to 0.1\,ps, criterion $t_{clk\text{-}q}$ +10\,\% (D-6). R-1 to R-4, R-39, R-45.
+\end{column}\begin{column}{0.52\textwidth}
+\includegraphics[width=0.85\linewidth]{m1/fig_M1_dff_setup.pdf}\\[-1mm]{\scriptsize $t_{clk\text{-}q}$ against data-to-clock time (ngspice).}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}{3. Sizing and SPICE verification}
+\begin{columns}[T]\begin{column}{0.55\textwidth}\footnotesize
+\textbf{Sizing.} Base set scaled $\times$0.5 (faster in the circuit than $\times$1: 756 vs 813\,ps clock-to-output, R-21). Final (D-17): critical gates drawn $k$ times in parallel, same logic, same stack: \texttt{maj}$\times$3, $c_3$ inverter $\times$3, $c_1$ inv, OAI21 ($c_2$), AOI21 ($\overline{c_3}$), $\overline{g}$, $\overline{t}$ $\times$2. Schematic limit 805 $\to$ 751\,ps.\\[2mm]
+\textbf{Verification (0 errors, every checker also run inverted).}\\\scriptsize
+\begin{tabular}{lrr}\toprule
+Deck & Samples & Errors\\\midrule
+7 gate types, all 16 inputs & 112 & 0\\
+carry4, all 512 $(A,B,C_0)$, 13 nodes & 6656 & 0\\
+cla4, all 512, $S$, $C_4$ + internal & 10240 & 0\\
+Fig.~1(i), 632 T, $T$ = 751 and 2000\,ps & 100 each & 0\\\bottomrule
+\end{tabular}\\ R-17 to R-22.
+\end{column}\begin{column}{0.45\textwidth}
+\includegraphics[height=0.66\textheight]{m2/fig_M2_reg_func.pdf}\\[-1mm]{\scriptsize Registered circuit, handout vector at $T$ = 751\,ps.}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}{4. Worst-case delay and $f_{max}$ (schematic)}
+\begin{columns}[T]\begin{column}{0.55\textwidth}\small
+\textbf{Method (D-12, D-15).} All 261\,632 transitions ranked by a gate-level model (filter only), 300 slowest simulated, then 104 vectors (520 samples) at the real clock. Not a proof of the global worst; stated so.\\[1mm]
+\textbf{Worst found:} 7,A,0 $\to$ B,3,1, $s_3$ rising via $\overline{t_2}$, $T_{21}$, $\overline{c_3}$, $c_3$ (not the handout's $C_0$ ripple, which gives 473.1\,ps).\\[1mm]\scriptsize
+\begin{tabular}{lr}\toprule
+$t_{pd,max}$ (launch $t_{clk\text{-}q}$ 141.2\,ps) & 555.2\,ps\\
+Simulated limit, 1\,ps steps (750 fails) & 751\,ps = 1332\,MHz\\
+$1/(t_{clk\text{-}q}+t_{pd,max}+t_{setup})$ (TA) & 754.7\,ps = 1325\,MHz\\
+Handout Q10 form (no $t_{clk\text{-}q}$) & 1567\,MHz\\
+Hold: earliest output change & 212.0\,ps $\gg$ 24.5\,ps\\
+$P_{avg}$ at 751\,ps, PDP & 5.859\,mW, 3.25\,pJ\\\bottomrule
+\end{tabular}\\ R-23 to R-28, R-30b.
+\end{column}\begin{column}{0.45\textwidth}
+\includegraphics[height=0.66\textheight]{m2/fig_M2_reg_crit.pdf}\\[-1mm]{\scriptsize Worst transition: clk, $a_2$ DFF output, $c_3$, $s_3$.}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}{5. MAGIC layout and post-layout results (Part I)}
+\begin{columns}[T]\begin{column}{0.5\textwidth}\footnotesize
+Common cell template (height 79\,$\lambda$, shared rails, taps in every cell). 20 cells: DRC 0, all bodies on rails, LVS match, deliberate error caught (R-31, R-38). Compact floor plan: DFFs placed next to the adder pins they drive, 254\,$\times$\,75\,\textmu m (D-M4-4).\\[1mm]\scriptsize
+\begin{tabular}{lrr}\toprule
+ & Schematic & Post-layout\\\midrule
+$t_{pd,max}$ & 555.2\,ps & 734.8\,ps (+32\,\%)\\
+Simulated clock limit & 751\,ps & 983\,ps = 1017\,MHz\\
+$P_{avg}$ at 1\,GHz & 4.378\,mW & 6.081\,mW\\
+PDP at own $f_{max}$ & 3.25\,pJ & 4.55\,pJ\\\bottomrule
+\end{tabular}\\[1mm]
+Optimisation: one-row floor plan 1256\,ps $\to$ compact $\approx$1050\,ps $\to$ + D-17 sizing 983\,ps. 0 errors at 1\,GHz on 2$\times$120 random vectors (R-40 to R-46).
+\end{column}\begin{column}{0.5\textwidth}
+\lay{floorplan_cla4_reg}{\linewidth}{95 290 365 260}\\[1mm]\lay{lay_dff}{0.9\linewidth}{90 290 170 300}\\[-1mm]{\scriptsize Top: floor plan of Fig.~1(i). Bottom: DFF layout (MAGIC).}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}{6. Part II: SIMD 8-bit adder (layout done, II.3 and II.4)}
+\begin{columns}[T]\begin{column}{0.52\textwidth}\scriptsize
+\resizebox{\linewidth}{!}{\begin{tabular}{lrr}\toprule
+Schematic / post-layout & Baseline CLA8 & SIMD mode 0\\\midrule
+Worst $t_{pd}$ (69 transitions) & 856.9 / 1116.7\,ps & 929.1 / 1198.8\,ps\\
+II.4a: $C_{in0}\to S_7$, A=FF, B=00 & 786.4 / 1003.0\,ps & 808.7 / 1029.3\,ps\\
+\quad penalty & & +2.8 / +2.6\,\%\\
+II.4b: $P_{avg}$, 10 cycles & 1.372 / 1.353\,mW & +1.3 / +1.3\,\%\\
+II.4c: EDP (II.4a delay) & 848.5 / 1361.1\,fJ\,ns & +7.1 / +6.6\,\%\\\bottomrule
+\end{tabular}}\\[2mm]\small
+Mode 1 (two 4-bit adds): worst 486.5 / 602.8\,ps, power $-$11.9 / $-$12.3\,\% (no carry into the upper half). On the overall worst transition the mode-0 penalty is 72.2 / 82.1\,ps (8.4 / 7.4\,\%). Layouts: simd8 220\,$\times$\,44\,\textmu m, cla8 220\,$\times$\,36\,\textmu m, DRC 0, LVS match (R-47 to R-50).
+\end{column}\begin{column}{0.48\textwidth}
+\lay{floorplan_simd8}{\linewidth}{90 280 170 310}\\[-1mm]{\scriptsize SIMD8 floor plan: CLA0, gating cell, CLA1 (MAGIC).}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}{7. Verilog and post-synthesis (Part III)}
+\begin{columns}[T]\begin{column}{0.47\textwidth}\scriptsize
+\begin{itemize}\setlength\itemsep{1pt}
+\item \texttt{cla4.v}: one module per CMOS gate, same instance and net names as the SPICE netlist; a script compares 30 of 30 instances: MATCH; swapped-net copy: MISMATCH (R-M3-4b).
+\item Registered tops \texttt{cla4\_top}, \texttt{simd8\_top}; carry gating as in the layout (D-M3-2, D-M3-3).
+\item Icarus Verilog, exhaustive: cla4 512, cla4\_top 520, simd8 262\,144, simd8\_top 262\,152 vectors: 0 errors; inverted-expected runs flag every vector (R-M3-1 to 4).
+\item FPGA: Boolean board, XC7S50-1CSGA324C, 100\,MHz. One batch script \texttt{06\_fpga/scripts/build.tcl}: synthesis, utilization, timing (WNS/WHS, critical path, logic levels), post-synthesis functional simulation with the same exhaustive testbench, implementation.
+\item \textbf{Status: Vivado run pending}; numbers from \texttt{vivado\_out/SUMMARY.txt}. LUT count and logic levels describe the LUT mapping, not the CMOS gates.
+\end{itemize}
+\end{column}\begin{column}{0.53\textwidth}
+\includegraphics[width=\linewidth]{fig_M3_simd8_top.png}\\[-1mm]{\scriptsize GTKWave: simd8\_top, 4 vectors per mode.}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}{8. Literature review (10 papers from the TA's folder)}\scriptsize
+\begin{tabular}{p{0.32\textwidth}p{0.6\textwidth}}\toprule
+Paper & What it gives this project\\\midrule
+Brent, Kung 1982 & prefix view of carries; the 2-bit groups $G_{21}, T_{21}$ are its first level\\
+Nagendra \emph{et al.} 1994, 1996 & static CMOS adder survey; size only the critical path (as D-17)\\
+Zimmermann, Fichtner 1997 & static CMOS beats pass-transistor logic in PDP and robustness\\
+Wang \emph{et al.} 2000, 2008 & 8-bit dynamic/domino CLAs at 1\,GHz in 0.6\,\textmu m, 2-cycle latency\\
+Zlatanovici \emph{et al.} 2009 & sizing with a timer in an optimizer loop; 240\,ps 64-bit domino, 90\,nm\\
+Li, Huang 2004 & reconfigurable CLA by gating block P/G: 2.7\,\% delay, 4.7\,\% area (ours 2.6\,\% post-layout)\\
+Kumar \emph{et al.} 2011 & prefix-based reconfigurable adder, 180\,nm, up to 27\,\% lower PDP\\
+Allwin, Chen 2021 & 64-bit MSP adder, 180\,nm 1.8\,V, power off unused paths: $-$59.2\,\% power\\\bottomrule
+\end{tabular}\\[2mm]\small Full text and references: \texttt{08\_report/lit\_review.pdf}.
+\end{frame}
+
+\begin{frame}{9. Plan to the final report (due 1 Dec, viva 3--4 Dec)}\small
+\resizebox{\linewidth}{!}{\begin{tabular}{lll}\toprule
+When & Work & Output\\\midrule
+before 14 Nov & Vivado batch run (student), post-synthesis analysis & III.2 synthesis numbers\\
+17--22 Nov & FPGA lab: XDC check, bitstream, scope waveforms & III.2\\
+17--24 Nov & report draft: Part I, II, III with tool figures, annotated waveforms & report PDF\\
+25--28 Nov & proofreading passes (numbers vs STATE.md, captions, refs) & final PDF\\
+1 Dec 18:00 & submit \texttt{Name\_RollNo.pdf} & \\\bottomrule
+\end{tabular}}\\[3mm]
+Known limits stated in the report: worst case is the slowest of the simulated transitions, not a proof (O-8); TT corner, 27\,$^\circ$C only; extraction without wire resistance.
+\end{frame}
+\end{document}

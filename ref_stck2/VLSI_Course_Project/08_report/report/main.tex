@@ -1,0 +1,275 @@
+% Final report DRAFT (M5), due 1 Dec 2026 18:00. Structure: 00_admin/REPORT_GUIDELINES.md. Numbers: 00_admin/STATE.md (ids in comments).
+% Figures only from tools (FIGURE_RULES). Red \todo{} marks what is still open. Build: latexmk -pdf main.tex (from 08_report/report).
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.3cm]{geometry}\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{graphicx,booktabs,amsmath,amssymb,xcolor,listings,caption,chngcntr,tabularx}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../../07_figures/}{../../05_verilog/figures/}}
+\counterwithin{figure}{section}\counterwithin{table}{section}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\tcq}{t_{clk\text{-}q}}\newcommand{\tpd}{t_{pd,max}}
+\newcommand{\lay}[3]{\includegraphics[width=#2,trim=#3,clip]{m4/#1.png}}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,frame=single}
+\setcounter{tocdepth}{3}
+
+\begin{document}
+\begin{titlepage}\centering\vspace*{3cm}
+{\LARGE\bfseries Registered 4-bit Carry Look-Ahead and SIMD 8-bit Adders in 180\,nm CMOS\par}\vspace{1cm}
+{\large P. Saidarsan\\ 2025102047\par}\vspace{1cm}
+EC2.201 VLSI Design, Monsoon 2026\\ Instructor: Prof. Abhishek Srivastava\\ International Institute of Information Technology, Hyderabad\\[1cm]
+\todo{submission date}\par\vfill
+{\small Draft generated 12 Nov 2026 from \texttt{00\_admin/STATE.md}; every number has a log path there.}
+\end{titlepage}
+
+\pagenumbering{roman}
+\section*{Abstract}
+A registered 4-bit carry look-ahead adder (CLA) and a SIMD 8-bit adder built from two of them were designed in the course 180\,nm
+CMOS process at 1.8\,V, simulated in NGSPICE, laid out in MAGIC and written in Verilog. Every gate is static CMOS with at most two
+series transistors; the flip-flop is a static transmission-gate master-slave design with $\tcq$ = 144.7\,ps, setup 58.3\,ps and hold
+24.5\,ps (schematic; 191.5, 79.1 and 32.3\,ps after extraction). The worst-case adder delay was searched by ranking all 261\,632 input
+transitions and simulating the slowest: $\tpd$ = 555.2\,ps at schematic level and 734.8\,ps after layout, with simulated clock limits of
+751\,ps (1332\,MHz) and 983\,ps (1017\,MHz). Every layout cell is DRC-clean and LVS-matched. In SIMD mode 0 the gating cell costs 2.6\,\%
+delay and 1.3\,\% power against a direct 8-bit CLA after layout, and mode 1 uses 12.3\,\% less power. The Verilog models pass exhaustive
+tests (262\,144 vectors for the SIMD adder) \todo{FPGA result: Fmax/WNS, LUTs, scope check}.
+
+\tableofcontents
+\section*{Nomenclature}
+\begin{tabular}{llp{0.55\textwidth}}\toprule
+Symbol & Unit & Meaning\\\midrule
+$V_{DD}$ & V & supply voltage, 1.8\,V\\
+$\lambda$ & \textmu m & layout unit, 0.09\,\textmu m; $L = 2\lambda$\\
+$W_n$, $W_p$ & $\lambda$ & nMOS, pMOS width\\
+$a_i, b_i, c_i, s_i$ & & operand, carry and sum bits; $C_0$ carry-in, $C_4$ carry-out\\
+$g_i, t_i, p_i$ & & generate $a_ib_i$, transmit $a_i+b_i$, propagate $a_i\oplus b_i$\\
+$G_{21}, T_{21}, G_{32}, T_{32}$ & & 2-bit group generate and transmit\\
+$\tcq$ & ps & clock-to-Q delay of the flip-flop\\
+$t_{setup}$, $t_{hold}$ & ps & setup and hold time (criterion: $\tcq$ +10\,\%)\\
+$t_{pd}$, $\tpd$ & ps & adder propagation delay, its worst case\\
+$T$, $f_{max}$ & ps, MHz & clock period, maximum clock frequency\\
+$P_{avg}$, PDP, EDP & mW, pJ, fJ\,ns & average power, $P_{avg}\tpd$, $P_{avg}t_{pd}^2$\\\midrule
+CLA, DFF, TG & & carry look-ahead adder, D flip-flop, transmission gate\\
+DRC, LVS, PEX & & design rule check, layout versus schematic, parasitic extraction\\
+SIMD, FPGA, LUT & & single instruction multiple data, field-programmable gate array, look-up table\\
+AOI, OAI & & AND-OR-invert, OR-AND-invert gate\\\bottomrule
+\end{tabular}
+
+\clearpage\pagenumbering{arabic}
+\section{Introduction}
+The project builds the datapath of Fig.~1 of the handout: a 4-bit CLA whose inputs and outputs are registered (Part I), a SIMD
+8-bit adder that works either as one 8-bit adder or as two independent 4-bit adders (Part II), and Verilog and FPGA versions of both
+(Part III). The objectives are a working circuit at transistor and layout level, its worst-case delay and maximum clock, its power, the
+cost of reconfigurability, and an FPGA implementation.
+
+The main choices, with the reason for each: static CMOS with at most two series transistors per gate, because every gate is then fast,
+restoring and fits one cell template (Section~\ref{sec:q1}); a static TG master-slave flip-flop, because it has no ratioed fight and uses
+only inverters and TGs; $C_0$ registered like every other input (TA); every output loaded by the handout's 20$\lambda$/10$\lambda$
+inverter; $f_{max} = 1/(\tcq + \tpd + t_{setup})$ (TA), with the handout's form given for comparison. Own contributions are the
+screening of all 261\,632 input transitions for the worst case, tapped wells in every cell with an automatic body check of each
+extracted netlist, LVS of every block with a deliberate-error negative test, and a check that the Verilog structure equals the
+transistor netlist. Section~\ref{sec:lit} reviews the literature, Sections~\ref{sec:p1} to \ref{sec:p3} answer the handout questions in
+order, and Section~\ref{sec:concl} concludes.
+
+\subsection{Literature review}\label{sec:lit}
+\input{../common/lit_review_body.tex}
+
+\section{Part I: registered 4-bit CLA}\label{sec:p1}
+Conditions for all of Part I: TT model, 27\,$^\circ$C, $V_{DD}$ = 1.8\,V, ideal sources with 50\,ps edges, delays 50\,\% to 50\,\%,
+every number from a \texttt{.meas} line. Extracted netlists contain capacitances, no wire resistance.
+
+\subsection{Q1: Adder structure}\label{sec:q1}
+With $g_i = a_ib_i$, $t_i = a_i + b_i$ and $p_i = a_i\oplus b_i$ the carries are $c_{i+1} = g_i + t_ic_i$; this equals the handout's
+$g_i + p_ic_i$ because the two differ only when $a_i = b_i = 1$, where $g_i = 1$. The carries are formed in two levels:
+\begin{align}
+c_1 &= \mathrm{maj}(a_0,b_0,c_0),\quad c_2 = g_1 + t_1c_1,\\
+c_3 &= G_{21} + T_{21}c_1,\quad c_4 = G_{32} + T_{32}c_2,\quad G_{21} = g_2 + t_2g_1,\ T_{21} = t_2t_1,\\
+s_i &= p_i\oplus c_i .
+\end{align}
+The adder has four blocks: P/G (\texttt{pg}, \texttt{pg0}), carry (\texttt{carry4}) and sum (\texttt{sum}); Fig.~\ref{fig:sch} shows the
+registered circuit. \todo{Xschem block diagram of cla4 with signal names, or a TikZ overlay on sch\_cla4.pdf}
+\begin{figure}[h]\centering
+\includegraphics[width=0.75\textwidth,trim=40 20 40 70,clip]{m2/sch_cla4_reg.pdf}
+\caption{Xschem drawing of the registered circuit (handout Fig.~1(i)): 9 input flip-flops, the adder, 5 output flip-flops, 632 transistors; LVS-matched to the SPICE netlist.}\label{fig:sch}
+\end{figure}
+
+\subsection{Q2: Topology and sizing of each block}
+\textbf{Gates.} NAND2 ($\overline{g_i}$), NOR2 ($\overline{t_i}$, $T_{21}$, $T_{32}$), AOI21 ($p_i$, $\overline{c_3}$, $\overline{c_4}$),
+OAI21 ($c_2$, $G_{21}$, $G_{32}$), mirror carry gate ($\overline{c_1}$), AOI22 ($s_i$ from both polarities) and inverters; no gate has more
+than two series transistors. \textbf{Flip-flop.} Positive-edge master-slave with TG-gated feedback in both latches, two local clock
+inverters. \textbf{Sizing.} Base widths give about equal pull-up and pull-down strength (pMOS twice the nMOS width, series devices
+doubled); the whole set was scaled by 0.5 because the wider set loaded the flip-flops more and was slower in the circuit (756.4 against
+813.1\,ps clock-to-output, sizing v1). The final sizing draws the critical-path gates two or three times in parallel (Table~\ref{tab:sz}),
+chosen by a greedy search on the extracted layout; wider sum gates or a uniformly wider adder made it slower. This moved the schematic
+limit from 805 to 751\,ps. \todo{logical-effort estimate of the critical path (one paragraph) and cite the textbook page}
+\begin{table}[h]\centering\small\caption{Final sizing (widths in $\lambda$, $W_p/W_n$, $L = 2\lambda$); copies = parallel instances.}\label{tab:sz}
+\begin{tabularx}{\textwidth}{llXl}\toprule
+Block & Gate (signal) & $W_p/W_n$ & Copies\\\midrule
+DFF & clock inv., master inv., slave TG, output inv. ($Q$) & 20/10 each & 3, 2, 2, 2\\
+DFF & second clock inv., input TG; feedback inverters and TGs & 20/10; 10/5 & 1\\
+pg & NAND2 ($\overline{g}$), NOR2 ($\overline{t}$) & 10/10, 20/5 & 2, 2\\
+carry4 & maj ($\overline{c_1}$), inv ($c_1$, $c_3$) & 20/10, 10/5 & 3; 2, 3\\
+carry4 & OAI21 ($c_2$), AOI21 ($\overline{c_3}$) & 20/20/10 // 10/10/10; 20/20/20 // 10/10/5 & 2, 2\\
+other & AOI21, OAI21, NOR2, AOI22 (20 // 10), inverters (10/5) & as above & 1\\\bottomrule
+\end{tabularx}\end{table}
+Totals: adder 212 transistors, 2715$\lambda$ total width; flip-flop 30 transistors; full circuit 632 transistors, 8175$\lambda$.
+
+\subsection{Q3: Block simulations}
+Every gate type over all 16 input combinations (112 samples), the P/G and sum blocks, the carry block over all 512 $(A,B,C_0)$ with 13
+nodes checked (6656 samples) and the adder over all 512 with outputs and internal nodes (10\,240 samples) give 0 errors; each checker
+run with inverted expected values flags every sample. Figs.~\ref{fig:pg} and \ref{fig:carry} show waveforms. \todo{annotate the waveforms (TikZ overlay: vector values, 50\,\% points)}
+\begin{figure}[h]\centering
+\includegraphics[width=0.48\textwidth]{m2/fig_M2_pg.pdf}\hfill\includegraphics[width=0.48\textwidth]{m2/fig_M2_sum.pdf}
+\caption{Left: P/G block, $a$, $b$, $\overline{g}$, $p$ (offset traces). Right: sum block, $p$, $c$, $s$.}\label{fig:pg}
+\end{figure}
+\begin{figure}[h]\centering
+\includegraphics[width=0.6\textwidth]{m2/fig_M2_carry.pdf}
+\caption{Carry block: $c_0$, $c_1$, $c_3$, $c_4$; between 45 and 48\,ns $A$ = 1111, $B$ = 0000 and the carries follow $c_0$.}\label{fig:carry}
+\end{figure}
+
+\subsection{Q4: Flip-flop setup, hold and clock-to-Q}
+Method: $D$ stable 800\,ps before the edge for $\tcq$; setup (hold) time is the smallest data-to-clock (clock-to-data) offset at which $Q$ is
+correct and $\tcq$ is at most 10\,\% above its stable-data value; bisection to 0.1\,ps, both data polarities, worst reported; $Q$ drives
+one 20$\lambda$/10$\lambda$ inverter. Table~\ref{tab:dff} gives the results and Fig.~\ref{fig:dff} the setup sweep. Setup is larger for a
+falling $D$ because the doubled master inverter loads the master node.
+\begin{table}[h]\centering\small\caption{Flip-flop timing (rise / fall polarity; worst in bold).}\label{tab:dff}
+\begin{tabular}{lrr}\toprule
+ & Schematic & Post-layout\\\midrule
+$\tcq$ (Q rise / fall) & \textbf{144.7} / 124.7\,ps & \textbf{191.5} / 158.0\,ps\\
+$t_{setup}$ (D rise / fall) & 14.9 / \textbf{58.3}\,ps & 22.5 / \textbf{79.1}\,ps\\
+$t_{hold}$ (1 / 0 captured) & $-$7.0 / \textbf{24.5}\,ps & $-$8.6 / \textbf{32.3}\,ps\\\bottomrule
+\end{tabular}\end{table}
+\begin{figure}[h]\centering
+\includegraphics[width=0.48\textwidth]{m1/fig_M1_dff_setup.pdf}\hfill\includegraphics[width=0.48\textwidth]{m1/fig_M1_dff_hold.pdf}
+\caption{Left: $\tcq$ against data-to-clock time, falling $D$; setup is where $\tcq$ is 10\,\% above its flat value. Right: $\tcq$ against clock-to-data time, 0 captured.}\label{fig:dff}
+\end{figure}
+
+\subsection{Q5: Layout of each block}
+One template for every cell: height 79$\lambda$, GND rail with substrate taps, VDD rail with n-well taps, transistor order from an
+Euler path, metal2 pin pads. Larger cells are rows of verified subcells joined by metal2/metal3 routing. All 20 cells have 0 DRC
+errors, every extracted body on its rail, LVS match against the SPICE library and a deliberate one-width error reported as a mismatch
+(Table~\ref{tab:cells}). Fig.~\ref{fig:lay} shows two of them; App.~B has the rest.
+\begin{table}[h]\centering\small\caption{Layout cells (width $\times$ height in $\lambda$, transistors).}\label{tab:cells}
+\begin{tabular}{llll}\toprule
+inv 32$\times$79 (2) & nand2, nor2 48$\times$79 (4) & aoi21, oai21 64$\times$79 (6) & aoi22 80$\times$79 (8)\\
+maj 96$\times$79 (10) & dff 560$\times$90 (30) & pg 288$\times$79 (24) & carry4 1088$\times$99 (96)\\
+cla4 2416$\times$181 (212) & cla4\_reg 2824$\times$832 (632) & simd8 2440$\times$489 (432) & cla8 2440$\times$396 (424)\\\bottomrule
+\end{tabular}\end{table}
+\begin{figure}[h]\centering
+\lay{lay_dff}{0.8\textwidth}{90 290 170 300}\\[2mm]\lay{lay_carry4}{0.8\textwidth}{90 250 170 250}
+\caption{MAGIC layouts of the flip-flop (top) and the carry block (bottom), labels and $\lambda$ grid on.}\label{fig:lay}
+\end{figure}
+\todo{check the crop of lay\_carry4 (trim values) and add the post-layout DFF comparison: schematic vs extracted $\tcq$ from Table~\ref{tab:dff}}
+
+\subsection{Q6: Full circuit, function and schematic timing}
+Method: rising edges at 1\,ns + $nT$, data $T/2$ before an edge; $t_{pd}$ from the launching flip-flop's $Q$ to the last 50\,\% crossing
+of the slowest output. The handout vector and 16 random vectors give 0 wrong samples of 100 at $T$ = 751\,ps and 2000\,ps
+(Fig.~\ref{fig:regfunc}). Worst case: all 261\,632 transitions were ranked by a gate-level model (a filter only), the 300 slowest
+simulated, and the 12 slowest of those, the hand-picked set, 16 random and 13 post-layout worst pairs (104 vectors, 520 samples) form the
+final set. The slowest is 7,A,0 $\to$ B,3,1 with $s_3$ rising: $a_2$, $b_2$ fall, $\overline{t_2}$ rises through the two series pMOS of
+the NOR2 while driving four gates, then $T_{21}$, $\overline{c_3}$, $c_3$ and the sum gate (Fig.~\ref{fig:crit}). $\tpd$ = 555.2\,ps
+with launch $\tcq$ 141.2\,ps. The handout's transition ($A$ = 1111, $B$ = 0000, $C_0$ toggling) gives 366.5\,ps ($C_0$ rising) and
+473.1\,ps ($C_0$ falling). This is the slowest of all simulated transitions, not a proof of the global worst case.
+\begin{figure}[h]\centering
+\includegraphics[width=0.48\textwidth]{m2/fig_M2_reg_func.pdf}\hfill\includegraphics[width=0.48\textwidth]{m2/fig_M2_reg_crit.pdf}
+\caption{Left: registered circuit with the handout vector at $T$ = 751\,ps (clock, $C_0$ pin, registered $S_3$, $C_4$). Right: worst transition found, clock, $a_2$ flip-flop output, $c_3$, $s_3$; launching edge at 1.751\,ns.}\label{fig:regfunc}\label{fig:crit}
+\end{figure}
+\todo{annotate Fig.~\ref{fig:crit} with $\tcq$ and $t_{pd}$ arrows (TikZ overlay)}
+
+\subsection{Q7: Floor plan and pitches}
+The adder forms the middle row, its blocks in the order pg2 sum2 pg1 sum1 carry4 pg3 sum3 pg0 sum0 (least total wire length of all
+orders); two rows below and three above hold the 14 flip-flops, each placed next to the adder pins it drives or is driven by. Size
+2824$\times$832$\lambda$ = 254$\times$75\,\textmu m (Fig.~\ref{fig:fp}). Horizontal pitch = cell widths (Table~\ref{tab:cells});
+vertical pitch: row bases at 0, 123, 255, 477, 600, 723$\lambda$ (79$\lambda$ cell, its metal3 tracks and a 14$\lambda$ gap).
+\begin{figure}[h]\centering\lay{floorplan_cla4_reg}{0.9\textwidth}{95 290 365 260}
+\caption{Floor plan of the full circuit in MAGIC, blocks unexpanded.}\label{fig:fp}\end{figure}
+
+\subsection{Q8: Full layout, extraction and comparison}
+The extracted circuit passes the handout vector and 16 random vectors with 0 errors at 983, 1000 and 2000\,ps. Table~\ref{tab:cmp}
+compares the two views. The post-layout delay is 32\,\% longer: input nets carry 4 to 9\,fF of wiring and the clock 13.7\,fF; the first,
+one-row floor plan had 12 to 19\,fF and a limit of 1256\,ps.
+\begin{table}[h]\centering\small\caption{Schematic against post-layout (same 104 vectors).}\label{tab:cmp}
+\begin{tabular}{lrr}\toprule
+ & Schematic & Post-layout\\\midrule
+$\tpd$ (7,A,0 $\to$ B,3,1, $s_3$) & 555.2\,ps & 734.8\,ps\\
+launch $\tcq$ / largest in-circuit $\tcq$ & 141.2 / 190.9\,ps & 187.2 / 255.3\,ps\\
+worst clock to output & 696.4\,ps & 922.0\,ps\\
+handout transition, $C_0$ 0$\to$1 / 1$\to$0 & 366.5 / 473.1\,ps & 483.9 / 642.3\,ps\\
+simulated clock limit & 751\,ps & 983\,ps\\
+earliest output change after clock (hold margin) & 212.0\,ps (187.5) & 276.0\,ps (243.7)\\
+$P_{avg}$ at own limit / at 1\,GHz & 5.859 / 4.378\,mW & 6.188 / 6.081\,mW\\\bottomrule
+\end{tabular}\end{table}
+\todo{lay\_cla4\_reg.png full-chip screenshot here}
+
+\subsection{Q9: Post-layout critical path}
+Worst transition 7,A,0 $\to$ B,3,1, output $s_3$ rising: $\tpd$ = 734.8\,ps (launch $\tcq$ 187.2\,ps). The handout's suggested transition,
+$A$ = 1111, $B$ = 0000, $C_0$ 0$\to$1, gives 483.9\,ps to $C_4$; $C_0$ 1$\to$0 gives 642.3\,ps to $s_3$. \todo{state tpLH and tpHL separately from the log (n = 25, 26) and show the .meas lines}
+
+\subsection{Q10: Maximum clock frequency}
+Simulated limit (smallest period in 1\,ps steps at which all 520 captured samples are within 0.18\,V of the right rail at 0.9\,$T$):
+983\,ps = 1017\,MHz (982\,ps fails with one wrong sample); two sets of 120 random vectors pass at 983 and 1000\,ps. Textbook formula
+with the post-layout flip-flop: $1/(187.2 + 734.8 + 79.1)$\,ps = 1/1001.1\,ps = 999\,MHz, 2\,\% below the simulated limit. The handout's
+form $1/(\tpd + t_{setup} + t_{hold})$ = 1182\,MHz leaves out $\tcq$; the circuit does not run at that frequency. Schematic: 751\,ps =
+1332\,MHz simulated, 1325\,MHz by formula.
+
+\subsection{Q11: Average power and PDP}
+$P_{avg} = V_{DD}\cdot\overline{I_{VDD}}$ over 19 cycles (handout vector + 16 random vectors) for the whole circuit including the 14
+flip-flops and five output loads: 6.188\,mW at 983\,ps, PDP = 6.188\,mW $\times$ 734.8\,ps = 4.55\,pJ (schematic 5.859\,mW at 751\,ps,
+3.25\,pJ). At the same 1\,GHz the layout draws 39\,\% more (6.081 against 4.378\,mW), the wiring capacitance.
+
+\section{Part II: SIMD 8-bit adder}\label{sec:p2}
+\subsection{Q1, Q2: Architecture, gating cell, netlist and layout}
+CLA0 (bits 3:0) and CLA1 (bits 7:4) are the identical \texttt{cla4} cell; the gating cell gives $c_{in1} = C_{out0}\cdot\overline{\text{SIMD\_MODE}}$
+as INV (5/10), NAND2, INV (10/20, because $c_{in1}$ drives the three parallel mirror gates, the $c_0$ inverter and the sum gate of CLA1).
+There is no flip-flop between the halves (TA). The layout has three rows: CLA0, the gating cell centred between $C_{out0}$ and $c_{in1}$, CLA1;
+2440$\times$489$\lambda$ = 220$\times$44\,\textmu m (Fig.~\ref{fig:simd}). The baseline direct 8-bit CLA wires $C_{out0}$ straight to
+CLA1: 2440$\times$396$\lambda$.
+\begin{figure}[h]\centering\lay{floorplan_simd8}{0.85\textwidth}{90 280 170 310}
+\caption{SIMD 8-bit adder floor plan in MAGIC: CLA0, gating cell, CLA1.}\label{fig:simd}\end{figure}
+\todo{add lay\_cgate.png and lay\_simd8.png (App.~B) and the gating-cell Xschem drawing (not drawn yet)}
+
+\subsection{Q3: Worst-case delay in both modes}
+Inputs from ideal sources, a vector every 1500\,ps, 9 long-carry transitions + 60 random + 11 power vectors per mode, every output
+loaded by the 20$\lambda$/10$\lambda$ inverter. Mode 0 (8-bit): 929.1\,ps schematic, 1198.8\,ps post-layout ($s_7$, 07,0A,0 $\to$ FB,03,1).
+Mode 1 (two 4-bit): 486.5 / 602.8\,ps. Baseline: 856.9 / 1116.7\,ps. All outputs correct.
+
+\subsection{Q4: Cost of reconfigurability}
+\begin{table}[h]\centering\small\caption{SIMD adder against the baseline 8-bit CLA (schematic / post-layout).}\label{tab:p2}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrr}\toprule
+ & Baseline & SIMD mode 0 & SIMD mode 1\\\midrule
+(a) $C_{in0}\to S_7$, $A$ = FF, $B$ = 00 & 786.4 / 1003.0\,ps & 808.7 / 1029.3\,ps (+2.8 / +2.6\,\%) & --\\
+(b) $P_{avg}$, 10 cycles, same vectors & 1.372 / 1.353\,mW & 1.390 / 1.370\,mW (+1.3\,\%) & 1.208 / 1.186\,mW ($-$11.9 / $-$12.3\,\%)\\
+(c) EDP with worst $t_{pd}$ & 1007.4 / 1687.2\,fJ\,ns & 1199.9 / 1968.9 (+19.1 / +16.7\,\%) & 285.9 / 431.0\\
+(c) EDP with delay (a) & 848.5 / 1361.1\,fJ\,ns & 909.1 / 1451.5 (+7.1 / +6.6\,\%) & --\\\bottomrule
+\end{tabular}}\end{table}
+Power is compared at one common period per view at which all three designs are correct (1100\,ps schematic, 1400\,ps post-layout). The
+penalty on the handout transition is the NAND2 + INV on the inter-block carry, 22.3 / 26.2\,ps; on the overall worst transition it is
+72.2 / 82.1\,ps (8.4 / 7.4\,\%). Mode 1 saves power because no carry ripples into the upper half. Li and Huang report 2.7\,\% delay for a
+64-bit partitionable CLA~\cite{li04}. \todo{discussion: why EDP penalty with worst tpd (19 \%) is larger than with (a)}
+
+\section{Part III: Verilog and FPGA}\label{sec:p3}
+\subsection{Q1: Verilog and simulation}
+\texttt{cla4.v} is structural: one module per CMOS gate built from Verilog primitives, with the instance names, pin order and net names
+of the SPICE netlist; a script compares all 30 instances (MATCH; a copy with two swapped nets: MISMATCH). Registered tops
+\texttt{cla4\_top} (9 + 5 flip-flops) and \texttt{simd8\_top} (18 + 10) and the SIMD adder with the same carry gating. Exhaustive Icarus
+Verilog tests: 512, 520, 262\,144 and 262\,152 vectors, 0 errors; negative runs flag every vector. Fig.~\ref{fig:gtk} shows the directed
+vectors. \todo{test-vector table for all modes with expected values; annotate the GTKWave figures}
+\begin{figure}[h]\centering
+\includegraphics[width=0.49\textwidth]{fig_M3_cla4_top.png}\hfill\includegraphics[width=0.49\textwidth]{fig_M3_simd8_top.png}
+\caption{GTKWave: registered CLA4 (left) and SIMD8 in both modes (right) with the directed vectors.}\label{fig:gtk}\end{figure}
+
+\subsection{Q2: Synthesis and FPGA implementation}
+Board RealDigital Boolean, XC7S50-1CSGA324C, 100\,MHz clock. \todo{post-synthesis analysis from 06\_fpga/vivado\_out: LUT/FF count, WNS/WHS, critical path and logic levels, post-synthesis simulation result; Vivado schematic screenshots}
+\todo{lab: pin check against the master XDC, bitstream, test scenarios, oscilloscope waveforms (student's photos/screenshots)}
+
+\section{Conclusions}\label{sec:concl}
+\todo{answer each objective with its number; limits: worst case is the slowest simulated transition (not a proof), TT corner and 27\,$^\circ$C only, no wire resistance; improvements, e.g. buffer $\overline{t_2}$ (the critical NOR2 drives four gates), feed the gating NAND output into CLA1 as $\overline{c_0}$ (saves two inverters on the inter-block carry), place the gating cell inside the CLA rows to shorten $c_{in1}$}
+
+\input{../common/refs.tex}
+
+\appendix
+\section{Netlists}
+\todo{listings from 02\_spice/lib/cla.sp, dff.sp, simd.sp (geometry lines left out), as in 08\_report/cla4\_design\_reference.pdf}
+\section{Layouts of all cells}
+\todo{the remaining lay\_*.png from 07\_figures/m4}
+\section{HDL}
+\todo{05\_verilog/rtl and tb listings}
+\end{document}

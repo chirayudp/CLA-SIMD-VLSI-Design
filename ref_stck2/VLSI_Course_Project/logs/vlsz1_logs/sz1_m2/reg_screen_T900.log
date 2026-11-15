@@ -1,0 +1,313 @@
+SCREEN T=900 ps errors=0/3000
+SCREEN n= 1 B,5,0->A,2,1: tcq=173.3 clk-to-out=715.0 (s3) tpd=541.8 first=425.4 ps
+SCREEN n= 3 F,6,1->A,3,0: tcq=175.4 clk-to-out=713.0 (s3) tpd=537.6 first=250.5 ps
+SCREEN n= 5 E,C,0->A,2,0: tcq=175.4 clk-to-out=668.4 (s3) tpd=493.0 first=350.4 ps
+SCREEN n= 7 7,B,1->3,A,0: tcq=174.9 clk-to-out=716.5 (s3) tpd=541.6 first=326.4 ps
+SCREEN n= 9 A,E,0->B,3,1: tcq=173.3 clk-to-out=720.0 (s3) tpd=546.7 first=350.9 ps
+SCREEN n=11 5,E,1->3,A,1: tcq=175.4 clk-to-out=765.3 (s3) tpd=589.9 first=343.4 ps
+SCREEN n=13 0,F,0->B,2,1: tcq=173.3 clk-to-out=525.9 (s2) tpd=352.6 first=262.9 ps
+SCREEN n=15 B,D,0->A,3,0: tcq=173.3 clk-to-out=631.3 (s2) tpd=458.0 first=350.2 ps
+SCREEN n=17 D,E,1->2,A,0: tcq=175.4 clk-to-out=642.3 (s3) tpd=466.9 first=246.9 ps
+SCREEN n=19 7,C,1->B,2,1: tcq=174.4 clk-to-out=765.4 (s3) tpd=591.0 first=343.5 ps
+SCREEN n=21 A,4,1->B,2,1: tcq=173.3 clk-to-out=529.6 (s2) tpd=356.3 first=432.3 ps
+SCREEN n=23 E,9,1->A,3,0: tcq=176.2 clk-to-out=648.2 (s2) tpd=472.0 first=250.2 ps
+SCREEN n=25 F,6,1->2,B,0: tcq=175.4 clk-to-out=713.4 (s3) tpd=538.0 first=247.0 ps
+SCREEN n=27 8,E,0->B,3,0: tcq=173.3 clk-to-out=528.9 (c4) tpd=355.6 first=446.9 ps
+SCREEN n=29 6,1,0->B,2,1: tcq=178.2 clk-to-out=662.4 (s3) tpd=484.2 first=262.9 ps
+SCREEN n=31 2,D,1->B,2,1: tcq=173.3 clk-to-out=742.4 (s3) tpd=569.1 first=358.1 ps
+SCREEN n=33 5,8,0->2,A,0: tcq=178.2 clk-to-out=577.3 (s0) tpd=399.1 first=577.3 ps
+SCREEN n=35 D,9,0->A,3,1: tcq=176.8 clk-to-out=569.6 (c4) tpd=392.8 first=402.4 ps
+SCREEN n=37 2,E,1->3,A,1: tcq=173.3 clk-to-out=755.9 (s3) tpd=582.6 first=411.8 ps
+SCREEN n=39 1,D,0->A,2,1: tcq=173.3 clk-to-out=511.4 (s2) tpd=338.1 first=434.6 ps
+SCREEN n=41 D,D,1->2,B,0: tcq=174.8 clk-to-out=661.6 (s3) tpd=486.8 first=325.1 ps
+SCREEN n=43 6,0,1->B,2,1: tcq=178.2 clk-to-out=664.8 (s3) tpd=486.6 first=429.9 ps
+SCREEN n=45 2,D,0->3,A,1: tcq=173.3 clk-to-out=529.0 (s2) tpd=355.7 first=262.9 ps
+SCREEN n=47 7,6,0->2,A,0: tcq=175.4 clk-to-out=615.9 (s3) tpd=440.5 first=349.0 ps
+SCREEN n=49 0,F,0->3,A,1: tcq=173.3 clk-to-out=525.9 (s2) tpd=352.6 first=262.6 ps
+SCREEN n=51 D,B,1->3,A,1: tcq=177.8 clk-to-out=717.6 (s3) tpd=539.8 first=363.4 ps
+SCREEN n=53 6,D,0->B,3,1: tcq=174.4 clk-to-out=776.9 (s3) tpd=602.5 first=261.7 ps
+SCREEN n=55 4,A,0->3,B,0: tcq=178.2 clk-to-out=545.7 (s2) tpd=367.5 first=457.4 ps
+SCREEN n=57 2,F,0->3,B,1: tcq=173.3 clk-to-out=761.6 (s3) tpd=588.3 first=261.7 ps
+SCREEN n=59 0,D,0->2,B,1: tcq=173.3 clk-to-out=517.6 (s2) tpd=344.3 first=263.3 ps
+SCREEN n=61 C,8,1->B,3,0: tcq=174.7 clk-to-out=549.1 (c4) tpd=374.4 first=322.6 ps
+SCREEN n=63 9,C,1->3,A,1: tcq=173.3 clk-to-out=549.4 (s2) tpd=376.1 first=402.5 ps
+SCREEN n=65 8,F,0->3,A,0: tcq=173.3 clk-to-out=529.1 (c4) tpd=355.8 first=429.7 ps
+SCREEN n=67 A,4,1->B,3,0: tcq=173.3 clk-to-out=505.3 (s2) tpd=332.0 first=322.7 ps
+SCREEN n=69 4,6,1->A,2,0: tcq=173.9 clk-to-out=600.4 (s3) tpd=426.5 first=323.1 ps
+SCREEN n=71 1,6,0->2,A,1: tcq=173.3 clk-to-out=656.4 (s3) tpd=483.1 first=262.5 ps
+SCREEN n=73 E,A,0->A,2,1: tcq=176.8 clk-to-out=677.7 (s3) tpd=500.9 first=350.7 ps
+SCREEN n=75 D,B,1->B,3,0: tcq=175.3 clk-to-out=717.7 (s3) tpd=542.4 first=323.1 ps
+SCREEN n=77 9,F,0->2,A,0: tcq=173.3 clk-to-out=631.3 (s2) tpd=458.0 first=371.1 ps
+SCREEN n=79 6,A,0->3,B,1: tcq=178.2 clk-to-out=780.1 (s3) tpd=601.9 first=362.0 ps
+SCREEN n=81 D,C,0->A,3,0: tcq=175.4 clk-to-out=650.6 (s3) tpd=475.2 first=351.2 ps
+SCREEN n=83 5,B,0->3,B,1: tcq=178.2 clk-to-out=760.2 (s3) tpd=582.0 first=354.9 ps
+SCREEN n=85 9,5,0->3,A,1: tcq=173.3 clk-to-out=548.0 (s2) tpd=374.7 first=408.1 ps
+SCREEN n=87 7,2,1->3,A,1: tcq=178.2 clk-to-out=673.1 (s3) tpd=494.9 first=505.7 ps
+SCREEN n=89 1,F,1->3,A,1: tcq=173.3 clk-to-out=742.6 (s3) tpd=569.3 first=363.4 ps
+SCREEN n=91 9,F,0->A,3,1: tcq=173.3 clk-to-out=689.8 (s3) tpd=516.5 first=351.0 ps
+SCREEN n=93 C,A,1->3,B,0: tcq=174.7 clk-to-out=556.6 (c4) tpd=381.9 first=322.6 ps
+SCREEN n=95 C,C,1->2,A,0: tcq=173.9 clk-to-out=650.8 (s3) tpd=476.9 first=323.1 ps
+SCREEN n=97 4,8,0->A,3,0: tcq=174.4 clk-to-out=635.8 (s0) tpd=461.4 first=635.8 ps
+SCREEN n=99 A,F,0->A,2,0: tcq=173.3 clk-to-out=650.3 (s3) tpd=477.0 first=350.0 ps
+SCREEN n= 1 2,E,0->B,3,1: tcq=173.3 clk-to-out=762.9 (s3) tpd=589.6 first=369.0 ps
+SCREEN n= 3 7,3,0->3,A,0: tcq=178.2 clk-to-out=633.0 (s2) tpd=454.8 first=455.5 ps
+SCREEN n= 5 7,F,1->B,2,0: tcq=174.4 clk-to-out=715.4 (s3) tpd=541.0 first=326.3 ps
+SCREEN n= 7 F,2,1->2,A,0: tcq=177.1 clk-to-out=719.5 (s3) tpd=542.4 first=246.9 ps
+SCREEN n= 9 8,5,0->3,A,1: tcq=173.3 clk-to-out=519.4 (s2) tpd=346.1 first=262.6 ps
+SCREEN n=11 6,8,0->A,2,0: tcq=174.4 clk-to-out=516.2 (s2) tpd=341.8 first=424.5 ps
+SCREEN n=13 C,4,1->A,2,1: tcq=175.4 clk-to-out=716.8 (s3) tpd=541.4 first=543.0 ps
+SCREEN n=15 E,0,0->3,A,0: tcq=178.2 clk-to-out=642.1 (s0) tpd=463.9 first=424.2 ps
+SCREEN n=17 F,8,1->2,B,0: tcq=177.4 clk-to-out=648.3 (s2) tpd=470.9 first=247.0 ps
+SCREEN n=19 1,5,0->3,A,1: tcq=173.3 clk-to-out=657.1 (s3) tpd=483.8 first=406.0 ps
+SCREEN n=21 C,4,1->2,A,1: tcq=175.4 clk-to-out=716.9 (s3) tpd=541.5 first=543.4 ps
+SCREEN n=23 7,B,0->2,A,0: tcq=178.2 clk-to-out=717.9 (s3) tpd=539.7 first=354.1 ps
+SCREEN n=25 0,5,1->2,A,0: tcq=173.3 clk-to-out=656.9 (s3) tpd=483.6 first=250.5 ps
+SCREEN n=27 6,2,1->3,A,1: tcq=178.2 clk-to-out=694.9 (s3) tpd=516.7 first=413.2 ps
+SCREEN n=29 E,7,1->3,B,0: tcq=175.4 clk-to-out=761.8 (s3) tpd=586.4 first=251.5 ps
+SCREEN n=31 B,D,1->3,A,1: tcq=173.3 clk-to-out=689.7 (s3) tpd=516.4 first=357.8 ps
+SCREEN n=33 D,7,0->A,2,1: tcq=175.4 clk-to-out=726.4 (s3) tpd=551.0 first=343.1 ps
+SCREEN n=35 1,5,1->B,2,0: tcq=173.3 clk-to-out=663.2 (s3) tpd=489.9 first=326.2 ps
+SCREEN n=37 F,9,0->B,3,1: tcq=176.2 clk-to-out=717.4 (s3) tpd=541.2 first=350.1 ps
+SCREEN n=39 4,3,0->3,B,1: tcq=178.2 clk-to-out=646.9 (s3) tpd=468.7 first=261.7 ps
+SCREEN n=41 D,5,1->2,A,1: tcq=175.4 clk-to-out=730.3 (s3) tpd=554.9 first=441.0 ps
+SCREEN n=43 E,D,0->2,B,0: tcq=175.4 clk-to-out=668.7 (s3) tpd=493.3 first=369.9 ps
+SCREEN n=45 A,D,1->2,A,0: tcq=173.3 clk-to-out=631.3 (s2) tpd=458.0 first=247.0 ps
+SCREEN n=47 E,F,0->3,A,0: tcq=175.4 clk-to-out=675.8 (s3) tpd=500.4 first=346.2 ps
+SCREEN n=49 5,3,0->B,2,0: tcq=178.2 clk-to-out=632.2 (s2) tpd=454.0 first=464.8 ps
+SCREEN n=51 3,C,0->2,B,0: tcq=173.3 clk-to-out=424.9 (s1) tpd=251.6 first=424.9 ps
+SCREEN n=53 E,4,0->3,A,0: tcq=175.4 clk-to-out=727.4 (s3) tpd=552.0 first=424.0 ps
+SCREEN n=55 F,D,1->3,A,1: tcq=175.4 clk-to-out=725.1 (s3) tpd=549.7 first=343.4 ps
+SCREEN n=57 9,7,0->A,2,1: tcq=173.3 clk-to-out=714.9 (s3) tpd=541.6 first=450.2 ps
+SCREEN n=59 F,C,1->B,2,1: tcq=175.4 clk-to-out=725.7 (s3) tpd=550.3 first=343.4 ps
+SCREEN n=61 6,2,1->B,2,0: tcq=174.4 clk-to-out=633.0 (s2) tpd=458.6 first=322.8 ps
+SCREEN n=63 2,F,0->A,3,1: tcq=173.3 clk-to-out=755.1 (s3) tpd=581.8 first=263.3 ps
+SCREEN n=65 D,D,0->2,B,0: tcq=175.4 clk-to-out=669.6 (s3) tpd=494.2 first=371.1 ps
+SCREEN n=67 F,D,1->A,3,0: tcq=174.8 clk-to-out=643.0 (s3) tpd=468.2 first=325.1 ps
+SCREEN n=69 C,F,0->A,3,1: tcq=175.4 clk-to-out=732.9 (s3) tpd=557.5 first=263.4 ps
+SCREEN n=71 6,3,1->3,A,0: tcq=177.8 clk-to-out=632.6 (s2) tpd=454.8 first=246.8 ps
+SCREEN n=73 F,B,1->3,B,0: tcq=175.3 clk-to-out=723.2 (s3) tpd=547.9 first=323.1 ps
+SCREEN n=75 C,1,0->A,3,1: tcq=178.2 clk-to-out=553.7 (s2) tpd=375.5 first=263.2 ps
+SCREEN n=77 2,C,0->2,B,0: tcq=173.3 clk-to-out=630.3 (s0) tpd=457.0 first=423.4 ps
+SCREEN n=79 2,6,1->2,A,1: tcq=173.3 clk-to-out=615.5 (s2) tpd=442.2 first=504.1 ps
+SCREEN n=81 6,2,0->B,2,0: tcq=178.2 clk-to-out=642.8 (s0) tpd=464.6 first=515.6 ps
+SCREEN n=83 4,0,0->2,A,0: tcq=178.2 clk-to-out=656.7 (s3) tpd=478.5 first=656.7 ps
+SCREEN n=85 5,7,1->B,2,0: tcq=174.9 clk-to-out=595.6 (s3) tpd=420.7 first=326.4 ps
+SCREEN n=87 3,4,1->2,A,0: tcq=173.3 clk-to-out=614.6 (s2) tpd=441.3 first=246.9 ps
+SCREEN n=89 3,F,1->3,A,1: tcq=173.3 clk-to-out=745.7 (s3) tpd=572.4 first=369.1 ps
+SCREEN n=91 4,B,0->A,2,0: tcq=174.4 clk-to-out=549.1 (s0) tpd=374.7 first=430.0 ps
+SCREEN n=93 D,F,0->3,B,1: tcq=175.4 clk-to-out=727.9 (s3) tpd=552.5 first=343.4 ps
+SCREEN n=95 5,1,1->2,B,0: tcq=174.1 clk-to-out=656.6 (s3) tpd=482.5 first=324.8 ps
+SCREEN n=97 9,C,0->2,A,1: tcq=173.3 clk-to-out=528.6 (c4) tpd=355.3 first=262.9 ps
+SCREEN n=99 2,F,1->A,2,1: tcq=173.3 clk-to-out=714.8 (s3) tpd=541.5 first=455.5 ps
+SCREEN n= 1 7,C,0->B,3,1: tcq=174.4 clk-to-out=778.0 (s3) tpd=603.6 first=262.0 ps
+SCREEN n= 3 E,4,0->A,3,0: tcq=175.4 clk-to-out=727.7 (s3) tpd=552.2 first=423.3 ps
+SCREEN n= 5 9,F,1->B,3,1: tcq=173.3 clk-to-out=689.7 (s3) tpd=516.4 first=350.2 ps
+SCREEN n= 7 4,1,1->A,3,1: tcq=178.2 clk-to-out=663.4 (s3) tpd=485.2 first=405.1 ps
+SCREEN n= 9 C,D,0->3,A,0: tcq=175.4 clk-to-out=650.8 (s3) tpd=475.4 first=371.2 ps
+SCREEN n=11 5,9,0->B,2,1: tcq=174.4 clk-to-out=562.8 (s2) tpd=388.4 first=407.9 ps
+SCREEN n=13 F,0,1->2,B,0: tcq=177.4 clk-to-out=693.5 (s3) tpd=516.1 first=250.5 ps
+SCREEN n=15 4,F,1->A,2,0: tcq=174.4 clk-to-out=711.7 (s3) tpd=537.3 first=247.0 ps
+SCREEN n=17 C,5,0->A,3,0: tcq=175.4 clk-to-out=717.0 (s3) tpd=541.6 first=542.9 ps
+SCREEN n=19 B,F,1->2,A,1: tcq=173.3 clk-to-out=653.9 (s3) tpd=480.6 first=371.1 ps
+SCREEN n=21 F,E,1->3,B,0: tcq=175.4 clk-to-out=721.0 (s3) tpd=545.6 first=251.7 ps
+SCREEN n=23 B,7,0->2,B,1: tcq=173.3 clk-to-out=745.7 (s3) tpd=572.4 first=537.2 ps
+SCREEN n=25 B,5,1->3,B,1: tcq=173.3 clk-to-out=742.4 (s3) tpd=569.1 first=357.8 ps
+SCREEN n=27 6,F,1->B,2,1: tcq=174.4 clk-to-out=761.8 (s3) tpd=587.4 first=346.0 ps
+SCREEN n=29 9,C,0->B,2,0: tcq=173.3 clk-to-out=521.7 (c4) tpd=348.4 first=446.5 ps
+SCREEN n=31 4,C,0->A,2,0: tcq=174.4 clk-to-out=716.9 (s3) tpd=542.5 first=542.9 ps
+SCREEN n=33 5,D,1->B,2,1: tcq=174.4 clk-to-out=758.1 (s3) tpd=583.7 first=369.0 ps
+SCREEN n=35 0,D,1->A,2,0: tcq=173.3 clk-to-out=533.7 (s0) tpd=360.4 first=250.4 ps
+SCREEN n=37 E,4,1->B,2,0: tcq=174.3 clk-to-out=727.4 (s3) tpd=553.1 first=322.8 ps
+SCREEN n=39 9,6,1->B,3,1: tcq=173.3 clk-to-out=742.5 (s3) tpd=569.2 first=363.5 ps
+SCREEN n=41 B,E,1->A,3,1: tcq=173.3 clk-to-out=694.7 (s3) tpd=521.4 first=350.3 ps
+SCREEN n=43 F,E,0->3,A,0: tcq=175.4 clk-to-out=675.9 (s3) tpd=500.5 first=346.2 ps
+SCREEN n=45 5,6,0->B,2,0: tcq=175.4 clk-to-out=599.0 (s3) tpd=423.6 first=429.8 ps
+SCREEN n=47 2,D,0->2,B,0: tcq=173.3 clk-to-out=424.2 (s1) tpd=250.9 first=424.2 ps
+SCREEN n=49 7,A,0->3,A,0: tcq=178.2 clk-to-out=732.9 (s3) tpd=554.7 first=561.0 ps
+SCREEN n=51 1,D,1->3,B,1: tcq=173.3 clk-to-out=548.3 (s2) tpd=375.0 first=407.4 ps
+SCREEN n=53 4,9,0->2,A,0: tcq=178.2 clk-to-out=549.0 (s0) tpd=370.8 first=549.0 ps
+SCREEN n=55 7,8,0->A,3,1: tcq=174.4 clk-to-out=557.1 (s2) tpd=382.7 first=262.9 ps
+SCREEN n=57 F,F,0->A,2,1: tcq=175.4 clk-to-out=668.3 (s3) tpd=492.9 first=345.7 ps
+SCREEN n=59 6,2,0->A,2,0: tcq=178.2 clk-to-out=633.0 (s2) tpd=454.8 first=513.4 ps
+SCREEN n=61 0,4,0->2,B,1: tcq=173.3 clk-to-out=657.0 (s3) tpd=483.7 first=452.6 ps
+SCREEN n=63 F,F,0->A,2,0: tcq=175.4 clk-to-out=649.1 (s3) tpd=473.7 first=345.6 ps
+SCREEN n=65 4,7,1->B,3,0: tcq=175.4 clk-to-out=670.4 (s3) tpd=495.0 first=251.5 ps
+SCREEN n=67 D,4,1->2,B,0: tcq=175.4 clk-to-out=722.5 (s3) tpd=547.1 first=250.5 ps
+SCREEN n=69 5,6,0->A,3,0: tcq=175.4 clk-to-out=599.0 (s3) tpd=423.6 first=430.4 ps
+SCREEN n=71 C,2,1->A,3,1: tcq=178.2 clk-to-out=553.0 (s2) tpd=374.8 first=444.6 ps
+SCREEN n=73 6,8,1->A,2,0: tcq=173.9 clk-to-out=517.6 (s2) tpd=343.7 first=323.1 ps
+SCREEN n=75 9,6,1->A,3,0: tcq=173.3 clk-to-out=687.7 (s3) tpd=514.4 first=250.5 ps
+SCREEN n=77 2,D,1->2,B,0: tcq=173.3 clk-to-out=695.0 (s3) tpd=521.7 first=246.9 ps
+SCREEN n=79 3,E,1->2,A,0: tcq=173.3 clk-to-out=700.2 (s3) tpd=526.9 first=246.9 ps
+SCREEN n=81 E,C,0->A,3,1: tcq=175.4 clk-to-out=730.2 (s3) tpd=554.8 first=351.2 ps
+SCREEN n=83 E,D,1->3,B,0: tcq=175.4 clk-to-out=725.4 (s3) tpd=550.0 first=251.5 ps
+SCREEN n=87 3,7,0->B,3,1: tcq=173.3 clk-to-out=631.9 (s3) tpd=458.6 first=354.9 ps
+SCREEN n=89 2,E,0->A,3,0: tcq=173.3 clk-to-out=716.3 (s3) tpd=543.0 first=536.8 ps
+SCREEN n=91 C,3,0->3,B,0: tcq=178.2 clk-to-out=546.7 (s2) tpd=368.5 first=451.5 ps
+SCREEN n=93 E,3,1->2,A,0: tcq=177.4 clk-to-out=719.5 (s3) tpd=542.1 first=250.5 ps
+SCREEN n=95 6,B,1->3,A,0: tcq=177.8 clk-to-out=712.6 (s3) tpd=534.8 first=250.2 ps
+SCREEN n=97 7,F,1->B,3,0: tcq=174.4 clk-to-out=761.0 (s3) tpd=586.6 first=323.1 ps
+SCREEN n=99 5,0,0->3,B,0: tcq=178.2 clk-to-out=657.1 (s3) tpd=478.9 first=439.1 ps
+SCREEN n= 1 E,E,1->A,2,1: tcq=175.4 clk-to-out=675.2 (s3) tpd=499.8 first=345.5 ps
+SCREEN n= 3 5,A,0->3,B,1: tcq=178.1 clk-to-out=563.2 (s2) tpd=385.0 first=262.3 ps
+SCREEN n= 5 E,C,0->3,A,1: tcq=175.4 clk-to-out=735.1 (s3) tpd=559.7 first=367.0 ps
+SCREEN n= 7 F,D,0->3,B,0: tcq=175.4 clk-to-out=725.4 (s3) tpd=550.0 first=343.4 ps
+SCREEN n= 9 E,E,0->A,3,0: tcq=175.4 clk-to-out=675.6 (s3) tpd=500.2 first=346.3 ps
+SCREEN n=11 6,6,0->2,B,1: tcq=175.4 clk-to-out=681.4 (s3) tpd=506.0 first=349.8 ps
+SCREEN n=13 C,8,1->3,B,1: tcq=177.8 clk-to-out=573.3 (c4) tpd=395.5 first=361.4 ps
+SCREEN n=15 C,5,0->B,2,0: tcq=175.4 clk-to-out=716.9 (s3) tpd=541.5 first=543.1 ps
+SCREEN n=17 E,C,1->A,2,0: tcq=173.8 clk-to-out=668.4 (s3) tpd=494.6 first=322.9 ps
+SCREEN n=19 D,D,1->2,A,0: tcq=174.4 clk-to-out=657.9 (s3) tpd=483.5 first=323.1 ps
+SCREEN n=21 9,E,1->2,A,1: tcq=173.3 clk-to-out=647.9 (s3) tpd=474.6 first=369.7 ps
+SCREEN n=23 1,C,0->A,3,1: tcq=173.3 clk-to-out=517.0 (s2) tpd=343.7 first=263.2 ps
+SCREEN n=25 E,3,1->3,A,1: tcq=178.2 clk-to-out=763.7 (s3) tpd=585.5 first=561.5 ps
+SCREEN n=27 6,3,1->2,A,1: tcq=178.2 clk-to-out=632.6 (s2) tpd=454.4 first=455.5 ps
+SCREEN n=29 8,C,0->B,3,0: tcq=173.3 clk-to-out=526.1 (c4) tpd=352.8 first=446.7 ps
+SCREEN n=31 4,1,0->A,3,1: tcq=178.2 clk-to-out=663.8 (s3) tpd=485.6 first=263.2 ps
+SCREEN n=33 7,A,0->B,3,1: tcq=174.4 clk-to-out=780.1 (s3) tpd=605.7 first=262.4 ps
+SCREEN n=35 4,4,1->3,A,0: tcq=174.2 clk-to-out=595.1 (s2) tpd=420.9 first=322.6 ps
+SCREEN n=37 A,7,0->B,3,1: tcq=173.3 clk-to-out=761.7 (s3) tpd=588.4 first=261.8 ps
+SCREEN n=39 9,4,1->A,3,0: tcq=173.3 clk-to-out=385.0 (s1) tpd=211.7 first=250.5 ps
+SCREEN n=41 3,F,0->3,A,0: tcq=173.3 clk-to-out=714.9 (s3) tpd=541.6 first=455.8 ps
+SCREEN n=43 9,6,0->A,2,0: tcq=173.3 clk-to-out=577.3 (s0) tpd=404.0 first=430.2 ps
+SCREEN n=45 D,0,1->3,B,0: tcq=178.0 clk-to-out=562.6 (s2) tpd=384.6 first=251.7 ps
+SCREEN n=47 6,9,0->2,A,1: tcq=178.2 clk-to-out=518.5 (s2) tpd=340.3 first=262.6 ps
+SCREEN n=49 8,E,1->A,2,1: tcq=173.3 clk-to-out=524.9 (c4) tpd=351.6 first=429.5 ps
+SCREEN n=51 1,F,0->A,3,1: tcq=173.3 clk-to-out=742.5 (s3) tpd=569.2 first=363.8 ps
+SCREEN n=53 C,0,0->B,3,1: tcq=178.2 clk-to-out=562.0 (s2) tpd=383.8 first=359.9 ps
+SCREEN n=55 F,0,0->B,3,0: tcq=178.2 clk-to-out=553.9 (s2) tpd=375.7 first=442.3 ps
+SCREEN n=57 0,7,1->3,B,1: tcq=173.3 clk-to-out=632.2 (s3) tpd=458.9 first=363.6 ps
+SCREEN n=59 C,C,1->2,B,1: tcq=175.4 clk-to-out=681.5 (s3) tpd=506.1 first=370.0 ps
+SCREEN n=61 4,A,1->B,2,0: tcq=174.3 clk-to-out=569.1 (s0) tpd=394.8 first=322.8 ps
+SCREEN n=63 9,5,1->3,A,0: tcq=173.3 clk-to-out=497.2 (s2) tpd=323.9 first=326.3 ps
+SCREEN n=65 7,7,0->2,B,0: tcq=175.4 clk-to-out=599.2 (s3) tpd=423.8 first=348.3 ps
+SCREEN n=67 7,D,0->3,A,0: tcq=175.4 clk-to-out=727.9 (s3) tpd=552.5 first=343.0 ps
+SCREEN n=69 A,D,0->B,2,1: tcq=173.3 clk-to-out=535.7 (c4) tpd=362.4 first=263.0 ps
+SCREEN n=71 8,7,0->2,B,0: tcq=173.3 clk-to-out=429.6 (s1) tpd=256.3 first=429.6 ps
+SCREEN n=73 8,C,1->3,A,0: tcq=173.3 clk-to-out=569.1 (s0) tpd=395.8 first=322.6 ps
+SCREEN n=75 A,D,1->A,2,1: tcq=173.3 clk-to-out=647.3 (s3) tpd=474.0 first=351.0 ps
+SCREEN n=77 6,2,1->3,B,0: tcq=174.6 clk-to-out=678.4 (s3) tpd=503.8 first=322.4 ps
+SCREEN n=79 4,F,0->2,A,0: tcq=175.4 clk-to-out=726.1 (s3) tpd=550.7 first=430.1 ps
+SCREEN n=81 F,1,1->2,B,0: tcq=174.9 clk-to-out=700.3 (s3) tpd=525.4 first=325.2 ps
+SCREEN n=83 A,7,1->2,A,1: tcq=173.3 clk-to-out=714.9 (s3) tpd=541.6 first=455.5 ps
+SCREEN n=85 6,3,0->B,2,0: tcq=178.2 clk-to-out=633.0 (s2) tpd=454.8 first=515.6 ps
+SCREEN n=87 A,4,0->A,3,1: tcq=173.3 clk-to-out=518.8 (s2) tpd=345.5 first=443.7 ps
+SCREEN n=89 1,F,0->B,2,1: tcq=173.3 clk-to-out=742.5 (s3) tpd=569.2 first=363.6 ps
+SCREEN n=91 2,C,1->B,2,0: tcq=173.3 clk-to-out=568.5 (s0) tpd=395.2 first=322.8 ps
+SCREEN n=93 4,9,1->2,B,1: tcq=178.2 clk-to-out=562.8 (s2) tpd=384.6 first=407.7 ps
+SCREEN n=95 4,4,0->B,3,0: tcq=175.4 clk-to-out=599.8 (s3) tpd=424.4 first=470.1 ps
+SCREEN n=97 D,3,0->3,B,0: tcq=178.2 clk-to-out=760.3 (s3) tpd=582.1 first=363.5 ps
+SCREEN n=99 D,5,0->B,2,1: tcq=175.4 clk-to-out=758.1 (s3) tpd=582.7 first=572.4 ps
+SCREEN n= 1 C,F,1->B,B,0: tcq=175.4 clk-to-out=684.8 (s3) tpd=509.5 first=251.5 ps
+SCREEN n= 3 9,F,0->9,5,0: tcq=173.3 clk-to-out=600.4 (s3) tpd=427.1 first=350.7 ps
+SCREEN n= 5 5,1,1->2,3,0: tcq=174.1 clk-to-out=521.3 (s2) tpd=347.2 first=324.7 ps
+SCREEN n= 7 7,7,1->0,A,0: tcq=174.3 clk-to-out=540.0 (s3) tpd=365.8 first=323.1 ps
+SCREEN n= 9 B,4,0->B,B,0: tcq=173.3 clk-to-out=516.0 (s2) tpd=342.8 first=427.4 ps
+SCREEN n=11 E,F,0->F,0,0: tcq=176.2 clk-to-out=582.4 (s3) tpd=406.2 first=350.2 ps
+SCREEN n=13 7,B,0->2,8,0: tcq=176.2 clk-to-out=661.0 (s3) tpd=484.8 first=322.9 ps
+SCREEN n=15 7,E,1->0,B,0: tcq=175.4 clk-to-out=688.7 (s3) tpd=513.3 first=250.5 ps
+SCREEN n=17 6,A,1->9,3,0: tcq=174.4 clk-to-out=750.1 (s3) tpd=575.7 first=322.4 ps
+SCREEN n=19 A,E,1->9,3,1: tcq=173.3 clk-to-out=691.7 (s3) tpd=518.4 first=350.2 ps
+SCREEN n=21 6,E,1->3,9,1: tcq=175.4 clk-to-out=759.3 (s3) tpd=583.9 first=348.2 ps
+SCREEN n=23 6,D,0->8,3,0: tcq=174.4 clk-to-out=631.5 (s3) tpd=457.1 first=440.9 ps
+SCREEN n=25 6,E,0->C,2,0: tcq=174.4 clk-to-out=683.7 (s3) tpd=509.3 first=362.7 ps
+SCREEN n=27 3,5,0->3,8,1: tcq=173.3 clk-to-out=622.3 (s3) tpd=449.0 first=504.9 ps
+SCREEN n=29 C,5,0->A,0,0: tcq=175.4 clk-to-out=660.6 (s1) tpd=485.2 first=439.3 ps
+SCREEN n=31 5,4,1->0,9,0: tcq=175.4 clk-to-out=524.3 (s2) tpd=348.9 first=250.5 ps
+SCREEN n=33 E,A,0->9,2,0: tcq=176.8 clk-to-out=639.1 (s0) tpd=462.3 first=350.8 ps
+SCREEN n=35 F,D,1->6,8,1: tcq=176.7 clk-to-out=726.9 (s3) tpd=550.2 first=349.4 ps
+SCREEN n=37 D,0,1->2,2,0: tcq=177.1 clk-to-out=635.3 (s3) tpd=458.2 first=250.4 ps
+SCREEN n=39 2,D,0->A,A,0: tcq=173.3 clk-to-out=548.9 (s0) tpd=375.6 first=424.7 ps
+SCREEN n=41 E,F,1->9,4,0: tcq=175.0 clk-to-out=598.3 (s3) tpd=423.3 first=250.2 ps
+SCREEN n=43 E,E,1->9,5,1: tcq=175.4 clk-to-out=637.1 (s3) tpd=461.7 first=350.4 ps
+SCREEN n=45 E,6,0->B,1,0: tcq=175.5 clk-to-out=745.3 (s3) tpd=569.8 first=354.6 ps
+SCREEN n=47 C,4,0->B,0,0: tcq=175.4 clk-to-out=660.3 (s1) tpd=484.9 first=439.2 ps
+SCREEN n=49 D,3,0->0,B,0: tcq=178.2 clk-to-out=716.9 (s3) tpd=538.7 first=483.1 ps
+SCREEN n=51 D,C,1->8,0,0: tcq=175.4 clk-to-out=553.0 (s3) tpd=377.6 first=246.9 ps
+SCREEN n=53 9,F,1->1,A,0: tcq=173.3 clk-to-out=638.4 (s3) tpd=465.1 first=326.4 ps
+SCREEN n=55 D,A,1->2,D,0: tcq=174.4 clk-to-out=628.3 (s3) tpd=453.9 first=247.1 ps
+SCREEN n=57 C,3,1->2,8,1: tcq=174.4 clk-to-out=728.2 (s3) tpd=553.8 first=477.9 ps
+SCREEN n=59 6,0,0->3,3,1: tcq=178.1 clk-to-out=553.0 (s2) tpd=374.9 first=359.0 ps
+SCREEN n=61 9,E,1->1,B,0: tcq=173.3 clk-to-out=682.0 (s3) tpd=508.7 first=251.7 ps
+SCREEN n=63 4,E,1->0,9,1: tcq=173.2 clk-to-out=635.9 (s3) tpd=462.7 first=442.3 ps
+SCREEN n=65 F,4,0->7,8,0: tcq=176.7 clk-to-out=655.1 (s3) tpd=478.4 first=450.2 ps
+SCREEN n=67 7,F,0->9,5,0: tcq=174.4 clk-to-out=717.7 (s3) tpd=543.3 first=341.1 ps
+SCREEN n=69 F,1,1->D,2,0: tcq=174.2 clk-to-out=761.7 (s3) tpd=587.5 first=326.1 ps
+SCREEN n=71 6,5,1->8,2,1: tcq=175.0 clk-to-out=635.8 (s3) tpd=460.8 first=336.3 ps
+SCREEN n=73 F,4,1->1,A,0: tcq=175.4 clk-to-out=713.9 (s3) tpd=538.5 first=250.2 ps
+SCREEN n=75 F,7,1->8,3,0: tcq=174.8 clk-to-out=695.2 (s3) tpd=520.4 first=325.0 ps
+SCREEN n=77 1,D,0->2,2,0: tcq=173.2 clk-to-out=614.6 (s3) tpd=441.4 first=350.3 ps
+SCREEN n=79 5,E,1->D,0,1: tcq=173.3 clk-to-out=688.6 (s3) tpd=515.3 first=356.7 ps
+SCREEN n=81 F,B,0->9,3,1: tcq=176.3 clk-to-out=712.5 (s3) tpd=536.2 first=350.3 ps
+SCREEN n=83 E,8,1->3,3,1: tcq=175.1 clk-to-out=564.2 (s2) tpd=389.1 first=393.7 ps
+SCREEN n=85 5,9,0->B,A,1: tcq=178.2 clk-to-out=562.7 (s2) tpd=384.5 first=408.5 ps
+SCREEN n=87 1,7,1->8,1,1: tcq=173.3 clk-to-out=599.8 (s1) tpd=426.5 first=387.3 ps
+SCREEN n=89 5,B,1->F,0,0: tcq=174.4 clk-to-out=736.9 (s3) tpd=562.5 first=326.4 ps
+SCREEN n=91 F,B,0->2,8,0: tcq=176.2 clk-to-out=607.2 (s2) tpd=431.0 first=322.9 ps
+SCREEN n=93 8,F,1->A,0,0: tcq=173.3 clk-to-out=578.1 (s2) tpd=404.8 first=250.5 ps
+SCREEN n=95 4,7,0->8,1,0: tcq=173.3 clk-to-out=618.6 (s1) tpd=445.3 first=452.5 ps
+SCREEN n=97 A,D,1->9,1,0: tcq=173.3 clk-to-out=619.5 (s1) tpd=446.2 first=247.6 ps
+SCREEN n=99 7,8,1->9,5,0: tcq=174.4 clk-to-out=702.9 (s3) tpd=528.5 first=251.7 ps
+SCREEN n= 1 C,C,1->9,4,1: tcq=176.7 clk-to-out=578.8 (s3) tpd=402.1 first=350.8 ps
+SCREEN n= 3 A,E,0->3,C,0: tcq=176.8 clk-to-out=638.1 (s0) tpd=461.3 first=371.1 ps
+SCREEN n= 5 7,D,1->8,4,1: tcq=174.4 clk-to-out=706.5 (s3) tpd=532.1 first=372.7 ps
+SCREEN n= 7 A,6,1->3,8,0: tcq=173.3 clk-to-out=661.4 (s3) tpd=488.2 first=322.6 ps
+SCREEN n= 9 5,5,1->B,0,1: tcq=175.4 clk-to-out=593.2 (s2) tpd=417.8 first=368.6 ps
+SCREEN n=11 D,7,1->5,9,0: tcq=173.3 clk-to-out=688.6 (s3) tpd=515.3 first=323.3 ps
+SCREEN n=13 5,4,1->3,2,0: tcq=175.1 clk-to-out=642.0 (s3) tpd=466.9 first=250.2 ps
+SCREEN n=15 6,5,0->0,B,1: tcq=175.4 clk-to-out=626.7 (s3) tpd=451.3 first=263.4 ps
+SCREEN n=17 F,6,1->A,1,1: tcq=175.4 clk-to-out=754.0 (s3) tpd=578.6 first=346.6 ps
+SCREEN n=19 F,D,0->4,B,0: tcq=176.7 clk-to-out=707.4 (s3) tpd=530.7 first=349.8 ps
+SCREEN n=21 2,F,1->2,C,0: tcq=176.8 clk-to-out=645.1 (s3) tpd=468.3 first=247.1 ps
+SCREEN n=23 6,3,1->0,A,1: tcq=178.0 clk-to-out=611.9 (s3) tpd=433.9 first=364.2 ps
+SCREEN n=25 7,F,1->8,1,0: tcq=174.4 clk-to-out=660.3 (s3) tpd=485.9 first=325.1 ps
+SCREEN n=27 D,3,1->1,C,0: tcq=173.3 clk-to-out=683.9 (s3) tpd=510.6 first=326.2 ps
+SCREEN n=29 D,D,0->B,0,1: tcq=175.5 clk-to-out=605.1 (s2) tpd=429.6 first=351.4 ps
+SCREEN n=31 D,D,0->8,4,0: tcq=176.3 clk-to-out=578.3 (s3) tpd=402.0 first=350.1 ps
+SCREEN n=33 6,1,1->D,0,1: tcq=178.2 clk-to-out=618.4 (s1) tpd=440.2 first=501.9 ps
+SCREEN n=35 F,F,0->D,0,1: tcq=175.4 clk-to-out=623.0 (s3) tpd=447.6 first=350.4 ps
+SCREEN n=37 C,8,1->B,B,1: tcq=178.2 clk-to-out=562.8 (s2) tpd=384.6 first=357.9 ps
+SCREEN n=39 E,F,1->0,A,0: tcq=175.4 clk-to-out=574.0 (s3) tpd=398.6 first=250.5 ps
+SCREEN n=41 7,0,1->B,1,0: tcq=178.0 clk-to-out=650.2 (s3) tpd=472.2 first=251.7 ps
+SCREEN n=43 D,5,0->4,8,0: tcq=176.7 clk-to-out=649.1 (s3) tpd=472.4 first=353.8 ps
+SCREEN n=45 7,6,0->A,1,1: tcq=175.0 clk-to-out=673.2 (s3) tpd=498.2 first=262.9 ps
+SCREEN n=47 7,9,0->1,8,1: tcq=178.2 clk-to-out=677.6 (s3) tpd=499.4 first=536.4 ps
+SCREEN n=49 E,4,0->9,0,0: tcq=175.4 clk-to-out=639.5 (s1) tpd=464.1 first=441.2 ps
+SCREEN n=51 A,6,0->2,8,1: tcq=173.3 clk-to-out=661.4 (s3) tpd=488.1 first=356.9 ps
+SCREEN n=53 F,8,1->6,8,0: tcq=177.1 clk-to-out=568.4 (s3) tpd=391.3 first=250.4 ps
+SCREEN n=55 1,F,1->2,C,0: tcq=174.4 clk-to-out=651.3 (s3) tpd=476.9 first=323.1 ps
+SCREEN n=57 7,5,0->A,B,1: tcq=175.5 clk-to-out=671.2 (s3) tpd=495.7 first=344.7 ps
+SCREEN n=59 D,5,0->1,A,0: tcq=175.4 clk-to-out=666.1 (s3) tpd=490.7 first=438.1 ps
+SCREEN n=61 C,4,1->A,4,0: tcq=173.8 clk-to-out=665.7 (s1) tpd=491.9 first=322.9 ps
+SCREEN n=63 C,D,0->A,5,0: tcq=176.3 clk-to-out=663.3 (s1) tpd=487.0 first=350.3 ps
+SCREEN n=65 5,2,1->2,8,1: tcq=174.4 clk-to-out=625.0 (s3) tpd=450.6 first=493.2 ps
+SCREEN n=67 5,7,0->3,2,0: tcq=175.4 clk-to-out=638.4 (s3) tpd=463.0 first=344.0 ps
+SCREEN n=69 C,C,1->9,0,1: tcq=175.4 clk-to-out=545.8 (s3) tpd=370.4 first=351.4 ps
+SCREEN n=71 D,7,0->8,5,1: tcq=173.3 clk-to-out=690.7 (s3) tpd=517.4 first=384.5 ps
+SCREEN n=73 F,E,0->B,0,1: tcq=175.5 clk-to-out=712.8 (s3) tpd=537.3 first=263.4 ps
+SCREEN n=75 E,7,1->3,3,1: tcq=175.4 clk-to-out=505.8 (c4) tpd=330.4 first=346.6 ps
+SCREEN n=77 5,4,0->0,D,1: tcq=177.7 clk-to-out=527.0 (s3) tpd=349.3 first=263.2 ps
+SCREEN n=79 A,E,0->8,5,0: tcq=175.4 clk-to-out=630.4 (s0) tpd=455.0 first=351.3 ps
+SCREEN n=81 6,B,0->1,A,0: tcq=177.7 clk-to-out=680.1 (s3) tpd=502.4 first=459.0 ps
+SCREEN n=83 5,3,1->E,1,0: tcq=174.4 clk-to-out=606.4 (s3) tpd=432.0 first=325.0 ps
+SCREEN n=85 C,D,0->2,D,0: tcq=178.0 clk-to-out=663.3 (s1) tpd=485.3 first=371.2 ps
+SCREEN n=87 5,B,0->9,3,0: tcq=174.4 clk-to-out=755.5 (s3) tpd=581.1 first=556.5 ps
+SCREEN n=89 A,D,1->8,1,1: tcq=173.3 clk-to-out=619.0 (s1) tpd=445.7 first=350.2 ps
+SCREEN n=91 9,E,1->0,8,0: tcq=173.3 clk-to-out=579.3 (s2) tpd=406.0 first=250.4 ps
+SCREEN n=93 4,C,1->8,5,0: tcq=174.1 clk-to-out=653.9 (s3) tpd=479.8 first=323.1 ps
+SCREEN n=95 E,1,1->5,9,1: tcq=178.2 clk-to-out=702.8 (s3) tpd=524.6 first=378.4 ps
+SCREEN n=97 F,5,1->C,1,1: tcq=176.2 clk-to-out=704.3 (s3) tpd=528.1 first=351.3 ps
+SCREEN n=99 C,F,0->1,C,0: tcq=173.3 clk-to-out=618.7 (s1) tpd=445.4 first=371.1 ps
+SCREEN WORST clk-to-out 780.1 ps at n=33 7,A,0->B,3,1 (s3, tcq 174.4, tpd 605.7); WORST tpd 605.7 ps at n=33 7,A,0->B,3,1 (s3, tcq 174.4); max tcq 215.4; EARLIEST output change 246.8 ps after clk at n=71 6,3,1->3,A,0
+SCREEN rank 1: 7,A,0->B,3,1 clk-to-out 780.1 (s3) tcq 174.4 tpd 605.7
+SCREEN rank 2: 6,A,0->3,B,1 clk-to-out 780.1 (s3) tcq 178.2 tpd 601.9
+SCREEN rank 3: 7,C,0->B,3,1 clk-to-out 778.0 (s3) tcq 174.4 tpd 603.6
+SCREEN rank 4: 6,D,0->B,3,1 clk-to-out 776.9 (s3) tcq 174.4 tpd 602.5
+SCREEN rank 5: 7,C,1->B,2,1 clk-to-out 765.4 (s3) tcq 174.4 tpd 591.0
+SCREEN rank 6: 5,E,1->3,A,1 clk-to-out 765.3 (s3) tcq 175.4 tpd 589.9
+SCREEN rank 7: E,3,1->3,A,1 clk-to-out 763.7 (s3) tcq 178.2 tpd 585.5
+SCREEN rank 8: 2,E,0->B,3,1 clk-to-out 762.9 (s3) tcq 173.3 tpd 589.6
+SCREEN rank 9: E,7,1->3,B,0 clk-to-out 761.8 (s3) tcq 175.4 tpd 586.4
+SCREEN rank 10: 6,F,1->B,2,1 clk-to-out 761.8 (s3) tcq 174.4 tpd 587.4
+SCREEN rank 11: A,7,0->B,3,1 clk-to-out 761.7 (s3) tcq 173.3 tpd 588.4
+SCREEN rank 12: F,1,1->D,2,0 clk-to-out 761.7 (s3) tcq 174.2 tpd 587.5

@@ -1,0 +1,54 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * dff_hold.sp : hold test. d takes the new value at 2 ns and goes back th after the 2nd rising clock edge (3 ns).
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d                                          1.8
+xdut.cb                                    1.8
+xdut.ci                             7.3532e-09
+xdut.m1                                    1.8
+xdut.m2                            2.48809e-08
+xdut.m1f                                   1.8
+xdut.s1                                    1.8
+q                                  7.35333e-09
+xdut.s1f                                   1.8
+ql                                         1.8
+vd#branch                         -5.40007e-12
+vclk#branch                                  0
+vdd#branch                        -2.21176e-10
+
+
+No. of Data Rows : 2139
+
+  Measurements for Transient Analysis
+
+tcq                 =  1.370062e-10 targ=  3.137006e-09 trig=  3.000000e-09
+thm                 =  2.446000e-11 targ=  3.024460e-09 trig=  3.000000e-09
+qend                =  -3.599759e-08
+
+
+Total analysis time (seconds) = 0.079
+
+Total elapsed time (seconds) = 0.081 
+
+Total DRAM available = 15692.535 MB.
+DRAM currently available = 1282.094 MB.
+Maximum ngspice program size =   29.629 MB.
+Current ngspice program size =   12.730 MB.
+
+Shared ngspice pages =   10.441 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.367 MB.
+
