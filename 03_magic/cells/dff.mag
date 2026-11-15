@@ -1,0 +1,201 @@
+magic
+tech scmos
+timestamp 1794443354
+<< checkpaint >>
+rect 171 148 453 157
+rect 122 146 453 148
+rect -67 -67 627 146
+<< metal1 >>
+rect 0 70 560 76
+rect 0 0 560 6
+<< metal2 >>
+rect 15 30 18 49
+rect 23 20 26 58
+rect 47 30 50 49
+rect 55 20 58 58
+rect 79 30 82 49
+rect 87 20 90 58
+rect 111 30 114 58
+rect 119 20 122 49
+rect 131 21 134 58
+rect 142 9 145 14
+rect 157 9 160 67
+rect 167 36 170 49
+rect 179 21 182 49
+rect 190 9 193 76
+rect 205 9 208 67
+rect 215 36 218 58
+rect 239 30 242 85
+rect 247 20 250 76
+rect 271 30 274 67
+rect 279 20 282 85
+rect 303 30 306 67
+rect 311 20 314 85
+rect 323 21 326 49
+rect 334 9 337 85
+rect 349 9 352 67
+rect 359 36 362 58
+rect 371 21 374 49
+rect 382 9 385 85
+rect 397 9 400 67
+rect 407 36 410 58
+rect 419 21 422 58
+rect 430 9 433 58
+rect 445 9 448 67
+rect 455 36 458 49
+rect 479 30 482 49
+rect 487 20 490 58
+rect 511 30 514 67
+rect 519 20 522 49
+rect 543 30 546 67
+rect 551 20 554 49
+<< m3contact >>
+rect 238 85 243 90
+rect 278 85 283 90
+rect 310 85 315 90
+rect 333 85 338 90
+rect 381 85 386 90
+rect 189 76 194 81
+rect 156 67 161 72
+rect 22 58 27 63
+rect 54 58 59 63
+rect 86 58 91 63
+rect 110 58 115 63
+rect 130 58 135 63
+rect 14 49 19 54
+rect 46 49 51 54
+rect 78 49 83 54
+rect 118 49 123 54
+rect 166 49 171 54
+rect 178 49 183 54
+rect 204 67 209 72
+rect 214 58 219 63
+rect 246 76 251 81
+rect 270 67 275 72
+rect 302 67 307 72
+rect 322 49 327 54
+rect 348 67 353 72
+rect 358 58 363 63
+rect 370 49 375 54
+rect 396 67 401 72
+rect 444 67 449 72
+rect 510 67 515 72
+rect 542 67 547 72
+rect 406 58 411 63
+rect 418 58 423 63
+rect 429 58 434 63
+rect 486 58 491 63
+rect 454 49 459 54
+rect 478 49 483 54
+rect 518 49 523 54
+rect 550 49 555 54
+<< metal3 >>
+rect 243 86 278 89
+rect 283 86 310 89
+rect 315 86 333 89
+rect 338 86 381 89
+rect 194 77 246 80
+rect 161 68 204 71
+rect 209 68 270 71
+rect 275 68 302 71
+rect 353 68 396 71
+rect 401 68 444 71
+rect 449 68 510 71
+rect 515 68 542 71
+rect 27 59 54 62
+rect 59 59 86 62
+rect 91 59 110 62
+rect 115 59 130 62
+rect 135 59 214 62
+rect 219 59 358 62
+rect 363 59 406 62
+rect 411 59 418 62
+rect 434 59 486 62
+rect 19 50 46 53
+rect 51 50 78 53
+rect 123 50 166 53
+rect 171 50 178 53
+rect 183 50 322 53
+rect 327 50 370 53
+rect 375 50 454 53
+rect 483 50 518 53
+rect 523 50 550 53
+use inv_10_20  xck1
+timestamp 1794443347
+transform 1 0 0 0 1 0
+box 0 0 32 79
+use inv_10_20  xck1_2
+timestamp 1794443347
+transform 1 0 32 0 1 0
+box 0 0 32 79
+use inv_10_20  xck1_3
+timestamp 1794443347
+transform 1 0 64 0 1 0
+box 0 0 32 79
+use inv_10_20  xck2
+timestamp 1794443347
+transform 1 0 96 0 1 0
+box 0 0 32 79
+use tg_10_20  xt1
+timestamp 1794443349
+transform 1 0 128 0 1 0
+box 0 0 48 79
+use tg_5_10  xt2
+timestamp 1794443348
+transform 1 0 176 0 1 0
+box 0 0 48 79
+use inv_5_10  xi2
+timestamp 1794443347
+transform 1 0 224 0 1 0
+box 0 0 32 79
+use inv_10_20  xi1
+timestamp 1794443347
+transform 1 0 256 0 1 0
+box 0 0 32 79
+use inv_10_20  xi1_2
+timestamp 1794443347
+transform 1 0 288 0 1 0
+box 0 0 32 79
+use tg_10_20  xt3
+timestamp 1794443349
+transform 1 0 320 0 1 0
+box 0 0 48 79
+use inv_10_20  xi3_2
+timestamp 1794443347
+transform 1 0 528 0 1 0
+box 0 0 32 79
+use inv_10_20  xi3
+timestamp 1794443347
+transform 1 0 496 0 1 0
+box 0 0 32 79
+use inv_5_10  xi4
+timestamp 1794443347
+transform 1 0 464 0 1 0
+box 0 0 32 79
+use tg_5_10  xt4
+timestamp 1794443348
+transform 1 0 416 0 1 0
+box 0 0 48 79
+use tg_10_20  xt3_2
+timestamp 1794443349
+transform 1 0 368 0 1 0
+box 0 0 48 79
+<< labels >>
+rlabel metal2 143 11 143 11 0 d
+port 1 nsew
+rlabel metal2 16 32 16 32 0 clk
+port 2 nsew
+rlabel metal2 480 32 480 32 0 q
+port 3 nsew
+rlabel metal1 280 73 280 73 0 vdd
+port 4 nsew
+rlabel metal1 280 3 280 3 0 gnd
+port 5 nsew
+rlabel m3contact 24 60 24 60 0 cb
+rlabel m3contact 120 51 120 51 0 ci
+rlabel m3contact 158 69 158 69 0 m1
+rlabel m3contact 191 78 191 78 0 m1f
+rlabel m3contact 240 87 240 87 0 m2
+rlabel m3contact 350 69 350 69 0 s1
+rlabel m3contact 431 60 431 60 0 s1f
+<< end >>
