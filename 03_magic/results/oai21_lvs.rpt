@@ -1,0 +1,26 @@
+
+Subcircuit summary:
+Circuit 1: oai21                           |Circuit 2: oai21                           
+-------------------------------------------|-------------------------------------------
+CMOSN (3)                                  |CMOSN (3)                                  
+CMOSP (3)                                  |CMOSP (3)                                  
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: oai21                           |Circuit 2: oai21                           
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+y                                          |y                                          
+gnd                                        |gnd                                        
+a                                          |a                                          
+b                                          |b                                          
+c                                          |c                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes oai21 and oai21 are equivalent.
+
+Final result: Circuits match uniquely.
+.

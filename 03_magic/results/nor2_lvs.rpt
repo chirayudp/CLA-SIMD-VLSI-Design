@@ -1,92 +1,25 @@
-======================================================================
-LAYOUT-VERSUS-SCHEMATIC (LVS) REPORT: 2-INPUT NOR GATE (nor2)
-======================================================================
-Date / Time     : 2026-11-15
-Layout Cell     : 03_magic/cells/nor2.mag (extracted to nor2_lvs.spice)
-Schematic Subckt: spice/gates/nor2.sp (.subckt nor2 a b y vdd)
-Technology      : TSMC 180nm SCMOS DEEP (SCN6M_DEEP.09.tech27)
 
-1. SUBCIRCUIT COMPARISON SUMMARY
-----------------------------------------------------------------------
-Parameter                 Schematic (nor2)         Layout (nor2)
-----------------------------------------------------------------------
-Subcircuit Name           nor2                     nor2
-Total Devices             4                        4
-  - NMOS (CMOSN)          2                        2
-  - PMOS (CMOSP)          2                        2
-Total Electrical Nets     5 (a, b, y, vdd, 0)      5 (a, b, y, vdd, gnd)
-Internal Net              m                        a_17_44#
-Power Supplies            vdd                      vdd
-Ground References         0 (gnd)                  gnd
+Subcircuit summary:
+Circuit 1: nor2                            |Circuit 2: nor2                            
+-------------------------------------------|-------------------------------------------
+CMOSN (2)                                  |CMOSN (2)                                  
+CMOSP (2)                                  |CMOSP (2)                                  
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
 
-2. PIN CORRESPONDENCE & MAPPING
-----------------------------------------------------------------------
-Schematic Pin             Layout Port              Direction / Function
-----------------------------------------------------------------------
-a                         a                        Input Gate A
-b                         b                        Input Gate B
-y                         y                        Output Drain Terminal
-vdd                       vdd                      Power Rail (1.8 V)
-0                         gnd                      Ground Rail (0.0 V)
+Subcircuit pins:
+Circuit 1: nor2                            |Circuit 2: nor2                            
+-------------------------------------------|-------------------------------------------
+gnd                                        |gnd                                        
+a                                          |a                                          
+b                                          |b                                          
+vdd                                        |vdd                                        
+y                                          |y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nor2 and nor2 are equivalent.
 
-3. DEVICE-BY-DEVICE TOPOLOGICAL & GEOMETRIC VERIFICATION
-----------------------------------------------------------------------
-[Device 1: PMOS Pull-Up A (Top)]
-  Schematic Instance : MP1
-  Layout Instance    : M1003
-  Model Type         : CMOSP (BSIM3v3.2 Level 8)
-  Gate Connection    : a   <--> a       (MATCH)
-  Drain Connection   : m   <--> a_17_44# (MATCH - internal series net)
-  Source Connection  : vdd <--> vdd     (MATCH)
-  Bulk Connection    : vdd <--> vdd     (MATCH - tied to N-well tap)
-  Channel Width (W)  : 20 * 0.09u = 1.80 um  <--> 1.80 um  (MATCH)
-  Channel Length (L) :  2 * 0.09u = 0.18 um  <--> 0.18 um  (MATCH)
-  Result             : EXACT MATCH
-
-[Device 2: PMOS Pull-Up B (Bottom)]
-  Schematic Instance : MP2
-  Layout Instance    : M1001
-  Model Type         : CMOSP (BSIM3v3.2 Level 8)
-  Gate Connection    : b   <--> b       (MATCH)
-  Drain Connection   : y   <--> y       (MATCH)
-  Source Connection  : m   <--> a_17_44# (MATCH - internal series net)
-  Bulk Connection    : vdd <--> vdd     (MATCH - tied to N-well tap)
-  Channel Width (W)  : 20 * 0.09u = 1.80 um  <--> 1.80 um  (MATCH)
-  Channel Length (L) :  2 * 0.09u = 0.18 um  <--> 0.18 um  (MATCH)
-  Result             : EXACT MATCH
-
-[Device 3: NMOS Pull-Down A]
-  Schematic Instance : MN1
-  Layout Instance    : M1002
-  Model Type         : CMOSN (BSIM3v3.2 Level 8)
-  Gate Connection    : a   <--> a       (MATCH)
-  Drain Connection   : y   <--> y       (MATCH)
-  Source Connection  : 0   <--> gnd     (MATCH)
-  Bulk Connection    : 0   <--> gnd     (MATCH - tied to P-substrate tap)
-  Channel Width (W)  :  5 * 0.09u = 0.45 um  <--> 0.45 um  (MATCH)
-  Channel Length (L) :  2 * 0.09u = 0.18 um  <--> 0.18 um  (MATCH)
-  Result             : EXACT MATCH
-
-[Device 4: NMOS Pull-Down B]
-  Schematic Instance : MN2
-  Layout Instance    : M1000
-  Model Type         : CMOSN (BSIM3v3.2 Level 8)
-  Gate Connection    : b   <--> b       (MATCH)
-  Drain Connection   : y   <--> y       (MATCH)
-  Source Connection  : 0   <--> gnd     (MATCH)
-  Bulk Connection    : 0   <--> gnd     (MATCH - tied to P-substrate tap)
-  Channel Width (W)  :  5 * 0.09u = 0.45 um  <--> 0.45 um  (MATCH)
-  Channel Length (L) :  2 * 0.09u = 0.18 um  <--> 0.18 um  (MATCH)
-  Result             : EXACT MATCH
-
-4. PARASITIC EXTRACTION SUMMARY
-----------------------------------------------------------------------
-Extraction File     : magic/extracted/nor2_pex.sp
-Extracted Devices   : 2 NMOS, 2 PMOS
-Extracted Caps      : 11 parasitic lumped capacitances (C0 to C10)
-
-5. FINAL VERDICT
-----------------------------------------------------------------------
-LVS STATUS : MATCH (Circuits and Netlists match uniquely)
-DRC STATUS : CLEAN (0 errors)
-======================================================================
+Final result: Circuits match uniquely.
+.

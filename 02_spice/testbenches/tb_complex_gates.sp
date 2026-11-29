@@ -75,7 +75,7 @@ set color0=white
 set color1=black
 set xbrushwidth=3
 set curplottitle="Chirayu.D.P-2025102013-Complex-Gates"
-hardcopy 07_figures/complex_gates_waveform.eps v(a)+8 v(y_aoi21)+6 v(y_oai21)+4 v(y_aoi22)+2 v(y_maj) xlabel time ylabel voltage xlimit 1n 6n
+hardcopy logs/spice/complex_gates_waveform.eps v(a)+8 v(y_aoi21)+6 v(y_oai21)+4 v(y_aoi22)+2 v(y_maj) xlabel time ylabel voltage xlimit 1n 6n
 quit
 .endc
 .end

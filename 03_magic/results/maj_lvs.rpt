@@ -1,0 +1,26 @@
+
+Subcircuit summary:
+Circuit 1: maj                             |Circuit 2: maj                             
+-------------------------------------------|-------------------------------------------
+CMOSN (5)                                  |CMOSN (5)                                  
+CMOSP (5)                                  |CMOSP (5)                                  
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: maj                             |Circuit 2: maj                             
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+a                                          |a                                          
+b                                          |b                                          
+y                                          |y                                          
+c                                          |c                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes maj and maj are equivalent.
+
+Final result: Circuits match uniquely.
+.

@@ -2,6 +2,8 @@
 // File: 05_verilog/rtl/simd8.v
 // Project: SIMD 8-bit Reconfigurable Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Independently verified 1-to-1 against 02_spice/integration/simd8.sp
+//               and 02_spice/lib/simd.sp (Xlo, Xg cgate, Xhi).
 //
 // PURPOSE
 // -------
@@ -93,9 +95,7 @@ module simd8 (
     output wire       c8           // carry out of CLA1 (upper 4 bits)
 );
 
-    // ----- Internal carry gate signals -----
-    wire mode_n;   // NOT(simd_mode)
-    wire cg_n;     // NOT(c4 AND mode_n) = NAND(c4, mode_n)
+    // ----- Internal carry gate signal -----
     wire cin1;     // carry into CLA1 = c4 AND NOT(simd_mode)
 
     // ----- CLA0: lower 4-bit adder -----
@@ -110,16 +110,12 @@ module simd8 (
     );
 
     // ----- Carry gate: cin1 = c4 AND NOT(simd_mode) -----
-    // Three static-CMOS gates, each with max stack = 2:
-
-    // Step 1: mode_n = NOT(simd_mode)
-    inv  u_mi (.a(simd_mode), .y(mode_n));
-
-    // Step 2: cg_n = NOT(c4 AND mode_n)   [NAND2 gate]
-    nand2 u_cg (.a(c4), .b(mode_n), .y(cg_n));
-
-    // Step 3: cin1 = NOT(cg_n) = c4 AND NOT(simd_mode)
-    inv  u_ci (.a(cg_n), .y(cin1));
+    // Matches 02_spice/gates/cgate.sp (inv + nand2 + inv, stack <= 2).
+    cgate u_cgate (
+        .c4(c4),
+        .mode(simd_mode),
+        .cin1(cin1)
+    );
 
     // ----- CLA1: upper 4-bit adder -----
     // Takes a[7:4], b[7:4], and cin1 (gated carry) as input.

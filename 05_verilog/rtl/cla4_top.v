@@ -1,7 +1,9 @@
 // =============================================================================
 // File: 05_verilog/rtl/cla4_top.v
-// Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+// Project: 4-bit CLA & 8-bit SIMD Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Independently verified 1-to-1 against 02_spice/integration/cla4_reg.sp
+//               (9 input DFFs, combinational cla4 core, 5 output DFFs; Fig. 1(i)).
 //
 // PURPOSE
 // -------

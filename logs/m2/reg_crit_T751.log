@@ -1470,16 +1470,16 @@ tq_br3_77           =   5.89682e-08
 tq_cr_77            =   5.89705e-08
 tl_s0_77            =   5.93405e-08
 tf_s0_77            =   5.91158e-08
-Total analysis time (seconds) = 15.507
-Total elapsed time (seconds) = 15.556 
-Total DRAM available = 15692.535 MB.
-DRAM currently available =  949.109 MB.
-Maximum ngspice program size =   38.887 MB.
-Current ngspice program size =   22.004 MB.
-Shared ngspice pages =   10.547 MB.
+Total analysis time (seconds) = 15.721
+Total elapsed time (seconds) = 15.771 
+Total DRAM available = 15692.531 MB.
+DRAM currently available = 1555.160 MB.
+Maximum ngspice program size =   38.898 MB.
+Current ngspice program size =   21.902 MB.
+Shared ngspice pages =   10.441 MB.
 Text (code) pages =    6.156 MB.
 Stack = 0 bytes.
-Library pages =   19.625 MB.
+Library pages =   19.633 MB.
 CRIT T=751 ps errors=0/390
 CRIT n= 1 7,A,0->B,3,1: tcq=141.2 clk-to-out=696.4 (s3) tpd=555.2 first=228.7 ps
 CRIT n= 2 B,3,1->6,A,0: tcq=144.0 clk-to-out=637.6 (s3) tpd=493.6 first=291.3 ps

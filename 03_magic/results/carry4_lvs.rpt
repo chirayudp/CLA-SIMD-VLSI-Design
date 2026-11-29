@@ -1,0 +1,49 @@
+Flattening unmatched subcell oai21 in circuit carry4 (0)(4 instances)
+Flattening unmatched subcell inv_5_10 in circuit carry4 (0)(8 instances)
+Flattening unmatched subcell aoi21 in circuit carry4 (0)(3 instances)
+Flattening unmatched subcell maj in circuit carry4 (0)(3 instances)
+Flattening unmatched subcell nor2 in circuit carry4 (0)(2 instances)
+
+Class carry4 (0):  Merged 8 parallel devices.
+Class carry4 (1):  Merged 8 parallel devices.
+Subcircuit summary:
+Circuit 1: carry4                          |Circuit 2: carry4                          
+-------------------------------------------|-------------------------------------------
+CMOSN (48->44)                             |CMOSN (48->44)                             
+CMOSP (48->44)                             |CMOSP (48->44)                             
+Number of devices: 88                      |Number of devices: 88                      
+Number of nets: 52                         |Number of nets: 52                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 28 symmetries.
+
+Subcircuit pins:
+Circuit 1: carry4                          |Circuit 2: carry4                          
+-------------------------------------------|-------------------------------------------
+gb2                                        |gb2                                        
+tb3                                        |tb3                                        
+a0                                         |a0                                         
+b0                                         |b0                                         
+c3b                                        |c3b                                        
+c0b                                        |c0b                                        
+c2b                                        |c2b                                        
+gb3                                        |gb3                                        
+c3                                         |c3                                         
+c4                                         |c4                                         
+c0                                         |c0                                         
+c2                                         |c2                                         
+c1b                                        |c1b                                        
+c1                                         |c1                                         
+tb1                                        |tb1                                        
+tb2                                        |tb2                                        
+gb1                                        |gb1                                        
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes carry4 and carry4 are equivalent.
+
+Final result: Circuits match uniquely.
+.

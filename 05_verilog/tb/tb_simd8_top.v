@@ -2,6 +2,9 @@
 // File: 05_verilog/tb/tb_simd8_top.v
 // Project: SIMD 8-bit Reconfigurable Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Static testbench review completed (registered Mode 0, Mode 1,
+//               and dynamic mode-switching checks). Live iverilog/vvp execution
+//               BLOCKED by run_command permission timeout in this session.
 //
 // PURPOSE
 // -------
@@ -81,6 +84,8 @@ module tb_simd8_top;
 
         errors = 0;
         a_in=0; b_in=0; cin_in=0; mode_in=0;
+        // Wait >100 ns so FPGA post-synthesis GSR pulse deasserts before vectors
+        #120;
         @(posedge clk); @(posedge clk);  // flush pipeline
 
         $display("=== simd8_top Mode 0 (8-bit add) tests ===");

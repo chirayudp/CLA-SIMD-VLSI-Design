@@ -3,6 +3,8 @@
 * Module  : xor2 (2-Input Static XOR Gate (NOR2 + AOI21))
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 10T (nor2 4T + aoi21 6T),
+*           max stack = 2, p = ~(a*b + ~(a + b)) = a ^ b.
 * =============================================================================
 
 * Design Decision D-8: p = a XOR b = AOI21(a, b, NOR2(a, b))

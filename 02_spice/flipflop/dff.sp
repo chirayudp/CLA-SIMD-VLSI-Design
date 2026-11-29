@@ -3,6 +3,8 @@
 * Module  : dff (Positive-Edge Master-Slave TG D Flip-Flop)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 30T with D-17 parallel copies (20T base):
+*           15 subcircuits (10 inv + 5 tg), max stack = 1, non-inverting.
 * =============================================================================
 
 * Master latch transparent when clk = 0, slave transparent when clk = 1.

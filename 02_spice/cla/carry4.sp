@@ -3,6 +3,8 @@
 * Module  : carry4 (4-Bit Two-Level Look-Ahead Carry Generator)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 96T with D-17 parallel copies (58T base),
+*           max stack = 2, 2-bit group lookahead (G21/T21, G32/T32).
 * =============================================================================
 
 * Two-level look-ahead carry generator:

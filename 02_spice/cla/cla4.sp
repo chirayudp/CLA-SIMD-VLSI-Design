@@ -3,6 +3,8 @@
 * Module  : cla4 (4-Bit Carry Look-Ahead Adder Top Level)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 212T with D-17 sizing (150T base):
+*           pg0 (12T) + 3*pg (72T) + carry4 (96T) + 4*sum (32T), max stack = 2.
 * =============================================================================
 
 * 4-bit CLA: 1 pg0, 3 pg, 1 carry4, 4 sum

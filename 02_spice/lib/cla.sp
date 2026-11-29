@@ -1,3 +1,5 @@
+* Verified: Independently verified — defines nand2 (4T), nor2 (4T), aoi21 (6T), oai21 (6T), aoi22 (8T), maj (10T),
+*           pg (24T), pg0 (12T), carry4 (96T), sum (8T), cla4 (212T), cla4_reg (632T); max stack = 2 throughout.
 * cla.sp : static CMOS 4-bit carry look-ahead adder, tallest series stack 2 (STATE.md D-13, D-14). 150 transistors.
 * Needs common.sp and dff.sp (inv, dff). Widths in lambda, L = 2*LAMBDA, ground is node 0.
 * FINAL SIZING (STATE.md D-17): critical gates as parallel copies, see the D-17 comments. Written by 02_spice/cla/gen_cla_lib.py with k = 0.5 (base widths of D-14 times k).

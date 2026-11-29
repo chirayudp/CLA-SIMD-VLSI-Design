@@ -3,6 +3,8 @@
 * Module  : xor2_tg (2-Input Transmission Gate XOR Alternative)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 8T (2 inv 5/10 + 2 tg 10/20), max stack = 1,
+*           p = (~a & b) | (a & ~b) = a ^ b.
 * =============================================================================
 
 * Alternative Topology: Transmission Gate (TG) based XOR

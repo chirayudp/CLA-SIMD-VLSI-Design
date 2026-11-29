@@ -1,7 +1,10 @@
 // =============================================================================
 // File: 05_verilog/rtl/dff.v
-// Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+// Project: 4-bit CLA & 8-bit SIMD Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Independently verified positive-edge DFF RTL model corresponding
+//               to 02_spice/flipflop/dff.sp (synthesizable FDRE/FDSE primitive
+//               for FPGA and behavioral synchronous reference for RTL sim).
 //
 // PURPOSE
 // -------

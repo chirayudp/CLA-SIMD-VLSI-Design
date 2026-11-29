@@ -1,0 +1,18 @@
+02_spice/results/tb_nand2_pex.log:47:tpd                 =  5.84139e-11
+02_spice/results/tb_nor2_pex.log:48:tpd_b               =  6.38983e-11
+02_spice/results/tb_nor2_pex.log:51:tpd_a               =  7.92688e-11
+02_spice/results/tb_nor2_pex.log:52:tpd_avg             =  7.15835e-11
+02_spice/results/tb_nor2.log:45:tpd_b               =  5.63528e-11
+02_spice/results/tb_nor2.log:48:tpd_a               =  7.25589e-11
+02_spice/results/tb_nor2.log:49:tpd_avg             =  6.44558e-11
+02_spice/results/tb_nand2.log:41:tpd                 =  5.24134e-11
+02_spice/results/tb_xor_comp.log:44:tpd_static = 1.638238e-09
+02_spice/results/tb_xor_comp.log:49:tpd_tg = 1.544007e-09
+02_spice/results/tb_xor_comp.log:50:pavg_static         =  4.390921e-05 from=  0.000000e+00 to=  8.002500e-09
+02_spice/results/tb_xor_comp.log:51:pavg_tg             =  2.896269e-05 from=  0.000000e+00 to=  8.002500e-09
+02_spice/results/tb_complex_gates.log:59:tpd_aoi21 = 8.373602e-11
+02_spice/results/tb_complex_gates.log:62:tpd_oai21 = 8.858022e-11
+02_spice/results/tb_complex_gates.log:65:tpd_aoi22 = 1.083484e-10
+02_spice/results/tb_complex_gates.log:68:tpd_maj = 9.677149e-11
+02_spice/results/tb_complex_gates.log:69:pavg_total          =  6.459401e-05 from=  0.000000e+00 to=  6.002500e-09
+02_spice/results/tb_inv.log:34:tpd                 =  3.50424e-11

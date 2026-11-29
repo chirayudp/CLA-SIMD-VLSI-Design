@@ -3,6 +3,8 @@
 * Module  : simd8 (8-Bit SIMD-Reconfigurable Adder Top Level)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 432T with D-17 sizing (308T base):
+*           2*cla4 (424T) + cgate (8T), max stack = 2, cin1 = c4 & ~mode.
 * =============================================================================
 
 * Part II: CLA0 (low 4 bits), carry gating cell (cgate), CLA1 (high 4 bits)

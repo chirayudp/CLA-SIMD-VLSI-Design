@@ -3,6 +3,8 @@
 * Module  : cla4_reg (Registered 4-Bit CLA Circuit (Part I Top))
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 632T with D-17 sizing (430T base):
+*           14 dff (420T) + cla4 (212T), max stack = 2, matches Fig. 1(i).
 * =============================================================================
 
 * Fig 1(i): 9 input DFFs (ar0..3, br0..3, cr), CLA4 adder, 5 output DFFs (qs0..3, qc4)

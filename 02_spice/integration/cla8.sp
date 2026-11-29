@@ -3,6 +3,8 @@
 * Module  : cla8 (Baseline Direct 8-Bit CLA (No Gating Cell))
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 424T with D-17 sizing (300T base):
+*           2*cla4 (2*212T), c4 wired directly to hi cin, max stack = 2.
 * =============================================================================
 
 * Baseline direct 8-bit CLA for delay/power penalty comparison

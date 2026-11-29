@@ -1,4 +1,4 @@
-# Master Project Summary: EC2.201 VLSI Design Mid-Evaluation
+# Master Project Summary: EC2.201 VLSI Design
 
 **Project Title**: High-Performance Registered 4-Bit Carry Look-Ahead Adder (CLA) and Reconfigurable 8-Bit SIMD Adder in 180nm CMOS  
 **Course**: EC2.201 VLSI Design — Monsoon 2026  
@@ -6,50 +6,49 @@
 **Student**: Chirayu D P  
 **Roll Number**: `2025102013`  
 **Instructor**: Prof. Abhishek Srivastava (CVEST)  
-**Evaluation Milestone**: Mid-Evaluation (14–16 November 2026)  
 **Final Submission**: 1 December 2026, 18:00 hrs | Final Viva: 3–4 December 2026  
 
 ---
 
 ## 1. Executive Summary
 
-This project delivers an end-to-end silicon implementation and verification journey spanning CMOS transistor netlists, physical VLSI standard-cell layouts, structural Verilog RTL, and FPGA synthesis targeting a TSMC 180nm CMOS process ($V_{DD} = 1.8\,\text{V}, \lambda = 0.09\,\mu\text{m}$).
+This project spans CMOS transistor netlists, physical VLSI standard-cell layouts, structural/behavioral Verilog RTL, and FPGA target scripts for a TSMC 180nm CMOS process ($V_{DD} = 1.8\,\text{V}, \lambda = 0.09\,\mu\text{m}$).
 
-The implementation strictly satisfies the course constraints:
+The implementation addresses the three course modules:
 1. **Part I: Registered 4-Bit CLA Adder (40 Marks)**:
    - **Logic Family**: Pure Static CMOS.
-   - **Stack Height Restriction**: Tallest series stack $\le 2$ transistors across all pull-up and pull-down networks (INV, NAND2, NOR2, AOI21, OAI21, AOI22, Mirror Carry Gate).
-   - **Registration**: True Single-Phase Clock (TSPC) Master-Slave Transmission-Gate D flip-flops: 9 input registers ($A[3:0], B[3:0], C_0$) and 5 output registers ($S[3:0], C_4$) adhering to Handout Figure 1(i).
-   - **Sizing & Optimization**: Critical path gates sized via parallel copies ($k=2, k=3$), pushing schematic operating frequency to **$1332\,\text{MHz}$** ($T_{\min} = 751\,\text{ps}$) and post-layout operating frequency to **$1017\,\text{MHz}$** ($T_{\min} = 983\,\text{ps}$), exceeding the 1 GHz target.
-   - **Verification**: Exhaustive SPICE simulation across all 512 input combinations (10,240 sampled points) with 0 errors, corroborated by negative testing (inverted-expected bit assertions).
+   - **Stack Height Restriction**: Tallest series stack $\le 2$ transistors across all pull-up and pull-down networks (`inv`, `nand2`, `nor2`, `aoi21`, `oai21`, `aoi22`, `maj`, `cgate`).
+   - **Registration**: Master-slave transmission-gate D flip-flops: 9 input registers ($A[3:0], B[3:0], C_0$) and 5 output registers ($S[3:0], C_4$) adhering to Handout Figure 1(i) (632T in active D-17 netlist).
+   - **Performance**: Schematic $f_{\max}$ and $T_{\min}$: **[TO BE MEASURED]**; Post-Layout $f_{\max}$ and $T_{\min}$: **[TO BE MEASURED]**.
+   - **Verification**: 512-vector exhaustive SPICE testbench (`02_spice/cla/run_cla.py`): **[TO BE MEASURED]**.
 
 2. **Part II: 8-Bit SIMD-Reconfigurable Adder (30 Marks)**:
-   - **Architecture**: Two 4-bit CLA instances (`CLA0` and `CLA1`) connected via an 8-transistor carry-gating cell.
-   - **Carry Gating Equation**: 
+   - **Architecture**: Two 4-bit CLA instances (`CLA0` and `CLA1`) connected via an 8-transistor carry-gating cell (`cgate`, 432T total vs. 424T direct CLA8 = $+1.89\%$ transistor count).
+   - **Carry Gating Equation**:
      $$\mathbf{Cin1 = C4 \text{ AND NOT}(SIMD\_MODE)}$$
    - **Modes of Operation**:
-     - **Mode 0 ($\text{SIMD\_MODE} = 0$)**: Unified 8-bit addition ($Cin1 = C4$). Propagation delay overhead vs. direct 8-bit baseline adder is only **$+2.8\%$** (schematic, $808.7\,\text{ps}$ vs $786.4\,\text{ps}$) and **$+2.6\%$** (post-layout, $1029.3\,\text{ps}$ vs $1003.0\,\text{ps}$). Power penalty is **$+1.3\%$**.
-     - **Mode 1 ($\text{SIMD\_MODE} = 1$)**: Dual independent 4-bit parallel additions ($Cin1 = 0$). Worst-case delay drops to **$486.5\,\text{ps}$**, and dynamic power drops by **$-12.3\%$** due to severed carry propagation into the upper half.
+     - **Mode 0 ($\text{SIMD\_MODE} = 0$)**: Unified 8-bit addition ($Cin1 = C4$). Delay penalty and power penalty vs. direct 8-bit baseline: **[TO BE MEASURED]**.
+     - **Mode 1 ($\text{SIMD\_MODE} = 1$)**: Dual independent 4-bit parallel additions ($Cin1 = 0$). Delay and dynamic power savings: **[TO BE MEASURED]**.
 
-3. **Part III: Structural Verilog & FPGA Implementation (30 Marks)**:
-   - **RTL**: Structural gate-level Verilog code matching SPICE subcircuits 1-to-1 in instance and net naming.
-   - **Verification**: Exhaustive simulation in Icarus Verilog (`cla4`: 512 vectors, `cla4_top`: 520 vectors, `simd8`: 262,144 vectors, `simd8_top`: 262,152 vectors) with 0 errors.
-   - **FPGA Status**: Synthesis scripts and constraints targeting Xilinx Spartan-7 (`XC7S50-1CSGA324C`) prepared; Vivado bitstream generation and lab oscilloscope verification scheduled for the post-mid-evaluation phase.
+3. **Part III: Structural & Behavioral Verilog + FPGA Implementation (30 Marks)**:
+   - **RTL**: Structural gate-level Verilog code (`05_verilog/rtl/`) matching SPICE subcircuits 1-to-1, plus behavioral models (`05_verilog/behavioral/`).
+   - **Verification**: Exhaustive simulation in Icarus Verilog (`cla4`, `cla4_top`, `simd8`, `simd8_top`): **[TO BE MEASURED]**.
+   - **FPGA Status**: Synthesis script (`06_fpga/scripts/build.tcl`) and pin constraints (`06_fpga/constraints/*.xdc`) targeting Xilinx Spartan-7 (`xc7s50csga324-1`) are updated and port-matched; Vivado synthesis and physical FPGA hardware testing are **BLOCKED** pending Vivado and lab hardware access.
 
 4. **Physical Design (MAGIC)**:
    - **Technology**: SCMOS Deep Submicron (`SCN6M_DEEP.09.tech27`).
-   - **Pitch & Floorplan**: Uniform standard-cell height of $79\lambda = 7.11\,\mu\text{m}$ with continuous $V_{DD}$ (top) and $GND$ (bottom) rails allowing direct abutment.
-   - **Design Rules & LVS**: **0 DRC errors** across all 11 library cells and 3 integrated chip layouts (`cla4_reg`, `simd8`, `cla8`). 100% LVS match confirmed.
+   - **Pitch & Floorplan**: Uniform leaf standard-cell height of $79\lambda = 7.11\,\mu\text{m}$ with continuous $V_{DD}$ (top) and $GND$ (bottom) rails.
+   - **Design Rules & LVS**: Live DRC, fresh extraction, and NetGen LVS across all 20 cells: **[TO BE MEASURED]**.
 
 ---
 
 ## 2. Key Architecture Decisions
 
 1. **Transmit ($t_i = a_i + b_i$) vs. Propagate ($p_i = a_i \oplus b_i$) in Carries**:
-   $g_i + p_i \cdot c_i \equiv g_i + t_i \cdot c_i$. Because $t_i$ requires a single 4T NOR2 gate whereas $p_i$ requires a 10T XOR2 gate, using $t_i$ saves 6 transistors per bit, eliminates internal XOR delay, and cuts gate input capacitance by $50\%$.
+   $g_i + p_i \cdot c_i \equiv g_i + t_i \cdot c_i$. Computing $t_i$ uses a 4T NOR2 + 2T INV rather than a 10T XOR2 gate in the carry-lookahead path.
 2. **2-Bit Prefix Grouping for Stack $\le 2$**:
-   Carries $c_2, c_3, c_4$ are factored using 2-bit group terms ($G_{21}, T_{21}, G_{32}, T_{32}$), avoiding 3-input and 4-input series stacks and enabling decomposition into standard AOI21, OAI21, and AOI22 gates.
+   Carries $c_2, c_3, c_4$ are factored using 2-bit group terms ($G_{21}, T_{21}, G_{32}, T_{32}$), avoiding 3-input and 4-input series stacks and decomposing into standard AOI21, OAI21, and MAJ gates.
 3. **Static CMOS vs. Transmission-Gate XOR**:
-   Static CMOS XOR ($\text{NOR2} + \text{AOI21}$, 10T) was selected over Transmission-Gate XOR (8T) because it provides full rail-to-rail swing ($0\,\text{V} \leftrightarrow 1.8\,\text{V}$), zero static leakage, robust noise margins ($NM_L = 0.72\,\text{V}, NM_H = 0.76\,\text{V}$), and inherent buffering.
+   Static CMOS XOR (`xor2.sp`, $\text{NOR2} + \text{AOI21}$, 10T) vs. Transmission-Gate XOR (`xor2_tg.sp`, 8T) are compared in `02_spice/testbenches/tb_xor_comp.sp`; measured delay/power comparison: **[TO BE MEASURED]**.
 4. **NOR2 Input Arc Asymmetry**:
-   Input B (adjacent to output) is $22.3\%$ faster than Input A ($56.35\,\text{ps}$ vs $72.56\,\text{ps}$) because the intermediate diffusion node is precharged. Critical-path signals are strictly mapped to Pin B.
+   Input B (adjacent to output) vs. Input A (VDD-side PMOS) asymmetry due to intermediate node precharging; measured delay difference: **[TO BE MEASURED]**.

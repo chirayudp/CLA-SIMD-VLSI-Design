@@ -1,0 +1,28 @@
+
+Subcircuit summary:
+Circuit 1: tg_10_20                        |Circuit 2: tg_10_20                        
+-------------------------------------------|-------------------------------------------
+CMOSN (1)                                  |CMOSN (1)                                  
+CMOSP (1)                                  |CMOSP (1)                                  
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: tg_10_20                        |Circuit 2: tg_10_20                        
+-------------------------------------------|-------------------------------------------
+cp                                         |cp                                         
+vdd                                        |vdd                                        
+cn                                         |cn                                         
+gnd                                        |gnd                                        
+a                                          |a                                          
+b                                          |b                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes tg_10_20 and tg_10_20 are equivalent.
+
+Final result: Circuits match uniquely.
+.

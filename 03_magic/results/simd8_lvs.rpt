@@ -1,0 +1,77 @@
+Flattening unmatched subcell cgate in circuit simd8 (0)(1 instance)
+Flattening unmatched subcell nand2 in circuit simd8 (0)(1 instance)
+Flattening unmatched subcell inv_5_10 in circuit simd8 (0)(1 instance)
+Flattening unmatched subcell inv_10_20 in circuit simd8 (0)(1 instance)
+Flattening unmatched subcell cla4 in circuit simd8 (0)(2 instances)
+Flattening unmatched subcell pg0 in circuit simd8 (0)(2 instances)
+Flattening unmatched subcell inv_5_10 in circuit simd8 (0)(2 instances)
+Flattening unmatched subcell aoi21 in circuit simd8 (0)(2 instances)
+Flattening unmatched subcell nor2 in circuit simd8 (0)(2 instances)
+Flattening unmatched subcell pg in circuit simd8 (0)(6 instances)
+Flattening unmatched subcell nor2 in circuit simd8 (0)(12 instances)
+Flattening unmatched subcell nand2 in circuit simd8 (0)(12 instances)
+Flattening unmatched subcell inv_5_10 in circuit simd8 (0)(6 instances)
+Flattening unmatched subcell aoi21 in circuit simd8 (0)(6 instances)
+Flattening unmatched subcell carry4 in circuit simd8 (0)(2 instances)
+Flattening unmatched subcell oai21 in circuit simd8 (0)(8 instances)
+Flattening unmatched subcell inv_5_10 in circuit simd8 (0)(16 instances)
+Flattening unmatched subcell aoi21 in circuit simd8 (0)(6 instances)
+Flattening unmatched subcell maj in circuit simd8 (0)(6 instances)
+Flattening unmatched subcell nor2 in circuit simd8 (0)(4 instances)
+Flattening unmatched subcell sum in circuit simd8 (0)(8 instances)
+Flattening unmatched subcell aoi22 in circuit simd8 (0)(8 instances)
+
+Class simd8 (0):  Merged 40 parallel devices.
+Class simd8 (1):  Merged 40 parallel devices.
+Subcircuit summary:
+Circuit 1: simd8                           |Circuit 2: simd8                           
+-------------------------------------------|-------------------------------------------
+CMOSN (216->196)                           |CMOSN (216->196)                           
+CMOSP (216->196)                           |CMOSP (216->196)                           
+Number of devices: 392                     |Number of devices: 392                     
+Number of nets: 210                        |Number of nets: 210                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 92 symmetries.
+
+Subcircuit pins:
+Circuit 1: simd8                           |Circuit 2: simd8                           
+-------------------------------------------|-------------------------------------------
+cin                                        |cin                                        
+a1                                         |a1                                         
+a5                                         |a5                                         
+b1                                         |b1                                         
+b5                                         |b5                                         
+a2                                         |a2                                         
+a6                                         |a6                                         
+b2                                         |b2                                         
+b6                                         |b6                                         
+a3                                         |a3                                         
+a7                                         |a7                                         
+b3                                         |b3                                         
+b7                                         |b7                                         
+a0                                         |a0                                         
+a4                                         |a4                                         
+b0                                         |b0                                         
+b4                                         |b4                                         
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+mode                                       |mode                                       
+c8                                         |c8                                         
+c4                                         |c4                                         
+s0                                         |s0                                         
+s4                                         |s4                                         
+s1                                         |s1                                         
+s5                                         |s5                                         
+s2                                         |s2                                         
+s6                                         |s6                                         
+s3                                         |s3                                         
+s7                                         |s7                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes simd8 and simd8 are equivalent.
+
+Final result: Circuits match uniquely.
+.

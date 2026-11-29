@@ -2,6 +2,9 @@
 // File: 05_verilog/tb/tb_simd8.v
 // Project: SIMD 8-bit Reconfigurable Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Static testbench review completed (262,144-vector exhaustive
+//               Mode 0 & Mode 1 check + negative self-check). Live iverilog/vvp
+//               execution BLOCKED by run_command permission timeout in this session.
 //
 // PURPOSE
 // -------

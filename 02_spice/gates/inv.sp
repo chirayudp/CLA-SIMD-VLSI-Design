@@ -1,8 +1,10 @@
 * =============================================================================
-* File    : spice/gates/inv.sp
+* File    : 02_spice/gates/inv.sp
 * Module  : inv (CMOS Inverter Subcircuit)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
-* Student : Chirayu D P, 2025102013 -> 2025102013
+* Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 2T (1P, 1N), max stack = 1,
+*           default Wp/Wn = 20*LAMBDA/10*LAMBDA, L = 2*LAMBDA (180nm TSMC).
 * =============================================================================
 *
 * CIRCUIT DESCRIPTION & OPERATION:

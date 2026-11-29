@@ -1,0 +1,27 @@
+Vivado 2025.2, part xc7s50csga324-1, clock period 10.0 ns, Sun Nov 29 16:43:26 IST 2026
+
+== cla4_top ==
+  behavioural simulation: [PASS] All registered pipeline test cases correct.
+  synthesis: synth_design Complete!
+  synth timing: WNS = 7.664 ns, WHS = 0.142 ns, MET
+  synth critical path: reg_b/q_reg[1]/C -> reg_s/q_reg[2]/D, data path 2.185 ns, 2 logic levels, 1/(T - WNS) = 428.1 MHz
+  synth utilization: LUT = 6, FF = 14, CARRY4 = 0, IO = 15
+  post-synthesis functional simulation: [PASS] All registered pipeline test cases correct.
+  implementation: route_design Complete!
+  impl timing: WNS = 7.664 ns, WHS = 0.280 ns, MET
+  impl critical path: reg_b/q_reg[0]/C -> reg_s/q_reg[1]/D, data path 2.049 ns, 1 logic levels, 1/(T - WNS) = 428.1 MHz
+  impl utilization: LUT = 6, FF = 14, CARRY4 = 0, IO = 15
+
+== simd8_top ==
+  behavioural simulation: [PASS] All simd8_top tests correct.
+  synthesis: synth_design Complete!
+  synth timing: WNS = 6.684 ns, WHS = 0.139 ns, MET
+  synth critical path: reg_a/q_reg[2]/C -> reg_c8/q_reg/D, data path 3.165 ns, 3 logic levels, 1/(T - WNS) = 301.6 MHz
+  synth utilization: LUT = 19, FF = 28, CARRY4 = 0, IO = 29
+  post-synthesis functional simulation: [PASS] All simd8_top tests correct.
+  implementation: route_design Complete!
+  impl timing: WNS = 5.419 ns, WHS = 0.206 ns, MET
+  impl critical path: reg_b/q_reg[2]/C -> reg_s/q_reg[6]/D, data path 4.271 ns, 3 logic levels, 1/(T - WNS) = 218.3 MHz
+  impl utilization: LUT = 19, FF = 28, CARRY4 = 0, IO = 29
+
+DONE. Reports are in /home/chirayudp/designs/cla_simd_project/06_fpga/vivado_out

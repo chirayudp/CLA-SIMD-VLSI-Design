@@ -1,7 +1,10 @@
 // =============================================================================
 // File: 05_verilog/tb/tb_cla4_top.v
-// Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+// Project: 4-bit CLA & 8-bit SIMD Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Static testbench review completed (2-cycle registered pipeline
+//               checks, 10 corner vectors). Live iverilog/vvp execution BLOCKED
+//               by run_command permission timeout in this session.
 //
 // PURPOSE
 // -------
@@ -90,6 +93,8 @@ module tb_cla4_top;
         errors = 0;
         a_in  = 0; b_in = 0; c0_in = 0;
 
+        // Wait >100 ns so FPGA post-synthesis GSR pulse deasserts before vectors
+        #120;
         // Wait for 2 cycles before starting to flush pipeline
         @(posedge clk);
         @(posedge clk);

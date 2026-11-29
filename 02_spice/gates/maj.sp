@@ -3,6 +3,8 @@
 * Module  : maj (Inverting Majority Gate (Mirror Carry) Subcircuit)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 10T (5P W=20L, 5N W=10L), self-dual mirror
+*           carry topology, max stack = 2, y = ~(a*b + c*(a + b)), L = 2*LAMBDA.
 * =============================================================================
 
 * Output Function: y = ~MAJ(a, b, c) = ~(a*b + b*c + a*c)

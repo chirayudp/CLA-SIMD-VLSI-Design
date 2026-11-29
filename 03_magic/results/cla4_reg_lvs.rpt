@@ -1,0 +1,64 @@
+Flattening unmatched subcell pg0 in circuit cla4_reg (0)(1 instance)
+Flattening unmatched subcell inv_5_10 in circuit cla4_reg (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit cla4_reg (0)(1 instance)
+Flattening unmatched subcell nor2 in circuit cla4_reg (0)(1 instance)
+Flattening unmatched subcell pg in circuit cla4_reg (0)(3 instances)
+Flattening unmatched subcell nor2 in circuit cla4_reg (0)(6 instances)
+Flattening unmatched subcell nand2 in circuit cla4_reg (0)(6 instances)
+Flattening unmatched subcell inv_5_10 in circuit cla4_reg (0)(3 instances)
+Flattening unmatched subcell aoi21 in circuit cla4_reg (0)(3 instances)
+Flattening unmatched subcell dff in circuit cla4_reg (0)(14 instances)
+Flattening unmatched subcell inv_10_20 in circuit cla4_reg (0)(112 instances)
+Flattening unmatched subcell inv_5_10 in circuit cla4_reg (0)(28 instances)
+Flattening unmatched subcell tg_10_20 in circuit cla4_reg (0)(42 instances)
+Flattening unmatched subcell tg_5_10 in circuit cla4_reg (0)(28 instances)
+Flattening unmatched subcell carry4 in circuit cla4_reg (0)(1 instance)
+Flattening unmatched subcell oai21 in circuit cla4_reg (0)(4 instances)
+Flattening unmatched subcell inv_5_10 in circuit cla4_reg (0)(8 instances)
+Flattening unmatched subcell aoi21 in circuit cla4_reg (0)(3 instances)
+Flattening unmatched subcell maj in circuit cla4_reg (0)(3 instances)
+Flattening unmatched subcell nor2 in circuit cla4_reg (0)(2 instances)
+Flattening unmatched subcell sum in circuit cla4_reg (0)(4 instances)
+Flattening unmatched subcell aoi22 in circuit cla4_reg (0)(4 instances)
+
+Class cla4_reg (0):  Merged 160 parallel devices.
+Class cla4_reg (1):  Merged 160 parallel devices.
+Subcircuit summary:
+Circuit 1: cla4_reg                        |Circuit 2: cla4_reg                        
+-------------------------------------------|-------------------------------------------
+CMOSN (316->236)                           |CMOSN (316->236)                           
+CMOSP (316->236)                           |CMOSP (316->236)                           
+Number of devices: 472                     |Number of devices: 472                     
+Number of nets: 217                        |Number of nets: 217                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 46 symmetries.
+
+Subcircuit pins:
+Circuit 1: cla4_reg                        |Circuit 2: cla4_reg                        
+-------------------------------------------|-------------------------------------------
+a0                                         |a0                                         
+b0                                         |b0                                         
+a2                                         |a2                                         
+a3                                         |a3                                         
+b3                                         |b3                                         
+b2                                         |b2                                         
+a1                                         |a1                                         
+b1                                         |b1                                         
+c0                                         |c0                                         
+clk                                        |clk                                        
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+qs2                                        |qs2                                        
+qs3                                        |qs3                                        
+qs1                                        |qs1                                        
+qs0                                        |qs0                                        
+qc4                                        |qc4                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla4_reg and cla4_reg are equivalent.
+
+Final result: Circuits match uniquely.
+.

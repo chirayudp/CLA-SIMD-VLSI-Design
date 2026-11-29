@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Helper (not a figure tool): runs the DFF decks with ngspice, parses .meas lines, does the
-setup/hold bisection. Run from the project root: python3 02_spice/dff/run_dff.py [func|char|cand]
+setup/hold bisection. Run from the project root: python3 02_spice/flipflop/run_dff.py [func|tcq|setup|hold|char|cand]
 Every number printed comes from a .meas line in logs/m1/."""
 import os, re, subprocess, sys
-ROOT = os.getcwd(); D = "02_spice/dff"; LOG = "logs/m1"; TMP = "/tmp/dffrun"
+ROOT = os.getcwd(); D = "02_spice/flipflop"; LOG = "logs/m1"; TMP = "/tmp/dffrun"
 os.makedirs(TMP, exist_ok=True); os.makedirs(LOG, exist_ok=True)
 ENV = dict(os.environ, OMP_NUM_THREADS="1")
 
@@ -68,6 +68,29 @@ def func():
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "func"
     if what == "func": func()
+    elif what == "tcq":
+        res = {}
+        for pol in (1, 0):
+            n = "r" if pol else "f"
+            m = run("dff_setup.sp", dict(wo=1, nl=1, pol=pol, tdc="800p"), f"dff_tcq_{n}", keep=True)
+            res[f"tcq_{n}"] = m["tcq"] * 1e12
+        print("TCQ wo=1 nl=1 (ps):", res)
+    elif what == "setup":
+        res = {}
+        for pol in (1, 0):
+            n = "r" if pol else "f"
+            m = run("dff_setup.sp", dict(wo=1, nl=1, pol=pol, tdc="800p"), f"dff_tcq_{n}", keep=True)
+            t0 = m["tcq"]
+            res[f"tsu_{n}"] = bisect("dff_setup.sp", "tdc", pol, 1.1 * t0, -300, 400, dict(wo=1, nl=1), f"dff_setup_{n}")
+        print("SETUP wo=1 nl=1 (ps):", res)
+    elif what == "hold":
+        res = {}
+        for pol in (1, 0):
+            n = "r" if pol else "f"
+            m = run("dff_setup.sp", dict(wo=1, nl=1, pol=pol, tdc="800p"), f"dff_tcq_{n}", keep=True)
+            t0 = m["tcq"]
+            res[f"th_{n}"] = bisect("dff_hold.sp", "th", pol, 1.1 * t0, -300, 300, dict(wo=1, nl=1), f"dff_hold_{n}")
+        print("HOLD wo=1 nl=1 (ps):", res)
     elif what == "char":
         r = char(1, 1, "dff_"); print("CHAR wo=1 nl=1 (ps):", r)
     elif what == "cand":

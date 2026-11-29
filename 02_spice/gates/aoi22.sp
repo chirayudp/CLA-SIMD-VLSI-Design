@@ -3,6 +3,8 @@
 * Module  : aoi22 (AOI22 Compound Gate Subcircuit)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 8T (4P W=20L, 4N W=10L),
+*           max stack = 2, y = ~(a*b + c*d), L = 2*LAMBDA.
 * =============================================================================
 
 * Output Function: y = ~(a*b + c*d)

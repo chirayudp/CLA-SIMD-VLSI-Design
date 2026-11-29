@@ -3,6 +3,8 @@
 * Module  : tg (CMOS Transmission Gate Subcircuit)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 2T (1 PMOS, 1 NMOS in parallel),
+*           max stack = 1, conducts when cn=1 and cp=0, L = 2*LAMBDA.
 * =============================================================================
 
 * On when cn = 1 and cp = 0

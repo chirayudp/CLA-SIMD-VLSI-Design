@@ -1,7 +1,14 @@
 # Simulation outputs
 *.vcd
+*.vcd.gz
 *.vvp
 cla_test
+
+# Archives, logs, and FPGA build caches
+archive/
+logs/
+06_fpga/build/
+03_magic/cells/*.ext
 
 # Temporary files
 *~

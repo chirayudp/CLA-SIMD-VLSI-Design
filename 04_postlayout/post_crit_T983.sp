@@ -1,26 +1,26 @@
-* post_crit_T983.sp : POST-LAYOUT (extracted) 12 slowest screened transitions (pairs), critical-path transitions, 16 random vectors. Clock period 983 ps, 104 vectors. Written by run_cla.py.
-* Vector n = (A, B, C0): 7A0 B31 6A0 3B1 7C0 B31 6D0 B31 2E0 B31 E31 3A1 A70 B31 2F0 3B1 6E1 391 D30 3B0 5B0 3B1 E71 3B0 F00 F01 F00 F10 F00 E01 F01 E01 F11 E11 F11 F20 F00 D01 F01 D01 B01 F01 B01 701 F01 701 000 F01 000 FF1 000 5A0 A51 5A0 0F0 0F1 0F0 1F0 0F0 F00 F01 F00 861 6A1 A00 EE1 3E1 5F0 670 111 E90 001 7A1 1A1 6A1 4B0 DF1 1B0 300 CF1 C60 750 021 291 010 D61 300 EF0 101 B90 021 DE0 110 9B0 EC0 EE0 550 831 D61 3B0 F80 DC1 810 5F0
+* post_crit_T983.sp : POST-LAYOUT (extracted) 12 slowest screened transitions (pairs), critical-path transitions, 16 random vectors. Clock period 983 ps, 78 vectors. Written by run_cla.py.
+* Vector n = (A, B, C0): 7A0 B31 6A0 3B1 7C0 B31 6D0 B31 2E0 B31 E31 3A1 A70 B31 2F0 3B1 6E1 391 D30 3B0 5B0 3B1 E71 3B0 F00 F01 F00 F10 F00 E01 F01 E01 F11 E11 F11 F20 F00 D01 F01 D01 B01 F01 B01 701 F01 701 000 F01 000 FF1 000 5A0 A51 5A0 0F0 0F1 0F0 1F0 0F0 F00 F01 F00 290 DD0 001 9E1 2E1 610 AE0 490 8A0 B80 360 440 B80 2D0 2A1 B20
 .include 02_spice/lib/common.sp
 .include 04_postlayout/load_inv.sp
 .include 04_postlayout/cla4_reg_pex.sp
 Vdd vdd 0 {SUPPLY}
 Vclk clk 0 PULSE(0 {SUPPLY} 975p 50p 50p 441.5p 983p)
-Va0 a0 0 PWL(0 1.8 2449.5p 1.8 2499.5p 0 3432.5p 0 3482.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 10313.5p 1.8 10363.5p 0 11296.5p 0 11346.5p 1.8 12279.5p 1.8 12329.5p 0 13262.5p 0 13312.5p 1.8 14245.5p 1.8 14295.5p 0 15228.5p 0 15278.5p 1.8 16211.5p 1.8 16261.5p 0 17194.5p 0 17244.5p 1.8 22109.5p 1.8 22159.5p 0 23092.5p 0 23142.5p 1.8 28990.5p 1.8 29040.5p 0 29973.5p 0 30023.5p 1.8 30956.5p 1.8 31006.5p 0 31939.5p 0 31989.5p 1.8 32922.5p 1.8 32972.5p 0 33905.5p 0 33955.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 53565.5p 1.8 53615.5p 0 56514.5p 0 56564.5p 1.8 57497.5p 1.8 57547.5p 0 58480.5p 0 58530.5p 1.8 61429.5p 1.8 61479.5p 0 65361.5p 0 65411.5p 1.8 67327.5p 1.8 67377.5p 0 68310.5p 0 68360.5p 1.8 69293.5p 1.8 69343.5p 0 71259.5p 0 71309.5p 1.8 73225.5p 1.8 73275.5p 0 75191.5p 0 75241.5p 1.8 78140.5p 1.8 78190.5p 0 80106.5p 0 80156.5p 1.8 81089.5p 1.8 81139.5p 0 84038.5p 0 84088.5p 1.8 86004.5p 1.8 86054.5p 0 86987.5p 0 87037.5p 1.8 88953.5p 1.8 89003.5p 0 89936.5p 0 89986.5p 1.8 92885.5p 1.8 92935.5p 0 94851.5p 0 94901.5p 1.8 95834.5p 1.8 95884.5p 0 96817.5p 0 96867.5p 1.8 100750p 1.8 100800p 0 101732p 0 101782p 1.8)
-Va1 a1 0 PWL(0 1.8 18177.5p 1.8 18227.5p 0 19160.5p 0 19210.5p 1.8 20143.5p 1.8 20193.5p 0 21126.5p 0 21176.5p 1.8 36854.5p 1.8 36904.5p 0 37837.5p 0 37887.5p 1.8 38820.5p 1.8 38870.5p 0 39803.5p 0 39853.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 58480.5p 0 58530.5p 1.8 61429.5p 1.8 61479.5p 0 62412.5p 0 62462.5p 1.8 66344.5p 1.8 66394.5p 0 67327.5p 0 67377.5p 1.8 68310.5p 1.8 68360.5p 0 69293.5p 0 69343.5p 1.8 70276.5p 1.8 70326.5p 0 71259.5p 0 71309.5p 1.8 72242.5p 1.8 72292.5p 0 73225.5p 0 73275.5p 1.8 74208.5p 1.8 74258.5p 0 77157.5p 0 77207.5p 1.8 78140.5p 1.8 78190.5p 0 80106.5p 0 80156.5p 1.8 81089.5p 1.8 81139.5p 0 82072.5p 0 82122.5p 1.8 83055.5p 1.8 83105.5p 0 85021.5p 0 85071.5p 1.8 86987.5p 1.8 87037.5p 0 87970.5p 0 88020.5p 1.8 88953.5p 1.8 89003.5p 0 92885.5p 0 92935.5p 1.8 94851.5p 1.8 94901.5p 0 97800.5p 0 97850.5p 1.8 99766.5p 1.8 99816.5p 0)
-Va2 a2 0 PWL(0 1.8 1466.5p 1.8 1516.5p 0 2449.5p 0 2499.5p 1.8 3432.5p 1.8 3482.5p 0 4415.5p 0 4465.5p 1.8 5398.5p 1.8 5448.5p 0 6381.5p 0 6431.5p 1.8 7364.5p 1.8 7414.5p 0 10313.5p 0 10363.5p 1.8 11296.5p 1.8 11346.5p 0 16211.5p 0 16261.5p 1.8 17194.5p 1.8 17244.5p 0 18177.5p 0 18227.5p 1.8 19160.5p 1.8 19210.5p 0 20143.5p 0 20193.5p 1.8 21126.5p 1.8 21176.5p 0 22109.5p 0 22159.5p 1.8 23092.5p 1.8 23142.5p 0 24075.5p 0 24125.5p 1.8 39803.5p 1.8 39853.5p 0 40786.5p 0 40836.5p 1.8 41769.5p 1.8 41819.5p 0 42752.5p 0 42802.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 53565.5p 1.8 53615.5p 0 58480.5p 0 58530.5p 1.8 61429.5p 1.8 61479.5p 0 62412.5p 0 62462.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 65361.5p 1.8 65411.5p 0 66344.5p 0 66394.5p 1.8 68310.5p 1.8 68360.5p 0 69293.5p 0 69343.5p 1.8 70276.5p 1.8 70326.5p 0 71259.5p 0 71309.5p 1.8 72242.5p 1.8 72292.5p 0 73225.5p 0 73275.5p 1.8 76174.5p 1.8 76224.5p 0 78140.5p 0 78190.5p 1.8 81089.5p 1.8 81139.5p 0 84038.5p 0 84088.5p 1.8 85021.5p 1.8 85071.5p 0 86004.5p 0 86054.5p 1.8 86987.5p 1.8 87037.5p 0 89936.5p 0 89986.5p 1.8 90919.5p 1.8 90969.5p 0 92885.5p 0 92935.5p 1.8 95834.5p 1.8 95884.5p 0 96817.5p 0 96867.5p 1.8 97800.5p 1.8 97850.5p 0 98783.5p 0 98833.5p 1.8 100750p 1.8 100800p 0 101732p 0 101782p 1.8)
-Va3 a3 0 PWL(0 0 1466.5p 0 1516.5p 1.8 2449.5p 1.8 2499.5p 0 5398.5p 0 5448.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 11296.5p 1.8 11346.5p 0 12279.5p 0 12329.5p 1.8 14245.5p 1.8 14295.5p 0 18177.5p 0 18227.5p 1.8 19160.5p 1.8 19210.5p 0 22109.5p 0 22159.5p 1.8 23092.5p 1.8 23142.5p 0 24075.5p 0 24125.5p 1.8 42752.5p 1.8 42802.5p 0 43735.5p 0 43785.5p 1.8 44718.5p 1.8 44768.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 58480.5p 0 58530.5p 1.8 62412.5p 1.8 62462.5p 0 63395.5p 0 63445.5p 1.8 65361.5p 1.8 65411.5p 0 69293.5p 0 69343.5p 1.8 70276.5p 1.8 70326.5p 0 75191.5p 0 75241.5p 1.8 76174.5p 1.8 76224.5p 0 78140.5p 0 78190.5p 1.8 80106.5p 1.8 80156.5p 0 84038.5p 0 84088.5p 1.8 85021.5p 1.8 85071.5p 0 86004.5p 0 86054.5p 1.8 86987.5p 1.8 87037.5p 0 87970.5p 0 88020.5p 1.8 88953.5p 1.8 89003.5p 0 89936.5p 0 89986.5p 1.8 90919.5p 1.8 90969.5p 0 91902.5p 0 91952.5p 1.8 94851.5p 1.8 94901.5p 0 95834.5p 0 95884.5p 1.8 97800.5p 1.8 97850.5p 0 98783.5p 0 98833.5p 1.8 101732p 1.8 101782p 0)
-Vb0 b0 0 PWL(0 0 1466.5p 0 1516.5p 1.8 2449.5p 1.8 2499.5p 0 3432.5p 0 3482.5p 1.8 4415.5p 1.8 4465.5p 0 5398.5p 0 5448.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 11296.5p 1.8 11346.5p 0 12279.5p 0 12329.5p 1.8 16211.5p 1.8 16261.5p 0 17194.5p 0 17244.5p 1.8 24075.5p 1.8 24125.5p 0 27024.5p 0 27074.5p 1.8 28007.5p 1.8 28057.5p 0 31939.5p 0 31989.5p 1.8 34888.5p 1.8 34938.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 53565.5p 0 53615.5p 1.8 58480.5p 1.8 58530.5p 0 66344.5p 0 66394.5p 1.8 70276.5p 1.8 70326.5p 0 74208.5p 0 74258.5p 1.8 77157.5p 1.8 77207.5p 0 78140.5p 0 78190.5p 1.8 79123.5p 1.8 79173.5p 0 80106.5p 0 80156.5p 1.8 81089.5p 1.8 81139.5p 0 82072.5p 0 82122.5p 1.8 84038.5p 1.8 84088.5p 0 86004.5p 0 86054.5p 1.8 86987.5p 1.8 87037.5p 0 87970.5p 0 88020.5p 1.8 88953.5p 1.8 89003.5p 0 90919.5p 0 90969.5p 1.8 92885.5p 1.8 92935.5p 0 94851.5p 0 94901.5p 1.8 96817.5p 1.8 96867.5p 0 97800.5p 0 97850.5p 1.8 98783.5p 1.8 98833.5p 0 100750p 0 100800p 1.8)
-Vb1 b1 0 PWL(0 1.8 4415.5p 1.8 4465.5p 0 5398.5p 0 5448.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 17194.5p 1.8 17244.5p 0 18177.5p 0 18227.5p 1.8 24075.5p 1.8 24125.5p 0 34888.5p 0 34938.5p 1.8 35871.5p 1.8 35921.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 58480.5p 1.8 58530.5p 0 61429.5p 0 61479.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 68310.5p 1.8 68360.5p 0 71259.5p 0 71309.5p 1.8 77157.5p 1.8 77207.5p 0 78140.5p 0 78190.5p 1.8 80106.5p 1.8 80156.5p 0 81089.5p 0 81139.5p 1.8 82072.5p 1.8 82122.5p 0 84038.5p 0 84088.5p 1.8 85021.5p 1.8 85071.5p 0 86004.5p 0 86054.5p 1.8 86987.5p 1.8 87037.5p 0 88953.5p 0 89003.5p 1.8 90919.5p 1.8 90969.5p 0 91902.5p 0 91952.5p 1.8 92885.5p 1.8 92935.5p 0 93868.5p 0 93918.5p 1.8 94851.5p 1.8 94901.5p 0 95834.5p 0 95884.5p 1.8 98783.5p 1.8 98833.5p 0 101732p 0 101782p 1.8)
-Vb2 b2 0 PWL(0 0 4415.5p 0 4465.5p 1.8 5398.5p 1.8 5448.5p 0 6381.5p 0 6431.5p 1.8 7364.5p 1.8 7414.5p 0 8347.5p 0 8397.5p 1.8 9330.5p 1.8 9380.5p 0 12279.5p 0 12329.5p 1.8 13262.5p 1.8 13312.5p 0 14245.5p 0 14295.5p 1.8 15228.5p 1.8 15278.5p 0 16211.5p 0 16261.5p 1.8 17194.5p 1.8 17244.5p 0 22109.5p 0 22159.5p 1.8 23092.5p 1.8 23142.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 53565.5p 0 53615.5p 1.8 58480.5p 1.8 58530.5p 0 61429.5p 0 61479.5p 1.8 62412.5p 1.8 62462.5p 0 64378.5p 0 64428.5p 1.8 68310.5p 1.8 68360.5p 0 75191.5p 0 75241.5p 1.8 76174.5p 1.8 76224.5p 0 78140.5p 0 78190.5p 1.8 81089.5p 1.8 81139.5p 0 84038.5p 0 84088.5p 1.8 85021.5p 1.8 85071.5p 0 86004.5p 0 86054.5p 1.8 86987.5p 1.8 87037.5p 0 89936.5p 0 89986.5p 1.8 90919.5p 1.8 90969.5p 0 92885.5p 0 92935.5p 1.8 95834.5p 1.8 95884.5p 0 96817.5p 0 96867.5p 1.8 97800.5p 1.8 97850.5p 0 99766.5p 0 99816.5p 1.8 100750p 1.8 100800p 0 101732p 0 101782p 1.8)
-Vb3 b3 0 PWL(0 1.8 1466.5p 1.8 1516.5p 0 2449.5p 0 2499.5p 1.8 5398.5p 1.8 5448.5p 0 6381.5p 0 6431.5p 1.8 7364.5p 1.8 7414.5p 0 8347.5p 0 8397.5p 1.8 9330.5p 1.8 9380.5p 0 11296.5p 0 11346.5p 1.8 12279.5p 1.8 12329.5p 0 14245.5p 0 14295.5p 1.8 18177.5p 1.8 18227.5p 0 19160.5p 0 19210.5p 1.8 22109.5p 1.8 22159.5p 0 23092.5p 0 23142.5p 1.8 24075.5p 1.8 24125.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 58480.5p 1.8 58530.5p 0 62412.5p 0 62462.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 67327.5p 1.8 67377.5p 0 69293.5p 0 69343.5p 1.8 70276.5p 1.8 70326.5p 0 71259.5p 0 71309.5p 1.8 77157.5p 1.8 77207.5p 0 78140.5p 0 78190.5p 1.8 79123.5p 1.8 79173.5p 0 82072.5p 0 82122.5p 1.8 83055.5p 1.8 83105.5p 0 86004.5p 0 86054.5p 1.8 86987.5p 1.8 87037.5p 0 87970.5p 0 88020.5p 1.8 88953.5p 1.8 89003.5p 0 89936.5p 0 89986.5p 1.8 90919.5p 1.8 90969.5p 0 91902.5p 0 91952.5p 1.8 94851.5p 1.8 94901.5p 0 97800.5p 0 97850.5p 1.8 100750p 1.8 100800p 0 101732p 0 101782p 1.8)
-Vc0 c0 0 PWL(0 0 1466.5p 0 1516.5p 1.8 2449.5p 1.8 2499.5p 0 3432.5p 0 3482.5p 1.8 4415.5p 1.8 4465.5p 0 5398.5p 0 5448.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 12279.5p 1.8 12329.5p 0 13262.5p 0 13312.5p 1.8 14245.5p 1.8 14295.5p 0 15228.5p 0 15278.5p 1.8 18177.5p 1.8 18227.5p 0 21126.5p 0 21176.5p 1.8 23092.5p 1.8 23142.5p 0 25058.5p 0 25108.5p 1.8 26041.5p 1.8 26091.5p 0 28990.5p 0 29040.5p 1.8 34888.5p 1.8 34938.5p 0 36854.5p 0 36904.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 54548.5p 0 54598.5p 1.8 55531.5p 1.8 55581.5p 0 59463.5p 0 59513.5p 1.8 60446.5p 1.8 60496.5p 0 61429.5p 0 61479.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 66344.5p 1.8 66394.5p 0 68310.5p 0 68360.5p 1.8 69293.5p 1.8 69343.5p 0 70276.5p 0 70326.5p 1.8 74208.5p 1.8 74258.5p 0 75191.5p 0 75241.5p 1.8 76174.5p 1.8 76224.5p 0 78140.5p 0 78190.5p 1.8 79123.5p 1.8 79173.5p 0 81089.5p 0 81139.5p 1.8 83055.5p 1.8 83105.5p 0 84038.5p 0 84088.5p 1.8 85021.5p 1.8 85071.5p 0 86987.5p 0 87037.5p 1.8 87970.5p 1.8 88020.5p 0 88953.5p 0 89003.5p 1.8 89936.5p 1.8 89986.5p 0 95834.5p 0 95884.5p 1.8 97800.5p 1.8 97850.5p 0 99766.5p 0 99816.5p 1.8 100750p 1.8 100800p 0)
+Va0 a0 0 PWL(0 1.8 2449.5p 1.8 2499.5p 0 3432.5p 0 3482.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 10313.5p 1.8 10363.5p 0 11296.5p 0 11346.5p 1.8 12279.5p 1.8 12329.5p 0 13262.5p 0 13312.5p 1.8 14245.5p 1.8 14295.5p 0 15228.5p 0 15278.5p 1.8 16211.5p 1.8 16261.5p 0 17194.5p 0 17244.5p 1.8 22109.5p 1.8 22159.5p 0 23092.5p 0 23142.5p 1.8 28990.5p 1.8 29040.5p 0 29973.5p 0 30023.5p 1.8 30956.5p 1.8 31006.5p 0 31939.5p 0 31989.5p 1.8 32922.5p 1.8 32972.5p 0 33905.5p 0 33955.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 53565.5p 1.8 53615.5p 0 56514.5p 0 56564.5p 1.8 57497.5p 1.8 57547.5p 0 58480.5p 0 58530.5p 1.8 61429.5p 1.8 61479.5p 0 62412.5p 0 62462.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 65361.5p 1.8 65411.5p 0 70276.5p 0 70326.5p 1.8 72242.5p 1.8 72292.5p 0 73225.5p 0 73275.5p 1.8 74208.5p 1.8 74258.5p 0 76174.5p 0 76224.5p 1.8)
+Va1 a1 0 PWL(0 1.8 18177.5p 1.8 18227.5p 0 19160.5p 0 19210.5p 1.8 20143.5p 1.8 20193.5p 0 21126.5p 0 21176.5p 1.8 36854.5p 1.8 36904.5p 0 37837.5p 0 37887.5p 1.8 38820.5p 1.8 38870.5p 0 39803.5p 0 39853.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 58480.5p 0 58530.5p 1.8 62412.5p 1.8 62462.5p 0 65361.5p 0 65411.5p 1.8 68310.5p 1.8 68360.5p 0 70276.5p 0 70326.5p 1.8 72242.5p 1.8 72292.5p 0 73225.5p 0 73275.5p 1.8)
+Va2 a2 0 PWL(0 1.8 1466.5p 1.8 1516.5p 0 2449.5p 0 2499.5p 1.8 3432.5p 1.8 3482.5p 0 4415.5p 0 4465.5p 1.8 5398.5p 1.8 5448.5p 0 6381.5p 0 6431.5p 1.8 7364.5p 1.8 7414.5p 0 10313.5p 0 10363.5p 1.8 11296.5p 1.8 11346.5p 0 16211.5p 0 16261.5p 1.8 17194.5p 1.8 17244.5p 0 18177.5p 0 18227.5p 1.8 19160.5p 1.8 19210.5p 0 20143.5p 0 20193.5p 1.8 21126.5p 1.8 21176.5p 0 22109.5p 0 22159.5p 1.8 23092.5p 1.8 23142.5p 0 24075.5p 0 24125.5p 1.8 39803.5p 1.8 39853.5p 0 40786.5p 0 40836.5p 1.8 41769.5p 1.8 41819.5p 0 42752.5p 0 42802.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 53565.5p 1.8 53615.5p 0 58480.5p 0 58530.5p 1.8 61429.5p 1.8 61479.5p 0 62412.5p 0 62462.5p 1.8 63395.5p 1.8 63445.5p 0 66344.5p 0 66394.5p 1.8 67327.5p 1.8 67377.5p 0 68310.5p 0 68360.5p 1.8 69293.5p 1.8 69343.5p 0 72242.5p 0 72292.5p 1.8 73225.5p 1.8 73275.5p 0)
+Va3 a3 0 PWL(0 0 1466.5p 0 1516.5p 1.8 2449.5p 1.8 2499.5p 0 5398.5p 0 5448.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 11296.5p 1.8 11346.5p 0 12279.5p 0 12329.5p 1.8 14245.5p 1.8 14295.5p 0 18177.5p 0 18227.5p 1.8 19160.5p 1.8 19210.5p 0 22109.5p 0 22159.5p 1.8 23092.5p 1.8 23142.5p 0 24075.5p 0 24125.5p 1.8 42752.5p 1.8 42802.5p 0 43735.5p 0 43785.5p 1.8 44718.5p 1.8 44768.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 58480.5p 0 58530.5p 1.8 61429.5p 1.8 61479.5p 0 62412.5p 0 62462.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 65361.5p 1.8 65411.5p 0 67327.5p 0 67377.5p 1.8 68310.5p 1.8 68360.5p 0 69293.5p 0 69343.5p 1.8 71259.5p 1.8 71309.5p 0 73225.5p 0 73275.5p 1.8 74208.5p 1.8 74258.5p 0 76174.5p 0 76224.5p 1.8)
+Vb0 b0 0 PWL(0 0 1466.5p 0 1516.5p 1.8 2449.5p 1.8 2499.5p 0 3432.5p 0 3482.5p 1.8 4415.5p 1.8 4465.5p 0 5398.5p 0 5448.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 11296.5p 1.8 11346.5p 0 12279.5p 0 12329.5p 1.8 16211.5p 1.8 16261.5p 0 17194.5p 0 17244.5p 1.8 24075.5p 1.8 24125.5p 0 27024.5p 0 27074.5p 1.8 28007.5p 1.8 28057.5p 0 31939.5p 0 31989.5p 1.8 34888.5p 1.8 34938.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 53565.5p 0 53615.5p 1.8 58480.5p 1.8 58530.5p 0 61429.5p 0 61479.5p 1.8 63395.5p 1.8 63445.5p 0 66344.5p 0 66394.5p 1.8 67327.5p 1.8 67377.5p 0 68310.5p 0 68360.5p 1.8 69293.5p 1.8 69343.5p 0 74208.5p 0 74258.5p 1.8 75191.5p 1.8 75241.5p 0)
+Vb1 b1 0 PWL(0 1.8 4415.5p 1.8 4465.5p 0 5398.5p 0 5448.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 17194.5p 1.8 17244.5p 0 18177.5p 0 18227.5p 1.8 24075.5p 1.8 24125.5p 0 34888.5p 0 34938.5p 1.8 35871.5p 1.8 35921.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 58480.5p 1.8 58530.5p 0 64378.5p 0 64428.5p 1.8 66344.5p 1.8 66394.5p 0 67327.5p 0 67377.5p 1.8 68310.5p 1.8 68360.5p 0 69293.5p 0 69343.5p 1.8 70276.5p 1.8 70326.5p 0 71259.5p 0 71309.5p 1.8 72242.5p 1.8 72292.5p 0 75191.5p 0 75241.5p 1.8)
+Vb2 b2 0 PWL(0 0 4415.5p 0 4465.5p 1.8 5398.5p 1.8 5448.5p 0 6381.5p 0 6431.5p 1.8 7364.5p 1.8 7414.5p 0 8347.5p 0 8397.5p 1.8 9330.5p 1.8 9380.5p 0 12279.5p 0 12329.5p 1.8 13262.5p 1.8 13312.5p 0 14245.5p 0 14295.5p 1.8 15228.5p 1.8 15278.5p 0 16211.5p 0 16261.5p 1.8 17194.5p 1.8 17244.5p 0 22109.5p 0 22159.5p 1.8 23092.5p 1.8 23142.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 53565.5p 0 53615.5p 1.8 58480.5p 1.8 58530.5p 0 62412.5p 0 62462.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 66344.5p 1.8 66394.5p 0 67327.5p 0 67377.5p 1.8 68310.5p 1.8 68360.5p 0 71259.5p 0 71309.5p 1.8 73225.5p 1.8 73275.5p 0 74208.5p 0 74258.5p 1.8 75191.5p 1.8 75241.5p 0)
+Vb3 b3 0 PWL(0 1.8 1466.5p 1.8 1516.5p 0 2449.5p 0 2499.5p 1.8 5398.5p 1.8 5448.5p 0 6381.5p 0 6431.5p 1.8 7364.5p 1.8 7414.5p 0 8347.5p 0 8397.5p 1.8 9330.5p 1.8 9380.5p 0 11296.5p 0 11346.5p 1.8 12279.5p 1.8 12329.5p 0 14245.5p 0 14295.5p 1.8 18177.5p 1.8 18227.5p 0 19160.5p 0 19210.5p 1.8 22109.5p 1.8 22159.5p 0 23092.5p 0 23142.5p 1.8 24075.5p 1.8 24125.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 50616.5p 0 50666.5p 1.8 51599.5p 1.8 51649.5p 0 52582.5p 0 52632.5p 1.8 58480.5p 1.8 58530.5p 0 61429.5p 0 61479.5p 1.8 63395.5p 1.8 63445.5p 0 64378.5p 0 64428.5p 1.8 66344.5p 1.8 66394.5p 0 67327.5p 0 67377.5p 1.8 71259.5p 1.8 71309.5p 0 73225.5p 0 73275.5p 1.8 76174.5p 1.8 76224.5p 0)
+Vc0 c0 0 PWL(0 0 1466.5p 0 1516.5p 1.8 2449.5p 1.8 2499.5p 0 3432.5p 0 3482.5p 1.8 4415.5p 1.8 4465.5p 0 5398.5p 0 5448.5p 1.8 6381.5p 1.8 6431.5p 0 7364.5p 0 7414.5p 1.8 8347.5p 1.8 8397.5p 0 9330.5p 0 9380.5p 1.8 12279.5p 1.8 12329.5p 0 13262.5p 0 13312.5p 1.8 14245.5p 1.8 14295.5p 0 15228.5p 0 15278.5p 1.8 18177.5p 1.8 18227.5p 0 21126.5p 0 21176.5p 1.8 23092.5p 1.8 23142.5p 0 25058.5p 0 25108.5p 1.8 26041.5p 1.8 26091.5p 0 28990.5p 0 29040.5p 1.8 34888.5p 1.8 34938.5p 0 36854.5p 0 36904.5p 1.8 45701.5p 1.8 45751.5p 0 46684.5p 0 46734.5p 1.8 47667.5p 1.8 47717.5p 0 48650.5p 0 48700.5p 1.8 49633.5p 1.8 49683.5p 0 51599.5p 0 51649.5p 1.8 52582.5p 1.8 52632.5p 0 54548.5p 0 54598.5p 1.8 55531.5p 1.8 55581.5p 0 59463.5p 0 59513.5p 1.8 60446.5p 1.8 60496.5p 0 63395.5p 0 63445.5p 1.8 66344.5p 1.8 66394.5p 0 75191.5p 0 75241.5p 1.8 76174.5p 1.8 76224.5p 0)
 Xdut a0 a1 a2 a3 b0 b1 b2 b3 c0 clk qs0 qs1 qs2 qs3 qc4 vdd 0 cla4_reg_pex
 Xl0 qs0 l0 vdd inv wn=10 wp=20
 Xl1 qs1 l1 vdd inv wn=10 wp=20
 Xl2 qs2 l2 vdd inv wn=10 wp=20
 Xl3 qs3 l3 vdd inv wn=10 wp=20
 Xl4 qc4 l4 vdd inv wn=10 wp=20
-.tran 1p 104215p 0 2p
+.tran 1p 78657p 0 2p
 .meas tran v_qs0_0 find v(qs0) at=2867.7p
 .meas tran v_qs1_0 find v(qs1) at=2867.7p
 .meas tran v_qs2_0 find v(qs2) at=2867.7p
@@ -411,136 +411,6 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran v_qs2_77 find v(qs2) at=78558.7p
 .meas tran v_qs3_77 find v(qs3) at=78558.7p
 .meas tran v_qc4_77 find v(qc4) at=78558.7p
-.meas tran v_qs0_78 find v(qs0) at=79541.7p
-.meas tran v_qs1_78 find v(qs1) at=79541.7p
-.meas tran v_qs2_78 find v(qs2) at=79541.7p
-.meas tran v_qs3_78 find v(qs3) at=79541.7p
-.meas tran v_qc4_78 find v(qc4) at=79541.7p
-.meas tran v_qs0_79 find v(qs0) at=80524.7p
-.meas tran v_qs1_79 find v(qs1) at=80524.7p
-.meas tran v_qs2_79 find v(qs2) at=80524.7p
-.meas tran v_qs3_79 find v(qs3) at=80524.7p
-.meas tran v_qc4_79 find v(qc4) at=80524.7p
-.meas tran v_qs0_80 find v(qs0) at=81507.7p
-.meas tran v_qs1_80 find v(qs1) at=81507.7p
-.meas tran v_qs2_80 find v(qs2) at=81507.7p
-.meas tran v_qs3_80 find v(qs3) at=81507.7p
-.meas tran v_qc4_80 find v(qc4) at=81507.7p
-.meas tran v_qs0_81 find v(qs0) at=82490.7p
-.meas tran v_qs1_81 find v(qs1) at=82490.7p
-.meas tran v_qs2_81 find v(qs2) at=82490.7p
-.meas tran v_qs3_81 find v(qs3) at=82490.7p
-.meas tran v_qc4_81 find v(qc4) at=82490.7p
-.meas tran v_qs0_82 find v(qs0) at=83473.7p
-.meas tran v_qs1_82 find v(qs1) at=83473.7p
-.meas tran v_qs2_82 find v(qs2) at=83473.7p
-.meas tran v_qs3_82 find v(qs3) at=83473.7p
-.meas tran v_qc4_82 find v(qc4) at=83473.7p
-.meas tran v_qs0_83 find v(qs0) at=84456.7p
-.meas tran v_qs1_83 find v(qs1) at=84456.7p
-.meas tran v_qs2_83 find v(qs2) at=84456.7p
-.meas tran v_qs3_83 find v(qs3) at=84456.7p
-.meas tran v_qc4_83 find v(qc4) at=84456.7p
-.meas tran v_qs0_84 find v(qs0) at=85439.7p
-.meas tran v_qs1_84 find v(qs1) at=85439.7p
-.meas tran v_qs2_84 find v(qs2) at=85439.7p
-.meas tran v_qs3_84 find v(qs3) at=85439.7p
-.meas tran v_qc4_84 find v(qc4) at=85439.7p
-.meas tran v_qs0_85 find v(qs0) at=86422.7p
-.meas tran v_qs1_85 find v(qs1) at=86422.7p
-.meas tran v_qs2_85 find v(qs2) at=86422.7p
-.meas tran v_qs3_85 find v(qs3) at=86422.7p
-.meas tran v_qc4_85 find v(qc4) at=86422.7p
-.meas tran v_qs0_86 find v(qs0) at=87405.7p
-.meas tran v_qs1_86 find v(qs1) at=87405.7p
-.meas tran v_qs2_86 find v(qs2) at=87405.7p
-.meas tran v_qs3_86 find v(qs3) at=87405.7p
-.meas tran v_qc4_86 find v(qc4) at=87405.7p
-.meas tran v_qs0_87 find v(qs0) at=88388.7p
-.meas tran v_qs1_87 find v(qs1) at=88388.7p
-.meas tran v_qs2_87 find v(qs2) at=88388.7p
-.meas tran v_qs3_87 find v(qs3) at=88388.7p
-.meas tran v_qc4_87 find v(qc4) at=88388.7p
-.meas tran v_qs0_88 find v(qs0) at=89371.7p
-.meas tran v_qs1_88 find v(qs1) at=89371.7p
-.meas tran v_qs2_88 find v(qs2) at=89371.7p
-.meas tran v_qs3_88 find v(qs3) at=89371.7p
-.meas tran v_qc4_88 find v(qc4) at=89371.7p
-.meas tran v_qs0_89 find v(qs0) at=90354.7p
-.meas tran v_qs1_89 find v(qs1) at=90354.7p
-.meas tran v_qs2_89 find v(qs2) at=90354.7p
-.meas tran v_qs3_89 find v(qs3) at=90354.7p
-.meas tran v_qc4_89 find v(qc4) at=90354.7p
-.meas tran v_qs0_90 find v(qs0) at=91337.7p
-.meas tran v_qs1_90 find v(qs1) at=91337.7p
-.meas tran v_qs2_90 find v(qs2) at=91337.7p
-.meas tran v_qs3_90 find v(qs3) at=91337.7p
-.meas tran v_qc4_90 find v(qc4) at=91337.7p
-.meas tran v_qs0_91 find v(qs0) at=92320.7p
-.meas tran v_qs1_91 find v(qs1) at=92320.7p
-.meas tran v_qs2_91 find v(qs2) at=92320.7p
-.meas tran v_qs3_91 find v(qs3) at=92320.7p
-.meas tran v_qc4_91 find v(qc4) at=92320.7p
-.meas tran v_qs0_92 find v(qs0) at=93303.7p
-.meas tran v_qs1_92 find v(qs1) at=93303.7p
-.meas tran v_qs2_92 find v(qs2) at=93303.7p
-.meas tran v_qs3_92 find v(qs3) at=93303.7p
-.meas tran v_qc4_92 find v(qc4) at=93303.7p
-.meas tran v_qs0_93 find v(qs0) at=94286.7p
-.meas tran v_qs1_93 find v(qs1) at=94286.7p
-.meas tran v_qs2_93 find v(qs2) at=94286.7p
-.meas tran v_qs3_93 find v(qs3) at=94286.7p
-.meas tran v_qc4_93 find v(qc4) at=94286.7p
-.meas tran v_qs0_94 find v(qs0) at=95269.7p
-.meas tran v_qs1_94 find v(qs1) at=95269.7p
-.meas tran v_qs2_94 find v(qs2) at=95269.7p
-.meas tran v_qs3_94 find v(qs3) at=95269.7p
-.meas tran v_qc4_94 find v(qc4) at=95269.7p
-.meas tran v_qs0_95 find v(qs0) at=96252.7p
-.meas tran v_qs1_95 find v(qs1) at=96252.7p
-.meas tran v_qs2_95 find v(qs2) at=96252.7p
-.meas tran v_qs3_95 find v(qs3) at=96252.7p
-.meas tran v_qc4_95 find v(qc4) at=96252.7p
-.meas tran v_qs0_96 find v(qs0) at=97235.7p
-.meas tran v_qs1_96 find v(qs1) at=97235.7p
-.meas tran v_qs2_96 find v(qs2) at=97235.7p
-.meas tran v_qs3_96 find v(qs3) at=97235.7p
-.meas tran v_qc4_96 find v(qc4) at=97235.7p
-.meas tran v_qs0_97 find v(qs0) at=98218.7p
-.meas tran v_qs1_97 find v(qs1) at=98218.7p
-.meas tran v_qs2_97 find v(qs2) at=98218.7p
-.meas tran v_qs3_97 find v(qs3) at=98218.7p
-.meas tran v_qc4_97 find v(qc4) at=98218.7p
-.meas tran v_qs0_98 find v(qs0) at=99201.7p
-.meas tran v_qs1_98 find v(qs1) at=99201.7p
-.meas tran v_qs2_98 find v(qs2) at=99201.7p
-.meas tran v_qs3_98 find v(qs3) at=99201.7p
-.meas tran v_qc4_98 find v(qc4) at=99201.7p
-.meas tran v_qs0_99 find v(qs0) at=100185p
-.meas tran v_qs1_99 find v(qs1) at=100185p
-.meas tran v_qs2_99 find v(qs2) at=100185p
-.meas tran v_qs3_99 find v(qs3) at=100185p
-.meas tran v_qc4_99 find v(qc4) at=100185p
-.meas tran v_qs0_100 find v(qs0) at=101168p
-.meas tran v_qs1_100 find v(qs1) at=101168p
-.meas tran v_qs2_100 find v(qs2) at=101168p
-.meas tran v_qs3_100 find v(qs3) at=101168p
-.meas tran v_qc4_100 find v(qc4) at=101168p
-.meas tran v_qs0_101 find v(qs0) at=102151p
-.meas tran v_qs1_101 find v(qs1) at=102151p
-.meas tran v_qs2_101 find v(qs2) at=102151p
-.meas tran v_qs3_101 find v(qs3) at=102151p
-.meas tran v_qc4_101 find v(qc4) at=102151p
-.meas tran v_qs0_102 find v(qs0) at=103134p
-.meas tran v_qs1_102 find v(qs1) at=103134p
-.meas tran v_qs2_102 find v(qs2) at=103134p
-.meas tran v_qs3_102 find v(qs3) at=103134p
-.meas tran v_qc4_102 find v(qc4) at=103134p
-.meas tran v_qs0_103 find v(qs0) at=104117p
-.meas tran v_qs1_103 find v(qs1) at=104117p
-.meas tran v_qs2_103 find v(qs2) at=104117p
-.meas tran v_qs3_103 find v(qs3) at=104117p
-.meas tran v_qc4_103 find v(qc4) at=104117p
 .meas tran tq_ar2_1 when v(xdut.ar2)=0.9 cross=1 from=1983p to=3066p
 .meas tran tq_ar3_1 when v(xdut.ar3)=0.9 cross=1 from=1983p to=3066p
 .meas tran tq_br0_1 when v(xdut.br0)=0.9 cross=1 from=1983p to=3066p
@@ -1369,11 +1239,10 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tl_c4_61 when v(xdut.c4)=0.9 cross=last from=60963p to=62046p
 .meas tran tf_c4_61 when v(xdut.c4)=0.9 cross=1 from=60963p to=62046p
 .meas tran tq_ar0_62 when v(xdut.ar0)=0.9 cross=1 from=61946p to=63029p
-.meas tran tq_ar1_62 when v(xdut.ar1)=0.9 cross=1 from=61946p to=63029p
 .meas tran tq_ar2_62 when v(xdut.ar2)=0.9 cross=1 from=61946p to=63029p
-.meas tran tq_br1_62 when v(xdut.br1)=0.9 cross=1 from=61946p to=63029p
-.meas tran tq_br2_62 when v(xdut.br2)=0.9 cross=1 from=61946p to=63029p
-.meas tran tq_cr_62 when v(xdut.cr)=0.9 cross=1 from=61946p to=63029p
+.meas tran tq_ar3_62 when v(xdut.ar3)=0.9 cross=1 from=61946p to=63029p
+.meas tran tq_br0_62 when v(xdut.br0)=0.9 cross=1 from=61946p to=63029p
+.meas tran tq_br3_62 when v(xdut.br3)=0.9 cross=1 from=61946p to=63029p
 .meas tran tl_s0_62 when v(xdut.s0)=0.9 cross=last from=61946p to=63029p
 .meas tran tf_s0_62 when v(xdut.s0)=0.9 cross=1 from=61946p to=63029p
 .meas tran tl_s1_62 when v(xdut.s1)=0.9 cross=last from=61946p to=63029p
@@ -1384,11 +1253,11 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_62 when v(xdut.s3)=0.9 cross=1 from=61946p to=63029p
 .meas tran tl_c4_62 when v(xdut.c4)=0.9 cross=last from=61946p to=63029p
 .meas tran tf_c4_62 when v(xdut.c4)=0.9 cross=1 from=61946p to=63029p
+.meas tran tq_ar0_63 when v(xdut.ar0)=0.9 cross=1 from=62929p to=64012p
 .meas tran tq_ar1_63 when v(xdut.ar1)=0.9 cross=1 from=62929p to=64012p
 .meas tran tq_ar2_63 when v(xdut.ar2)=0.9 cross=1 from=62929p to=64012p
 .meas tran tq_ar3_63 when v(xdut.ar3)=0.9 cross=1 from=62929p to=64012p
 .meas tran tq_br2_63 when v(xdut.br2)=0.9 cross=1 from=62929p to=64012p
-.meas tran tq_br3_63 when v(xdut.br3)=0.9 cross=1 from=62929p to=64012p
 .meas tran tl_s0_63 when v(xdut.s0)=0.9 cross=last from=62929p to=64012p
 .meas tran tf_s0_63 when v(xdut.s0)=0.9 cross=1 from=62929p to=64012p
 .meas tran tl_s1_63 when v(xdut.s1)=0.9 cross=last from=62929p to=64012p
@@ -1399,9 +1268,11 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_63 when v(xdut.s3)=0.9 cross=1 from=62929p to=64012p
 .meas tran tl_c4_63 when v(xdut.c4)=0.9 cross=last from=62929p to=64012p
 .meas tran tf_c4_63 when v(xdut.c4)=0.9 cross=1 from=62929p to=64012p
+.meas tran tq_ar0_64 when v(xdut.ar0)=0.9 cross=1 from=63912p to=64995p
 .meas tran tq_ar2_64 when v(xdut.ar2)=0.9 cross=1 from=63912p to=64995p
 .meas tran tq_ar3_64 when v(xdut.ar3)=0.9 cross=1 from=63912p to=64995p
-.meas tran tq_br1_64 when v(xdut.br1)=0.9 cross=1 from=63912p to=64995p
+.meas tran tq_br0_64 when v(xdut.br0)=0.9 cross=1 from=63912p to=64995p
+.meas tran tq_br2_64 when v(xdut.br2)=0.9 cross=1 from=63912p to=64995p
 .meas tran tq_br3_64 when v(xdut.br3)=0.9 cross=1 from=63912p to=64995p
 .meas tran tq_cr_64 when v(xdut.cr)=0.9 cross=1 from=63912p to=64995p
 .meas tran tl_s0_64 when v(xdut.s0)=0.9 cross=last from=63912p to=64995p
@@ -1414,11 +1285,11 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_64 when v(xdut.s3)=0.9 cross=1 from=63912p to=64995p
 .meas tran tl_c4_64 when v(xdut.c4)=0.9 cross=last from=63912p to=64995p
 .meas tran tf_c4_64 when v(xdut.c4)=0.9 cross=1 from=63912p to=64995p
-.meas tran tq_ar2_65 when v(xdut.ar2)=0.9 cross=1 from=64895p to=65978p
+.meas tran tq_ar0_65 when v(xdut.ar0)=0.9 cross=1 from=64895p to=65978p
+.meas tran tq_ar3_65 when v(xdut.ar3)=0.9 cross=1 from=64895p to=65978p
 .meas tran tq_br1_65 when v(xdut.br1)=0.9 cross=1 from=64895p to=65978p
 .meas tran tq_br2_65 when v(xdut.br2)=0.9 cross=1 from=64895p to=65978p
 .meas tran tq_br3_65 when v(xdut.br3)=0.9 cross=1 from=64895p to=65978p
-.meas tran tq_cr_65 when v(xdut.cr)=0.9 cross=1 from=64895p to=65978p
 .meas tran tl_s0_65 when v(xdut.s0)=0.9 cross=last from=64895p to=65978p
 .meas tran tf_s0_65 when v(xdut.s0)=0.9 cross=1 from=64895p to=65978p
 .meas tran tl_s1_65 when v(xdut.s1)=0.9 cross=last from=64895p to=65978p
@@ -1430,7 +1301,7 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tl_c4_65 when v(xdut.c4)=0.9 cross=last from=64895p to=65978p
 .meas tran tf_c4_65 when v(xdut.c4)=0.9 cross=1 from=64895p to=65978p
 .meas tran tq_ar0_66 when v(xdut.ar0)=0.9 cross=1 from=65878p to=66961p
-.meas tran tq_ar2_66 when v(xdut.ar2)=0.9 cross=1 from=65878p to=66961p
+.meas tran tq_ar1_66 when v(xdut.ar1)=0.9 cross=1 from=65878p to=66961p
 .meas tran tq_ar3_66 when v(xdut.ar3)=0.9 cross=1 from=65878p to=66961p
 .meas tran tl_s0_66 when v(xdut.s0)=0.9 cross=last from=65878p to=66961p
 .meas tran tf_s0_66 when v(xdut.s0)=0.9 cross=1 from=65878p to=66961p
@@ -1442,9 +1313,11 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_66 when v(xdut.s3)=0.9 cross=1 from=65878p to=66961p
 .meas tran tl_c4_66 when v(xdut.c4)=0.9 cross=last from=65878p to=66961p
 .meas tran tf_c4_66 when v(xdut.c4)=0.9 cross=1 from=65878p to=66961p
-.meas tran tq_ar1_67 when v(xdut.ar1)=0.9 cross=1 from=66861p to=67944p
 .meas tran tq_ar2_67 when v(xdut.ar2)=0.9 cross=1 from=66861p to=67944p
 .meas tran tq_br0_67 when v(xdut.br0)=0.9 cross=1 from=66861p to=67944p
+.meas tran tq_br1_67 when v(xdut.br1)=0.9 cross=1 from=66861p to=67944p
+.meas tran tq_br2_67 when v(xdut.br2)=0.9 cross=1 from=66861p to=67944p
+.meas tran tq_br3_67 when v(xdut.br3)=0.9 cross=1 from=66861p to=67944p
 .meas tran tq_cr_67 when v(xdut.cr)=0.9 cross=1 from=66861p to=67944p
 .meas tran tl_s0_67 when v(xdut.s0)=0.9 cross=last from=66861p to=67944p
 .meas tran tf_s0_67 when v(xdut.s0)=0.9 cross=1 from=66861p to=67944p
@@ -1456,8 +1329,11 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_67 when v(xdut.s3)=0.9 cross=1 from=66861p to=67944p
 .meas tran tl_c4_67 when v(xdut.c4)=0.9 cross=last from=66861p to=67944p
 .meas tran tf_c4_67 when v(xdut.c4)=0.9 cross=1 from=66861p to=67944p
-.meas tran tq_ar0_68 when v(xdut.ar0)=0.9 cross=1 from=67844p to=68927p
-.meas tran tq_ar1_68 when v(xdut.ar1)=0.9 cross=1 from=67844p to=68927p
+.meas tran tq_ar2_68 when v(xdut.ar2)=0.9 cross=1 from=67844p to=68927p
+.meas tran tq_ar3_68 when v(xdut.ar3)=0.9 cross=1 from=67844p to=68927p
+.meas tran tq_br0_68 when v(xdut.br0)=0.9 cross=1 from=67844p to=68927p
+.meas tran tq_br1_68 when v(xdut.br1)=0.9 cross=1 from=67844p to=68927p
+.meas tran tq_br2_68 when v(xdut.br2)=0.9 cross=1 from=67844p to=68927p
 .meas tran tq_br3_68 when v(xdut.br3)=0.9 cross=1 from=67844p to=68927p
 .meas tran tl_s0_68 when v(xdut.s0)=0.9 cross=last from=67844p to=68927p
 .meas tran tf_s0_68 when v(xdut.s0)=0.9 cross=1 from=67844p to=68927p
@@ -1469,12 +1345,12 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_68 when v(xdut.s3)=0.9 cross=1 from=67844p to=68927p
 .meas tran tl_c4_68 when v(xdut.c4)=0.9 cross=last from=67844p to=68927p
 .meas tran tf_c4_68 when v(xdut.c4)=0.9 cross=1 from=67844p to=68927p
-.meas tran tq_ar0_69 when v(xdut.ar0)=0.9 cross=1 from=68827p to=69910p
 .meas tran tq_ar1_69 when v(xdut.ar1)=0.9 cross=1 from=68827p to=69910p
 .meas tran tq_ar2_69 when v(xdut.ar2)=0.9 cross=1 from=68827p to=69910p
+.meas tran tq_ar3_69 when v(xdut.ar3)=0.9 cross=1 from=68827p to=69910p
+.meas tran tq_br0_69 when v(xdut.br0)=0.9 cross=1 from=68827p to=69910p
 .meas tran tq_br1_69 when v(xdut.br1)=0.9 cross=1 from=68827p to=69910p
 .meas tran tq_br2_69 when v(xdut.br2)=0.9 cross=1 from=68827p to=69910p
-.meas tran tq_cr_69 when v(xdut.cr)=0.9 cross=1 from=68827p to=69910p
 .meas tran tl_s0_69 when v(xdut.s0)=0.9 cross=last from=68827p to=69910p
 .meas tran tf_s0_69 when v(xdut.s0)=0.9 cross=1 from=68827p to=69910p
 .meas tran tl_s1_69 when v(xdut.s1)=0.9 cross=last from=68827p to=69910p
@@ -1485,12 +1361,10 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_69 when v(xdut.s3)=0.9 cross=1 from=68827p to=69910p
 .meas tran tl_c4_69 when v(xdut.c4)=0.9 cross=last from=68827p to=69910p
 .meas tran tf_c4_69 when v(xdut.c4)=0.9 cross=1 from=68827p to=69910p
-.meas tran tq_ar0_70 when v(xdut.ar0)=0.9 cross=1 from=69810p to=70893p
-.meas tran tq_ar1_70 when v(xdut.ar1)=0.9 cross=1 from=69810p to=70893p
 .meas tran tq_ar2_70 when v(xdut.ar2)=0.9 cross=1 from=69810p to=70893p
 .meas tran tq_ar3_70 when v(xdut.ar3)=0.9 cross=1 from=69810p to=70893p
-.meas tran tq_br3_70 when v(xdut.br3)=0.9 cross=1 from=69810p to=70893p
-.meas tran tq_cr_70 when v(xdut.cr)=0.9 cross=1 from=69810p to=70893p
+.meas tran tq_br0_70 when v(xdut.br0)=0.9 cross=1 from=69810p to=70893p
+.meas tran tq_br1_70 when v(xdut.br1)=0.9 cross=1 from=69810p to=70893p
 .meas tran tl_s0_70 when v(xdut.s0)=0.9 cross=last from=69810p to=70893p
 .meas tran tf_s0_70 when v(xdut.s0)=0.9 cross=1 from=69810p to=70893p
 .meas tran tl_s1_70 when v(xdut.s1)=0.9 cross=last from=69810p to=70893p
@@ -1501,12 +1375,9 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_70 when v(xdut.s3)=0.9 cross=1 from=69810p to=70893p
 .meas tran tl_c4_70 when v(xdut.c4)=0.9 cross=last from=69810p to=70893p
 .meas tran tf_c4_70 when v(xdut.c4)=0.9 cross=1 from=69810p to=70893p
+.meas tran tq_ar0_71 when v(xdut.ar0)=0.9 cross=1 from=70793p to=71876p
 .meas tran tq_ar1_71 when v(xdut.ar1)=0.9 cross=1 from=70793p to=71876p
-.meas tran tq_ar2_71 when v(xdut.ar2)=0.9 cross=1 from=70793p to=71876p
-.meas tran tq_ar3_71 when v(xdut.ar3)=0.9 cross=1 from=70793p to=71876p
-.meas tran tq_br0_71 when v(xdut.br0)=0.9 cross=1 from=70793p to=71876p
-.meas tran tq_br3_71 when v(xdut.br3)=0.9 cross=1 from=70793p to=71876p
-.meas tran tq_cr_71 when v(xdut.cr)=0.9 cross=1 from=70793p to=71876p
+.meas tran tq_br1_71 when v(xdut.br1)=0.9 cross=1 from=70793p to=71876p
 .meas tran tl_s0_71 when v(xdut.s0)=0.9 cross=last from=70793p to=71876p
 .meas tran tf_s0_71 when v(xdut.s0)=0.9 cross=1 from=70793p to=71876p
 .meas tran tl_s1_71 when v(xdut.s1)=0.9 cross=last from=70793p to=71876p
@@ -1517,10 +1388,9 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_71 when v(xdut.s3)=0.9 cross=1 from=70793p to=71876p
 .meas tran tl_c4_71 when v(xdut.c4)=0.9 cross=last from=70793p to=71876p
 .meas tran tf_c4_71 when v(xdut.c4)=0.9 cross=1 from=70793p to=71876p
-.meas tran tq_ar0_72 when v(xdut.ar0)=0.9 cross=1 from=71776p to=72859p
-.meas tran tq_ar1_72 when v(xdut.ar1)=0.9 cross=1 from=71776p to=72859p
-.meas tran tq_ar2_72 when v(xdut.ar2)=0.9 cross=1 from=71776p to=72859p
+.meas tran tq_ar3_72 when v(xdut.ar3)=0.9 cross=1 from=71776p to=72859p
 .meas tran tq_br1_72 when v(xdut.br1)=0.9 cross=1 from=71776p to=72859p
+.meas tran tq_br2_72 when v(xdut.br2)=0.9 cross=1 from=71776p to=72859p
 .meas tran tq_br3_72 when v(xdut.br3)=0.9 cross=1 from=71776p to=72859p
 .meas tran tl_s0_72 when v(xdut.s0)=0.9 cross=last from=71776p to=72859p
 .meas tran tf_s0_72 when v(xdut.s0)=0.9 cross=1 from=71776p to=72859p
@@ -1532,8 +1402,10 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_72 when v(xdut.s3)=0.9 cross=1 from=71776p to=72859p
 .meas tran tl_c4_72 when v(xdut.c4)=0.9 cross=last from=71776p to=72859p
 .meas tran tf_c4_72 when v(xdut.c4)=0.9 cross=1 from=71776p to=72859p
+.meas tran tq_ar0_73 when v(xdut.ar0)=0.9 cross=1 from=72759p to=73842p
 .meas tran tq_ar1_73 when v(xdut.ar1)=0.9 cross=1 from=72759p to=73842p
 .meas tran tq_ar2_73 when v(xdut.ar2)=0.9 cross=1 from=72759p to=73842p
+.meas tran tq_br1_73 when v(xdut.br1)=0.9 cross=1 from=72759p to=73842p
 .meas tran tl_s0_73 when v(xdut.s0)=0.9 cross=last from=72759p to=73842p
 .meas tran tf_s0_73 when v(xdut.s0)=0.9 cross=1 from=72759p to=73842p
 .meas tran tl_s1_73 when v(xdut.s1)=0.9 cross=last from=72759p to=73842p
@@ -1547,6 +1419,9 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tq_ar0_74 when v(xdut.ar0)=0.9 cross=1 from=73742p to=74825p
 .meas tran tq_ar1_74 when v(xdut.ar1)=0.9 cross=1 from=73742p to=74825p
 .meas tran tq_ar2_74 when v(xdut.ar2)=0.9 cross=1 from=73742p to=74825p
+.meas tran tq_ar3_74 when v(xdut.ar3)=0.9 cross=1 from=73742p to=74825p
+.meas tran tq_br2_74 when v(xdut.br2)=0.9 cross=1 from=73742p to=74825p
+.meas tran tq_br3_74 when v(xdut.br3)=0.9 cross=1 from=73742p to=74825p
 .meas tran tl_s0_74 when v(xdut.s0)=0.9 cross=last from=73742p to=74825p
 .meas tran tf_s0_74 when v(xdut.s0)=0.9 cross=1 from=73742p to=74825p
 .meas tran tl_s1_74 when v(xdut.s1)=0.9 cross=last from=73742p to=74825p
@@ -1557,9 +1432,10 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_74 when v(xdut.s3)=0.9 cross=1 from=73742p to=74825p
 .meas tran tl_c4_74 when v(xdut.c4)=0.9 cross=last from=73742p to=74825p
 .meas tran tf_c4_74 when v(xdut.c4)=0.9 cross=1 from=73742p to=74825p
-.meas tran tq_ar1_75 when v(xdut.ar1)=0.9 cross=1 from=74725p to=75808p
+.meas tran tq_ar0_75 when v(xdut.ar0)=0.9 cross=1 from=74725p to=75808p
+.meas tran tq_ar3_75 when v(xdut.ar3)=0.9 cross=1 from=74725p to=75808p
 .meas tran tq_br0_75 when v(xdut.br0)=0.9 cross=1 from=74725p to=75808p
-.meas tran tq_cr_75 when v(xdut.cr)=0.9 cross=1 from=74725p to=75808p
+.meas tran tq_br2_75 when v(xdut.br2)=0.9 cross=1 from=74725p to=75808p
 .meas tran tl_s0_75 when v(xdut.s0)=0.9 cross=last from=74725p to=75808p
 .meas tran tf_s0_75 when v(xdut.s0)=0.9 cross=1 from=74725p to=75808p
 .meas tran tl_s1_75 when v(xdut.s1)=0.9 cross=last from=74725p to=75808p
@@ -1570,8 +1446,8 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_75 when v(xdut.s3)=0.9 cross=1 from=74725p to=75808p
 .meas tran tl_c4_75 when v(xdut.c4)=0.9 cross=last from=74725p to=75808p
 .meas tran tf_c4_75 when v(xdut.c4)=0.9 cross=1 from=74725p to=75808p
-.meas tran tq_ar0_76 when v(xdut.ar0)=0.9 cross=1 from=75708p to=76791p
-.meas tran tq_ar3_76 when v(xdut.ar3)=0.9 cross=1 from=75708p to=76791p
+.meas tran tq_br0_76 when v(xdut.br0)=0.9 cross=1 from=75708p to=76791p
+.meas tran tq_br1_76 when v(xdut.br1)=0.9 cross=1 from=75708p to=76791p
 .meas tran tq_br2_76 when v(xdut.br2)=0.9 cross=1 from=75708p to=76791p
 .meas tran tq_cr_76 when v(xdut.cr)=0.9 cross=1 from=75708p to=76791p
 .meas tran tl_s0_76 when v(xdut.s0)=0.9 cross=last from=75708p to=76791p
@@ -1584,9 +1460,9 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_76 when v(xdut.s3)=0.9 cross=1 from=75708p to=76791p
 .meas tran tl_c4_76 when v(xdut.c4)=0.9 cross=last from=75708p to=76791p
 .meas tran tf_c4_76 when v(xdut.c4)=0.9 cross=1 from=75708p to=76791p
-.meas tran tq_ar2_77 when v(xdut.ar2)=0.9 cross=1 from=76691p to=77774p
+.meas tran tq_ar0_77 when v(xdut.ar0)=0.9 cross=1 from=76691p to=77774p
 .meas tran tq_ar3_77 when v(xdut.ar3)=0.9 cross=1 from=76691p to=77774p
-.meas tran tq_br2_77 when v(xdut.br2)=0.9 cross=1 from=76691p to=77774p
+.meas tran tq_br3_77 when v(xdut.br3)=0.9 cross=1 from=76691p to=77774p
 .meas tran tq_cr_77 when v(xdut.cr)=0.9 cross=1 from=76691p to=77774p
 .meas tran tl_s0_77 when v(xdut.s0)=0.9 cross=last from=76691p to=77774p
 .meas tran tf_s0_77 when v(xdut.s0)=0.9 cross=1 from=76691p to=77774p
@@ -1598,404 +1474,4 @@ Xl4 qc4 l4 vdd inv wn=10 wp=20
 .meas tran tf_s3_77 when v(xdut.s3)=0.9 cross=1 from=76691p to=77774p
 .meas tran tl_c4_77 when v(xdut.c4)=0.9 cross=last from=76691p to=77774p
 .meas tran tf_c4_77 when v(xdut.c4)=0.9 cross=1 from=76691p to=77774p
-.meas tran tq_ar1_78 when v(xdut.ar1)=0.9 cross=1 from=77674p to=78757p
-.meas tran tq_br0_78 when v(xdut.br0)=0.9 cross=1 from=77674p to=78757p
-.meas tran tq_br1_78 when v(xdut.br1)=0.9 cross=1 from=77674p to=78757p
-.meas tran tq_br3_78 when v(xdut.br3)=0.9 cross=1 from=77674p to=78757p
-.meas tran tl_s0_78 when v(xdut.s0)=0.9 cross=last from=77674p to=78757p
-.meas tran tf_s0_78 when v(xdut.s0)=0.9 cross=1 from=77674p to=78757p
-.meas tran tl_s1_78 when v(xdut.s1)=0.9 cross=last from=77674p to=78757p
-.meas tran tf_s1_78 when v(xdut.s1)=0.9 cross=1 from=77674p to=78757p
-.meas tran tl_s2_78 when v(xdut.s2)=0.9 cross=last from=77674p to=78757p
-.meas tran tf_s2_78 when v(xdut.s2)=0.9 cross=1 from=77674p to=78757p
-.meas tran tl_s3_78 when v(xdut.s3)=0.9 cross=last from=77674p to=78757p
-.meas tran tf_s3_78 when v(xdut.s3)=0.9 cross=1 from=77674p to=78757p
-.meas tran tl_c4_78 when v(xdut.c4)=0.9 cross=last from=77674p to=78757p
-.meas tran tf_c4_78 when v(xdut.c4)=0.9 cross=1 from=77674p to=78757p
-.meas tran tq_ar0_79 when v(xdut.ar0)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_ar1_79 when v(xdut.ar1)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_ar2_79 when v(xdut.ar2)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_ar3_79 when v(xdut.ar3)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_br0_79 when v(xdut.br0)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_br1_79 when v(xdut.br1)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_br2_79 when v(xdut.br2)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_br3_79 when v(xdut.br3)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_cr_79 when v(xdut.cr)=0.9 cross=1 from=78657p to=79740p
-.meas tran tl_s0_79 when v(xdut.s0)=0.9 cross=last from=78657p to=79740p
-.meas tran tf_s0_79 when v(xdut.s0)=0.9 cross=1 from=78657p to=79740p
-.meas tran tl_s1_79 when v(xdut.s1)=0.9 cross=last from=78657p to=79740p
-.meas tran tf_s1_79 when v(xdut.s1)=0.9 cross=1 from=78657p to=79740p
-.meas tran tl_s2_79 when v(xdut.s2)=0.9 cross=last from=78657p to=79740p
-.meas tran tf_s2_79 when v(xdut.s2)=0.9 cross=1 from=78657p to=79740p
-.meas tran tl_s3_79 when v(xdut.s3)=0.9 cross=last from=78657p to=79740p
-.meas tran tf_s3_79 when v(xdut.s3)=0.9 cross=1 from=78657p to=79740p
-.meas tran tl_c4_79 when v(xdut.c4)=0.9 cross=last from=78657p to=79740p
-.meas tran tf_c4_79 when v(xdut.c4)=0.9 cross=1 from=78657p to=79740p
-.meas tran tq_br0_80 when v(xdut.br0)=0.9 cross=1 from=79640p to=80723p
-.meas tran tq_br3_80 when v(xdut.br3)=0.9 cross=1 from=79640p to=80723p
-.meas tran tq_cr_80 when v(xdut.cr)=0.9 cross=1 from=79640p to=80723p
-.meas tran tl_s0_80 when v(xdut.s0)=0.9 cross=last from=79640p to=80723p
-.meas tran tf_s0_80 when v(xdut.s0)=0.9 cross=1 from=79640p to=80723p
-.meas tran tl_s1_80 when v(xdut.s1)=0.9 cross=last from=79640p to=80723p
-.meas tran tf_s1_80 when v(xdut.s1)=0.9 cross=1 from=79640p to=80723p
-.meas tran tl_s2_80 when v(xdut.s2)=0.9 cross=last from=79640p to=80723p
-.meas tran tf_s2_80 when v(xdut.s2)=0.9 cross=1 from=79640p to=80723p
-.meas tran tl_s3_80 when v(xdut.s3)=0.9 cross=last from=79640p to=80723p
-.meas tran tf_s3_80 when v(xdut.s3)=0.9 cross=1 from=79640p to=80723p
-.meas tran tl_c4_80 when v(xdut.c4)=0.9 cross=last from=79640p to=80723p
-.meas tran tf_c4_80 when v(xdut.c4)=0.9 cross=1 from=79640p to=80723p
-.meas tran tq_ar0_81 when v(xdut.ar0)=0.9 cross=1 from=80623p to=81706p
-.meas tran tq_ar1_81 when v(xdut.ar1)=0.9 cross=1 from=80623p to=81706p
-.meas tran tq_ar3_81 when v(xdut.ar3)=0.9 cross=1 from=80623p to=81706p
-.meas tran tq_br0_81 when v(xdut.br0)=0.9 cross=1 from=80623p to=81706p
-.meas tran tq_br1_81 when v(xdut.br1)=0.9 cross=1 from=80623p to=81706p
-.meas tran tl_s0_81 when v(xdut.s0)=0.9 cross=last from=80623p to=81706p
-.meas tran tf_s0_81 when v(xdut.s0)=0.9 cross=1 from=80623p to=81706p
-.meas tran tl_s1_81 when v(xdut.s1)=0.9 cross=last from=80623p to=81706p
-.meas tran tf_s1_81 when v(xdut.s1)=0.9 cross=1 from=80623p to=81706p
-.meas tran tl_s2_81 when v(xdut.s2)=0.9 cross=last from=80623p to=81706p
-.meas tran tf_s2_81 when v(xdut.s2)=0.9 cross=1 from=80623p to=81706p
-.meas tran tl_s3_81 when v(xdut.s3)=0.9 cross=last from=80623p to=81706p
-.meas tran tf_s3_81 when v(xdut.s3)=0.9 cross=1 from=80623p to=81706p
-.meas tran tl_c4_81 when v(xdut.c4)=0.9 cross=last from=80623p to=81706p
-.meas tran tf_c4_81 when v(xdut.c4)=0.9 cross=1 from=80623p to=81706p
-.meas tran tq_ar0_82 when v(xdut.ar0)=0.9 cross=1 from=81606p to=82689p
-.meas tran tq_ar1_82 when v(xdut.ar1)=0.9 cross=1 from=81606p to=82689p
-.meas tran tq_ar2_82 when v(xdut.ar2)=0.9 cross=1 from=81606p to=82689p
-.meas tran tq_br0_82 when v(xdut.br0)=0.9 cross=1 from=81606p to=82689p
-.meas tran tq_br1_82 when v(xdut.br1)=0.9 cross=1 from=81606p to=82689p
-.meas tran tq_br2_82 when v(xdut.br2)=0.9 cross=1 from=81606p to=82689p
-.meas tran tq_cr_82 when v(xdut.cr)=0.9 cross=1 from=81606p to=82689p
-.meas tran tl_s0_82 when v(xdut.s0)=0.9 cross=last from=81606p to=82689p
-.meas tran tf_s0_82 when v(xdut.s0)=0.9 cross=1 from=81606p to=82689p
-.meas tran tl_s1_82 when v(xdut.s1)=0.9 cross=last from=81606p to=82689p
-.meas tran tf_s1_82 when v(xdut.s1)=0.9 cross=1 from=81606p to=82689p
-.meas tran tl_s2_82 when v(xdut.s2)=0.9 cross=last from=81606p to=82689p
-.meas tran tf_s2_82 when v(xdut.s2)=0.9 cross=1 from=81606p to=82689p
-.meas tran tl_s3_82 when v(xdut.s3)=0.9 cross=last from=81606p to=82689p
-.meas tran tf_s3_82 when v(xdut.s3)=0.9 cross=1 from=81606p to=82689p
-.meas tran tl_c4_82 when v(xdut.c4)=0.9 cross=last from=81606p to=82689p
-.meas tran tf_c4_82 when v(xdut.c4)=0.9 cross=1 from=81606p to=82689p
-.meas tran tq_ar1_83 when v(xdut.ar1)=0.9 cross=1 from=82589p to=83672p
-.meas tran tq_br0_83 when v(xdut.br0)=0.9 cross=1 from=82589p to=83672p
-.meas tran tq_br1_83 when v(xdut.br1)=0.9 cross=1 from=82589p to=83672p
-.meas tran tq_br3_83 when v(xdut.br3)=0.9 cross=1 from=82589p to=83672p
-.meas tran tl_s0_83 when v(xdut.s0)=0.9 cross=last from=82589p to=83672p
-.meas tran tf_s0_83 when v(xdut.s0)=0.9 cross=1 from=82589p to=83672p
-.meas tran tl_s1_83 when v(xdut.s1)=0.9 cross=last from=82589p to=83672p
-.meas tran tf_s1_83 when v(xdut.s1)=0.9 cross=1 from=82589p to=83672p
-.meas tran tl_s2_83 when v(xdut.s2)=0.9 cross=last from=82589p to=83672p
-.meas tran tf_s2_83 when v(xdut.s2)=0.9 cross=1 from=82589p to=83672p
-.meas tran tl_s3_83 when v(xdut.s3)=0.9 cross=last from=82589p to=83672p
-.meas tran tf_s3_83 when v(xdut.s3)=0.9 cross=1 from=82589p to=83672p
-.meas tran tl_c4_83 when v(xdut.c4)=0.9 cross=last from=82589p to=83672p
-.meas tran tf_c4_83 when v(xdut.c4)=0.9 cross=1 from=82589p to=83672p
-.meas tran tq_ar1_84 when v(xdut.ar1)=0.9 cross=1 from=83572p to=84655p
-.meas tran tq_br3_84 when v(xdut.br3)=0.9 cross=1 from=83572p to=84655p
-.meas tran tq_cr_84 when v(xdut.cr)=0.9 cross=1 from=83572p to=84655p
-.meas tran tl_s0_84 when v(xdut.s0)=0.9 cross=last from=83572p to=84655p
-.meas tran tf_s0_84 when v(xdut.s0)=0.9 cross=1 from=83572p to=84655p
-.meas tran tl_s1_84 when v(xdut.s1)=0.9 cross=last from=83572p to=84655p
-.meas tran tf_s1_84 when v(xdut.s1)=0.9 cross=1 from=83572p to=84655p
-.meas tran tl_s2_84 when v(xdut.s2)=0.9 cross=last from=83572p to=84655p
-.meas tran tf_s2_84 when v(xdut.s2)=0.9 cross=1 from=83572p to=84655p
-.meas tran tl_s3_84 when v(xdut.s3)=0.9 cross=last from=83572p to=84655p
-.meas tran tf_s3_84 when v(xdut.s3)=0.9 cross=1 from=83572p to=84655p
-.meas tran tl_c4_84 when v(xdut.c4)=0.9 cross=last from=83572p to=84655p
-.meas tran tf_c4_84 when v(xdut.c4)=0.9 cross=1 from=83572p to=84655p
-.meas tran tq_ar0_85 when v(xdut.ar0)=0.9 cross=1 from=84555p to=85638p
-.meas tran tq_ar2_85 when v(xdut.ar2)=0.9 cross=1 from=84555p to=85638p
-.meas tran tq_ar3_85 when v(xdut.ar3)=0.9 cross=1 from=84555p to=85638p
-.meas tran tq_br0_85 when v(xdut.br0)=0.9 cross=1 from=84555p to=85638p
-.meas tran tq_br1_85 when v(xdut.br1)=0.9 cross=1 from=84555p to=85638p
-.meas tran tq_br2_85 when v(xdut.br2)=0.9 cross=1 from=84555p to=85638p
-.meas tran tq_cr_85 when v(xdut.cr)=0.9 cross=1 from=84555p to=85638p
-.meas tran tl_s0_85 when v(xdut.s0)=0.9 cross=last from=84555p to=85638p
-.meas tran tf_s0_85 when v(xdut.s0)=0.9 cross=1 from=84555p to=85638p
-.meas tran tl_s1_85 when v(xdut.s1)=0.9 cross=last from=84555p to=85638p
-.meas tran tf_s1_85 when v(xdut.s1)=0.9 cross=1 from=84555p to=85638p
-.meas tran tl_s2_85 when v(xdut.s2)=0.9 cross=last from=84555p to=85638p
-.meas tran tf_s2_85 when v(xdut.s2)=0.9 cross=1 from=84555p to=85638p
-.meas tran tl_s3_85 when v(xdut.s3)=0.9 cross=last from=84555p to=85638p
-.meas tran tf_s3_85 when v(xdut.s3)=0.9 cross=1 from=84555p to=85638p
-.meas tran tl_c4_85 when v(xdut.c4)=0.9 cross=last from=84555p to=85638p
-.meas tran tf_c4_85 when v(xdut.c4)=0.9 cross=1 from=84555p to=85638p
-.meas tran tq_ar1_86 when v(xdut.ar1)=0.9 cross=1 from=85538p to=86621p
-.meas tran tq_ar2_86 when v(xdut.ar2)=0.9 cross=1 from=85538p to=86621p
-.meas tran tq_ar3_86 when v(xdut.ar3)=0.9 cross=1 from=85538p to=86621p
-.meas tran tq_br1_86 when v(xdut.br1)=0.9 cross=1 from=85538p to=86621p
-.meas tran tq_br2_86 when v(xdut.br2)=0.9 cross=1 from=85538p to=86621p
-.meas tran tq_cr_86 when v(xdut.cr)=0.9 cross=1 from=85538p to=86621p
-.meas tran tl_s0_86 when v(xdut.s0)=0.9 cross=last from=85538p to=86621p
-.meas tran tf_s0_86 when v(xdut.s0)=0.9 cross=1 from=85538p to=86621p
-.meas tran tl_s1_86 when v(xdut.s1)=0.9 cross=last from=85538p to=86621p
-.meas tran tf_s1_86 when v(xdut.s1)=0.9 cross=1 from=85538p to=86621p
-.meas tran tl_s2_86 when v(xdut.s2)=0.9 cross=last from=85538p to=86621p
-.meas tran tf_s2_86 when v(xdut.s2)=0.9 cross=1 from=85538p to=86621p
-.meas tran tl_s3_86 when v(xdut.s3)=0.9 cross=last from=85538p to=86621p
-.meas tran tf_s3_86 when v(xdut.s3)=0.9 cross=1 from=85538p to=86621p
-.meas tran tl_c4_86 when v(xdut.c4)=0.9 cross=last from=85538p to=86621p
-.meas tran tf_c4_86 when v(xdut.c4)=0.9 cross=1 from=85538p to=86621p
-.meas tran tq_ar0_87 when v(xdut.ar0)=0.9 cross=1 from=86521p to=87604p
-.meas tran tq_ar2_87 when v(xdut.ar2)=0.9 cross=1 from=86521p to=87604p
-.meas tran tq_ar3_87 when v(xdut.ar3)=0.9 cross=1 from=86521p to=87604p
-.meas tran tq_br0_87 when v(xdut.br0)=0.9 cross=1 from=86521p to=87604p
-.meas tran tq_br1_87 when v(xdut.br1)=0.9 cross=1 from=86521p to=87604p
-.meas tran tq_br2_87 when v(xdut.br2)=0.9 cross=1 from=86521p to=87604p
-.meas tran tq_br3_87 when v(xdut.br3)=0.9 cross=1 from=86521p to=87604p
-.meas tran tl_s0_87 when v(xdut.s0)=0.9 cross=last from=86521p to=87604p
-.meas tran tf_s0_87 when v(xdut.s0)=0.9 cross=1 from=86521p to=87604p
-.meas tran tl_s1_87 when v(xdut.s1)=0.9 cross=last from=86521p to=87604p
-.meas tran tf_s1_87 when v(xdut.s1)=0.9 cross=1 from=86521p to=87604p
-.meas tran tl_s2_87 when v(xdut.s2)=0.9 cross=last from=86521p to=87604p
-.meas tran tf_s2_87 when v(xdut.s2)=0.9 cross=1 from=86521p to=87604p
-.meas tran tl_s3_87 when v(xdut.s3)=0.9 cross=last from=86521p to=87604p
-.meas tran tf_s3_87 when v(xdut.s3)=0.9 cross=1 from=86521p to=87604p
-.meas tran tl_c4_87 when v(xdut.c4)=0.9 cross=last from=86521p to=87604p
-.meas tran tf_c4_87 when v(xdut.c4)=0.9 cross=1 from=86521p to=87604p
-.meas tran tq_ar0_88 when v(xdut.ar0)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_ar1_88 when v(xdut.ar1)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_ar2_88 when v(xdut.ar2)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_ar3_88 when v(xdut.ar3)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_br0_88 when v(xdut.br0)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_br1_88 when v(xdut.br1)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_br2_88 when v(xdut.br2)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_br3_88 when v(xdut.br3)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_cr_88 when v(xdut.cr)=0.9 cross=1 from=87504p to=88587p
-.meas tran tl_s0_88 when v(xdut.s0)=0.9 cross=last from=87504p to=88587p
-.meas tran tf_s0_88 when v(xdut.s0)=0.9 cross=1 from=87504p to=88587p
-.meas tran tl_s1_88 when v(xdut.s1)=0.9 cross=last from=87504p to=88587p
-.meas tran tf_s1_88 when v(xdut.s1)=0.9 cross=1 from=87504p to=88587p
-.meas tran tl_s2_88 when v(xdut.s2)=0.9 cross=last from=87504p to=88587p
-.meas tran tf_s2_88 when v(xdut.s2)=0.9 cross=1 from=87504p to=88587p
-.meas tran tl_s3_88 when v(xdut.s3)=0.9 cross=last from=87504p to=88587p
-.meas tran tf_s3_88 when v(xdut.s3)=0.9 cross=1 from=87504p to=88587p
-.meas tran tl_c4_88 when v(xdut.c4)=0.9 cross=last from=87504p to=88587p
-.meas tran tf_c4_88 when v(xdut.c4)=0.9 cross=1 from=87504p to=88587p
-.meas tran tq_ar1_89 when v(xdut.ar1)=0.9 cross=1 from=88487p to=89570p
-.meas tran tq_ar3_89 when v(xdut.ar3)=0.9 cross=1 from=88487p to=89570p
-.meas tran tq_br0_89 when v(xdut.br0)=0.9 cross=1 from=88487p to=89570p
-.meas tran tq_br3_89 when v(xdut.br3)=0.9 cross=1 from=88487p to=89570p
-.meas tran tq_cr_89 when v(xdut.cr)=0.9 cross=1 from=88487p to=89570p
-.meas tran tl_s0_89 when v(xdut.s0)=0.9 cross=last from=88487p to=89570p
-.meas tran tf_s0_89 when v(xdut.s0)=0.9 cross=1 from=88487p to=89570p
-.meas tran tl_s1_89 when v(xdut.s1)=0.9 cross=last from=88487p to=89570p
-.meas tran tf_s1_89 when v(xdut.s1)=0.9 cross=1 from=88487p to=89570p
-.meas tran tl_s2_89 when v(xdut.s2)=0.9 cross=last from=88487p to=89570p
-.meas tran tf_s2_89 when v(xdut.s2)=0.9 cross=1 from=88487p to=89570p
-.meas tran tl_s3_89 when v(xdut.s3)=0.9 cross=last from=88487p to=89570p
-.meas tran tf_s3_89 when v(xdut.s3)=0.9 cross=1 from=88487p to=89570p
-.meas tran tl_c4_89 when v(xdut.c4)=0.9 cross=last from=88487p to=89570p
-.meas tran tf_c4_89 when v(xdut.c4)=0.9 cross=1 from=88487p to=89570p
-.meas tran tq_ar0_90 when v(xdut.ar0)=0.9 cross=1 from=89470p to=90553p
-.meas tran tq_ar1_90 when v(xdut.ar1)=0.9 cross=1 from=89470p to=90553p
-.meas tran tq_ar3_90 when v(xdut.ar3)=0.9 cross=1 from=89470p to=90553p
-.meas tran tq_br0_90 when v(xdut.br0)=0.9 cross=1 from=89470p to=90553p
-.meas tran tq_br1_90 when v(xdut.br1)=0.9 cross=1 from=89470p to=90553p
-.meas tran tq_br3_90 when v(xdut.br3)=0.9 cross=1 from=89470p to=90553p
-.meas tran tq_cr_90 when v(xdut.cr)=0.9 cross=1 from=89470p to=90553p
-.meas tran tl_s0_90 when v(xdut.s0)=0.9 cross=last from=89470p to=90553p
-.meas tran tf_s0_90 when v(xdut.s0)=0.9 cross=1 from=89470p to=90553p
-.meas tran tl_s1_90 when v(xdut.s1)=0.9 cross=last from=89470p to=90553p
-.meas tran tf_s1_90 when v(xdut.s1)=0.9 cross=1 from=89470p to=90553p
-.meas tran tl_s2_90 when v(xdut.s2)=0.9 cross=last from=89470p to=90553p
-.meas tran tf_s2_90 when v(xdut.s2)=0.9 cross=1 from=89470p to=90553p
-.meas tran tl_s3_90 when v(xdut.s3)=0.9 cross=last from=89470p to=90553p
-.meas tran tf_s3_90 when v(xdut.s3)=0.9 cross=1 from=89470p to=90553p
-.meas tran tl_c4_90 when v(xdut.c4)=0.9 cross=last from=89470p to=90553p
-.meas tran tf_c4_90 when v(xdut.c4)=0.9 cross=1 from=89470p to=90553p
-.meas tran tq_ar0_91 when v(xdut.ar0)=0.9 cross=1 from=90453p to=91536p
-.meas tran tq_ar2_91 when v(xdut.ar2)=0.9 cross=1 from=90453p to=91536p
-.meas tran tq_ar3_91 when v(xdut.ar3)=0.9 cross=1 from=90453p to=91536p
-.meas tran tq_br2_91 when v(xdut.br2)=0.9 cross=1 from=90453p to=91536p
-.meas tran tq_br3_91 when v(xdut.br3)=0.9 cross=1 from=90453p to=91536p
-.meas tran tq_cr_91 when v(xdut.cr)=0.9 cross=1 from=90453p to=91536p
-.meas tran tl_s0_91 when v(xdut.s0)=0.9 cross=last from=90453p to=91536p
-.meas tran tf_s0_91 when v(xdut.s0)=0.9 cross=1 from=90453p to=91536p
-.meas tran tl_s1_91 when v(xdut.s1)=0.9 cross=last from=90453p to=91536p
-.meas tran tf_s1_91 when v(xdut.s1)=0.9 cross=1 from=90453p to=91536p
-.meas tran tl_s2_91 when v(xdut.s2)=0.9 cross=last from=90453p to=91536p
-.meas tran tf_s2_91 when v(xdut.s2)=0.9 cross=1 from=90453p to=91536p
-.meas tran tl_s3_91 when v(xdut.s3)=0.9 cross=last from=90453p to=91536p
-.meas tran tf_s3_91 when v(xdut.s3)=0.9 cross=1 from=90453p to=91536p
-.meas tran tl_c4_91 when v(xdut.c4)=0.9 cross=last from=90453p to=91536p
-.meas tran tf_c4_91 when v(xdut.c4)=0.9 cross=1 from=90453p to=91536p
-.meas tran tq_ar2_92 when v(xdut.ar2)=0.9 cross=1 from=91436p to=92519p
-.meas tran tq_ar3_92 when v(xdut.ar3)=0.9 cross=1 from=91436p to=92519p
-.meas tran tq_br0_92 when v(xdut.br0)=0.9 cross=1 from=91436p to=92519p
-.meas tran tq_br1_92 when v(xdut.br1)=0.9 cross=1 from=91436p to=92519p
-.meas tran tq_br2_92 when v(xdut.br2)=0.9 cross=1 from=91436p to=92519p
-.meas tran tq_br3_92 when v(xdut.br3)=0.9 cross=1 from=91436p to=92519p
-.meas tran tl_s0_92 when v(xdut.s0)=0.9 cross=last from=91436p to=92519p
-.meas tran tf_s0_92 when v(xdut.s0)=0.9 cross=1 from=91436p to=92519p
-.meas tran tl_s1_92 when v(xdut.s1)=0.9 cross=last from=91436p to=92519p
-.meas tran tf_s1_92 when v(xdut.s1)=0.9 cross=1 from=91436p to=92519p
-.meas tran tl_s2_92 when v(xdut.s2)=0.9 cross=last from=91436p to=92519p
-.meas tran tf_s2_92 when v(xdut.s2)=0.9 cross=1 from=91436p to=92519p
-.meas tran tl_s3_92 when v(xdut.s3)=0.9 cross=last from=91436p to=92519p
-.meas tran tf_s3_92 when v(xdut.s3)=0.9 cross=1 from=91436p to=92519p
-.meas tran tl_c4_92 when v(xdut.c4)=0.9 cross=last from=91436p to=92519p
-.meas tran tf_c4_92 when v(xdut.c4)=0.9 cross=1 from=91436p to=92519p
-.meas tran tq_ar3_93 when v(xdut.ar3)=0.9 cross=1 from=92419p to=93502p
-.meas tran tq_br1_93 when v(xdut.br1)=0.9 cross=1 from=92419p to=93502p
-.meas tran tq_br3_93 when v(xdut.br3)=0.9 cross=1 from=92419p to=93502p
-.meas tran tl_s0_93 when v(xdut.s0)=0.9 cross=last from=92419p to=93502p
-.meas tran tf_s0_93 when v(xdut.s0)=0.9 cross=1 from=92419p to=93502p
-.meas tran tl_s1_93 when v(xdut.s1)=0.9 cross=last from=92419p to=93502p
-.meas tran tf_s1_93 when v(xdut.s1)=0.9 cross=1 from=92419p to=93502p
-.meas tran tl_s2_93 when v(xdut.s2)=0.9 cross=last from=92419p to=93502p
-.meas tran tf_s2_93 when v(xdut.s2)=0.9 cross=1 from=92419p to=93502p
-.meas tran tl_s3_93 when v(xdut.s3)=0.9 cross=last from=92419p to=93502p
-.meas tran tf_s3_93 when v(xdut.s3)=0.9 cross=1 from=92419p to=93502p
-.meas tran tl_c4_93 when v(xdut.c4)=0.9 cross=last from=92419p to=93502p
-.meas tran tf_c4_93 when v(xdut.c4)=0.9 cross=1 from=92419p to=93502p
-.meas tran tq_ar0_94 when v(xdut.ar0)=0.9 cross=1 from=93402p to=94485p
-.meas tran tq_ar1_94 when v(xdut.ar1)=0.9 cross=1 from=93402p to=94485p
-.meas tran tq_ar2_94 when v(xdut.ar2)=0.9 cross=1 from=93402p to=94485p
-.meas tran tq_br0_94 when v(xdut.br0)=0.9 cross=1 from=93402p to=94485p
-.meas tran tq_br1_94 when v(xdut.br1)=0.9 cross=1 from=93402p to=94485p
-.meas tran tq_br2_94 when v(xdut.br2)=0.9 cross=1 from=93402p to=94485p
-.meas tran tl_s0_94 when v(xdut.s0)=0.9 cross=last from=93402p to=94485p
-.meas tran tf_s0_94 when v(xdut.s0)=0.9 cross=1 from=93402p to=94485p
-.meas tran tl_s1_94 when v(xdut.s1)=0.9 cross=last from=93402p to=94485p
-.meas tran tf_s1_94 when v(xdut.s1)=0.9 cross=1 from=93402p to=94485p
-.meas tran tl_s2_94 when v(xdut.s2)=0.9 cross=last from=93402p to=94485p
-.meas tran tf_s2_94 when v(xdut.s2)=0.9 cross=1 from=93402p to=94485p
-.meas tran tl_s3_94 when v(xdut.s3)=0.9 cross=last from=93402p to=94485p
-.meas tran tf_s3_94 when v(xdut.s3)=0.9 cross=1 from=93402p to=94485p
-.meas tran tl_c4_94 when v(xdut.c4)=0.9 cross=last from=93402p to=94485p
-.meas tran tf_c4_94 when v(xdut.c4)=0.9 cross=1 from=93402p to=94485p
-.meas tran tq_br1_95 when v(xdut.br1)=0.9 cross=1 from=94385p to=95468p
-.meas tran tl_s0_95 when v(xdut.s0)=0.9 cross=last from=94385p to=95468p
-.meas tran tf_s0_95 when v(xdut.s0)=0.9 cross=1 from=94385p to=95468p
-.meas tran tl_s1_95 when v(xdut.s1)=0.9 cross=last from=94385p to=95468p
-.meas tran tf_s1_95 when v(xdut.s1)=0.9 cross=1 from=94385p to=95468p
-.meas tran tl_s2_95 when v(xdut.s2)=0.9 cross=last from=94385p to=95468p
-.meas tran tf_s2_95 when v(xdut.s2)=0.9 cross=1 from=94385p to=95468p
-.meas tran tl_s3_95 when v(xdut.s3)=0.9 cross=last from=94385p to=95468p
-.meas tran tf_s3_95 when v(xdut.s3)=0.9 cross=1 from=94385p to=95468p
-.meas tran tl_c4_95 when v(xdut.c4)=0.9 cross=last from=94385p to=95468p
-.meas tran tf_c4_95 when v(xdut.c4)=0.9 cross=1 from=94385p to=95468p
-.meas tran tq_ar0_96 when v(xdut.ar0)=0.9 cross=1 from=95368p to=96451p
-.meas tran tq_ar1_96 when v(xdut.ar1)=0.9 cross=1 from=95368p to=96451p
-.meas tran tq_ar3_96 when v(xdut.ar3)=0.9 cross=1 from=95368p to=96451p
-.meas tran tq_br0_96 when v(xdut.br0)=0.9 cross=1 from=95368p to=96451p
-.meas tran tq_br1_96 when v(xdut.br1)=0.9 cross=1 from=95368p to=96451p
-.meas tran tq_br3_96 when v(xdut.br3)=0.9 cross=1 from=95368p to=96451p
-.meas tran tl_s0_96 when v(xdut.s0)=0.9 cross=last from=95368p to=96451p
-.meas tran tf_s0_96 when v(xdut.s0)=0.9 cross=1 from=95368p to=96451p
-.meas tran tl_s1_96 when v(xdut.s1)=0.9 cross=last from=95368p to=96451p
-.meas tran tf_s1_96 when v(xdut.s1)=0.9 cross=1 from=95368p to=96451p
-.meas tran tl_s2_96 when v(xdut.s2)=0.9 cross=last from=95368p to=96451p
-.meas tran tf_s2_96 when v(xdut.s2)=0.9 cross=1 from=95368p to=96451p
-.meas tran tl_s3_96 when v(xdut.s3)=0.9 cross=last from=95368p to=96451p
-.meas tran tf_s3_96 when v(xdut.s3)=0.9 cross=1 from=95368p to=96451p
-.meas tran tl_c4_96 when v(xdut.c4)=0.9 cross=last from=95368p to=96451p
-.meas tran tf_c4_96 when v(xdut.c4)=0.9 cross=1 from=95368p to=96451p
-.meas tran tq_ar0_97 when v(xdut.ar0)=0.9 cross=1 from=96351p to=97434p
-.meas tran tq_ar2_97 when v(xdut.ar2)=0.9 cross=1 from=96351p to=97434p
-.meas tran tq_ar3_97 when v(xdut.ar3)=0.9 cross=1 from=96351p to=97434p
-.meas tran tq_br1_97 when v(xdut.br1)=0.9 cross=1 from=96351p to=97434p
-.meas tran tq_br2_97 when v(xdut.br2)=0.9 cross=1 from=96351p to=97434p
-.meas tran tq_cr_97 when v(xdut.cr)=0.9 cross=1 from=96351p to=97434p
-.meas tran tl_s0_97 when v(xdut.s0)=0.9 cross=last from=96351p to=97434p
-.meas tran tf_s0_97 when v(xdut.s0)=0.9 cross=1 from=96351p to=97434p
-.meas tran tl_s1_97 when v(xdut.s1)=0.9 cross=last from=96351p to=97434p
-.meas tran tf_s1_97 when v(xdut.s1)=0.9 cross=1 from=96351p to=97434p
-.meas tran tl_s2_97 when v(xdut.s2)=0.9 cross=last from=96351p to=97434p
-.meas tran tf_s2_97 when v(xdut.s2)=0.9 cross=1 from=96351p to=97434p
-.meas tran tl_s3_97 when v(xdut.s3)=0.9 cross=last from=96351p to=97434p
-.meas tran tf_s3_97 when v(xdut.s3)=0.9 cross=1 from=96351p to=97434p
-.meas tran tl_c4_97 when v(xdut.c4)=0.9 cross=last from=96351p to=97434p
-.meas tran tf_c4_97 when v(xdut.c4)=0.9 cross=1 from=96351p to=97434p
-.meas tran tq_ar0_98 when v(xdut.ar0)=0.9 cross=1 from=97334p to=98417p
-.meas tran tq_ar2_98 when v(xdut.ar2)=0.9 cross=1 from=97334p to=98417p
-.meas tran tq_br0_98 when v(xdut.br0)=0.9 cross=1 from=97334p to=98417p
-.meas tran tq_br2_98 when v(xdut.br2)=0.9 cross=1 from=97334p to=98417p
-.meas tran tl_s0_98 when v(xdut.s0)=0.9 cross=last from=97334p to=98417p
-.meas tran tf_s0_98 when v(xdut.s0)=0.9 cross=1 from=97334p to=98417p
-.meas tran tl_s1_98 when v(xdut.s1)=0.9 cross=last from=97334p to=98417p
-.meas tran tf_s1_98 when v(xdut.s1)=0.9 cross=1 from=97334p to=98417p
-.meas tran tl_s2_98 when v(xdut.s2)=0.9 cross=last from=97334p to=98417p
-.meas tran tf_s2_98 when v(xdut.s2)=0.9 cross=1 from=97334p to=98417p
-.meas tran tl_s3_98 when v(xdut.s3)=0.9 cross=last from=97334p to=98417p
-.meas tran tf_s3_98 when v(xdut.s3)=0.9 cross=1 from=97334p to=98417p
-.meas tran tl_c4_98 when v(xdut.c4)=0.9 cross=last from=97334p to=98417p
-.meas tran tf_c4_98 when v(xdut.c4)=0.9 cross=1 from=97334p to=98417p
-.meas tran tq_ar1_99 when v(xdut.ar1)=0.9 cross=1 from=98317p to=99400p
-.meas tran tq_ar2_99 when v(xdut.ar2)=0.9 cross=1 from=98317p to=99400p
-.meas tran tq_ar3_99 when v(xdut.ar3)=0.9 cross=1 from=98317p to=99400p
-.meas tran tq_br0_99 when v(xdut.br0)=0.9 cross=1 from=98317p to=99400p
-.meas tran tq_br2_99 when v(xdut.br2)=0.9 cross=1 from=98317p to=99400p
-.meas tran tq_br3_99 when v(xdut.br3)=0.9 cross=1 from=98317p to=99400p
-.meas tran tq_cr_99 when v(xdut.cr)=0.9 cross=1 from=98317p to=99400p
-.meas tran tl_s0_99 when v(xdut.s0)=0.9 cross=last from=98317p to=99400p
-.meas tran tf_s0_99 when v(xdut.s0)=0.9 cross=1 from=98317p to=99400p
-.meas tran tl_s1_99 when v(xdut.s1)=0.9 cross=last from=98317p to=99400p
-.meas tran tf_s1_99 when v(xdut.s1)=0.9 cross=1 from=98317p to=99400p
-.meas tran tl_s2_99 when v(xdut.s2)=0.9 cross=last from=98317p to=99400p
-.meas tran tf_s2_99 when v(xdut.s2)=0.9 cross=1 from=98317p to=99400p
-.meas tran tl_s3_99 when v(xdut.s3)=0.9 cross=last from=98317p to=99400p
-.meas tran tf_s3_99 when v(xdut.s3)=0.9 cross=1 from=98317p to=99400p
-.meas tran tl_c4_99 when v(xdut.c4)=0.9 cross=last from=98317p to=99400p
-.meas tran tf_c4_99 when v(xdut.c4)=0.9 cross=1 from=98317p to=99400p
-.meas tran tq_ar2_100 when v(xdut.ar2)=0.9 cross=1 from=99300p to=100383p
-.meas tran tq_ar3_100 when v(xdut.ar3)=0.9 cross=1 from=99300p to=100383p
-.meas tran tq_br0_100 when v(xdut.br0)=0.9 cross=1 from=99300p to=100383p
-.meas tran tq_br1_100 when v(xdut.br1)=0.9 cross=1 from=99300p to=100383p
-.meas tran tl_s0_100 when v(xdut.s0)=0.9 cross=last from=99300p to=100383p
-.meas tran tf_s0_100 when v(xdut.s0)=0.9 cross=1 from=99300p to=100383p
-.meas tran tl_s1_100 when v(xdut.s1)=0.9 cross=last from=99300p to=100383p
-.meas tran tf_s1_100 when v(xdut.s1)=0.9 cross=1 from=99300p to=100383p
-.meas tran tl_s2_100 when v(xdut.s2)=0.9 cross=last from=99300p to=100383p
-.meas tran tf_s2_100 when v(xdut.s2)=0.9 cross=1 from=99300p to=100383p
-.meas tran tl_s3_100 when v(xdut.s3)=0.9 cross=last from=99300p to=100383p
-.meas tran tf_s3_100 when v(xdut.s3)=0.9 cross=1 from=99300p to=100383p
-.meas tran tl_c4_100 when v(xdut.c4)=0.9 cross=last from=99300p to=100383p
-.meas tran tf_c4_100 when v(xdut.c4)=0.9 cross=1 from=99300p to=100383p
-.meas tran tq_ar1_101 when v(xdut.ar1)=0.9 cross=1 from=100283p to=101366p
-.meas tran tq_br2_101 when v(xdut.br2)=0.9 cross=1 from=100283p to=101366p
-.meas tran tq_cr_101 when v(xdut.cr)=0.9 cross=1 from=100283p to=101366p
-.meas tran tl_s0_101 when v(xdut.s0)=0.9 cross=last from=100283p to=101366p
-.meas tran tf_s0_101 when v(xdut.s0)=0.9 cross=1 from=100283p to=101366p
-.meas tran tl_s1_101 when v(xdut.s1)=0.9 cross=last from=100283p to=101366p
-.meas tran tf_s1_101 when v(xdut.s1)=0.9 cross=1 from=100283p to=101366p
-.meas tran tl_s2_101 when v(xdut.s2)=0.9 cross=last from=100283p to=101366p
-.meas tran tf_s2_101 when v(xdut.s2)=0.9 cross=1 from=100283p to=101366p
-.meas tran tl_s3_101 when v(xdut.s3)=0.9 cross=last from=100283p to=101366p
-.meas tran tf_s3_101 when v(xdut.s3)=0.9 cross=1 from=100283p to=101366p
-.meas tran tl_c4_101 when v(xdut.c4)=0.9 cross=last from=100283p to=101366p
-.meas tran tf_c4_101 when v(xdut.c4)=0.9 cross=1 from=100283p to=101366p
-.meas tran tq_ar0_102 when v(xdut.ar0)=0.9 cross=1 from=101266p to=102349p
-.meas tran tq_ar2_102 when v(xdut.ar2)=0.9 cross=1 from=101266p to=102349p
-.meas tran tq_br0_102 when v(xdut.br0)=0.9 cross=1 from=101266p to=102349p
-.meas tran tq_br2_102 when v(xdut.br2)=0.9 cross=1 from=101266p to=102349p
-.meas tran tq_br3_102 when v(xdut.br3)=0.9 cross=1 from=101266p to=102349p
-.meas tran tq_cr_102 when v(xdut.cr)=0.9 cross=1 from=101266p to=102349p
-.meas tran tl_s0_102 when v(xdut.s0)=0.9 cross=last from=101266p to=102349p
-.meas tran tf_s0_102 when v(xdut.s0)=0.9 cross=1 from=101266p to=102349p
-.meas tran tl_s1_102 when v(xdut.s1)=0.9 cross=last from=101266p to=102349p
-.meas tran tf_s1_102 when v(xdut.s1)=0.9 cross=1 from=101266p to=102349p
-.meas tran tl_s2_102 when v(xdut.s2)=0.9 cross=last from=101266p to=102349p
-.meas tran tf_s2_102 when v(xdut.s2)=0.9 cross=1 from=101266p to=102349p
-.meas tran tl_s3_102 when v(xdut.s3)=0.9 cross=last from=101266p to=102349p
-.meas tran tf_s3_102 when v(xdut.s3)=0.9 cross=1 from=101266p to=102349p
-.meas tran tl_c4_102 when v(xdut.c4)=0.9 cross=last from=101266p to=102349p
-.meas tran tf_c4_102 when v(xdut.c4)=0.9 cross=1 from=101266p to=102349p
-.meas tran tq_ar0_103 when v(xdut.ar0)=0.9 cross=1 from=102249p to=103332p
-.meas tran tq_ar2_103 when v(xdut.ar2)=0.9 cross=1 from=102249p to=103332p
-.meas tran tq_ar3_103 when v(xdut.ar3)=0.9 cross=1 from=102249p to=103332p
-.meas tran tq_br1_103 when v(xdut.br1)=0.9 cross=1 from=102249p to=103332p
-.meas tran tq_br2_103 when v(xdut.br2)=0.9 cross=1 from=102249p to=103332p
-.meas tran tq_br3_103 when v(xdut.br3)=0.9 cross=1 from=102249p to=103332p
-.meas tran tl_s0_103 when v(xdut.s0)=0.9 cross=last from=102249p to=103332p
-.meas tran tf_s0_103 when v(xdut.s0)=0.9 cross=1 from=102249p to=103332p
-.meas tran tl_s1_103 when v(xdut.s1)=0.9 cross=last from=102249p to=103332p
-.meas tran tf_s1_103 when v(xdut.s1)=0.9 cross=1 from=102249p to=103332p
-.meas tran tl_s2_103 when v(xdut.s2)=0.9 cross=last from=102249p to=103332p
-.meas tran tf_s2_103 when v(xdut.s2)=0.9 cross=1 from=102249p to=103332p
-.meas tran tl_s3_103 when v(xdut.s3)=0.9 cross=last from=102249p to=103332p
-.meas tran tf_s3_103 when v(xdut.s3)=0.9 cross=1 from=102249p to=103332p
-.meas tran tl_c4_103 when v(xdut.c4)=0.9 cross=last from=102249p to=103332p
-.meas tran tf_c4_103 when v(xdut.c4)=0.9 cross=1 from=102249p to=103332p
 .end

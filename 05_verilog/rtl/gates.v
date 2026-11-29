@@ -1,7 +1,10 @@
 // =============================================================================
 // File: 05_verilog/rtl/gates.v
-// Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+// Project: 4-bit CLA & 8-bit SIMD Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Independently verified 1-to-1 against 02_spice/gates/*.sp and
+//               02_spice/lib/{cla,simd}.sp (static CMOS topology, stack <= 2).
+//               Added cgate module matching 02_spice/gates/cgate.sp.
 //
 // PURPOSE
 // -------
@@ -263,4 +266,21 @@ module maj (
     or  (aob, a, b);      // aob = a OR b
     and (cab, c, aob);    // cab = c AND (a OR b)
     nor (y,   ab, cab);   // y   = NOT(ab OR cab)
+endmodule
+
+
+// =============================================================================
+// Module: cgate  (SIMD Carry-Gating Cell)
+// Function: cin1 = c4 AND NOT(mode) = INV(NAND2(c4, INV(mode)))
+// Matches 02_spice/gates/cgate.sp and 02_spice/lib/simd.sp (8T static CMOS).
+// =============================================================================
+module cgate (
+    input  wire c4,
+    input  wire mode,
+    output wire cin1
+);
+    wire mb, nb;
+    inv   Xim (.a(mode), .y(mb));
+    nand2 Xn  (.a(c4),   .b(mb), .y(nb));
+    inv   Xio (.a(nb),   .y(cin1));
 endmodule

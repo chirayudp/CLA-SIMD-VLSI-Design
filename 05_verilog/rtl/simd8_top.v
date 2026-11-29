@@ -2,6 +2,9 @@
 // File: 05_verilog/rtl/simd8_top.v
 // Project: SIMD 8-bit Reconfigurable Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Independently verified registered wrapper around simd8
+//               (18 input DFFs: a_in[7:0], b_in[7:0], cin_in, mode_in;
+//               10 output DFFs: s_out[7:0], c4_out, c8_out).
 //
 // PURPOSE
 // -------

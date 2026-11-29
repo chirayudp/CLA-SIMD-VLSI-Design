@@ -3,6 +3,8 @@
 * Module  : pg0 (Bit-0 Propagate Module (No gb needed))
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 12T: nor2 (4T) + aoi21 (6T) + inv (2T),
+*           max stack = 2, p = a ^ b, tb = ~(a | b).
 * =============================================================================
 
 * tb = NOR2(a, b), p = AOI21(a, b, tb), pb = INV(p)

@@ -1,4 +1,11 @@
 
+// =============================================================================
+// File   : 05_verilog/behavioral/cla_4bit.v
+// Module : cla_4bit (Behavioral 4-bit CLA Adder)
+// Course : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
+// Student: Chirayu D P, 2025102013
+// =============================================================================
+
 `timescale 1ns / 1ps
 
 module cla_4bit (

@@ -1,0 +1,37 @@
+Flattening unmatched subcell nor2 in circuit pg (0)(2 instances)
+Flattening unmatched subcell nand2 in circuit pg (0)(2 instances)
+Flattening unmatched subcell inv_5_10 in circuit pg (0)(1 instance)
+Flattening unmatched subcell aoi21 in circuit pg (0)(1 instance)
+
+Class pg (0):  Merged 4 parallel devices.
+Class pg (1):  Merged 4 parallel devices.
+Subcircuit summary:
+Circuit 1: pg                              |Circuit 2: pg                              
+-------------------------------------------|-------------------------------------------
+CMOSN (12->10)                             |CMOSN (12->10)                             
+CMOSP (12->10)                             |CMOSP (12->10)                             
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 6 symmetries.
+
+Subcircuit pins:
+Circuit 1: pg                              |Circuit 2: pg                              
+-------------------------------------------|-------------------------------------------
+pb                                         |pb                                         
+gb                                         |gb                                         
+tb                                         |tb                                         
+p                                          |p                                          
+a                                          |a                                          
+b                                          |b                                          
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pg and pg are equivalent.
+
+Final result: Circuits match uniquely.
+.

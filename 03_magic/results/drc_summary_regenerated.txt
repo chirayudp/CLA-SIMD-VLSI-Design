@@ -1,0 +1,22 @@
+Magic Batch DRC Verification Report (SCN6M_DEEP.09.tech27)
+============================================================
+inv_5_10     : 0 DRC error groups
+inv_10_20    : 0 DRC error groups
+nand2        : 0 DRC error groups
+nor2         : 0 DRC error groups
+aoi21        : 0 DRC error groups
+oai21        : 0 DRC error groups
+aoi22        : 0 DRC error groups
+maj          : 0 DRC error groups
+tg_5_10      : 0 DRC error groups
+tg_10_20     : 0 DRC error groups
+cgate        : 0 DRC error groups
+pg           : 0 DRC error groups
+pg0          : 0 DRC error groups
+sum          : 0 DRC error groups
+carry4       : 0 DRC error groups
+dff          : 0 DRC error groups
+cla4         : 0 DRC error groups
+cla4_reg     : 0 DRC error groups
+cla8         : 0 DRC error groups
+simd8        : 0 DRC error groups

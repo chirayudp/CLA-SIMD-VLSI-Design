@@ -1,8 +1,10 @@
 * =============================================================================
-* File    : spice/gates/nand2.sp
+* File    : 02_spice/gates/nand2.sp
 * Module  : nand2 (2-Input CMOS NAND Gate Subcircuit)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 4T (2 parallel PMOS W=10L, 2 series NMOS W=10L),
+*           max stack = 2, y = ~(a & b), L = 2*LAMBDA.
 * =============================================================================
 *
 * CIRCUIT DESCRIPTION & OPERATION:

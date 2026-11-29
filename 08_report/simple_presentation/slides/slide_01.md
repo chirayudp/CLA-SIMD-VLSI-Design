@@ -44,9 +44,9 @@ Layout:
   - Main Title (Bold, 38pt): "Design and Physical Implementation of a Registered 4-Bit CLA with 8-Bit SIMD Reconfigurability"
   - Subtitle (20pt, Light Gray #94A3B8): "Transistor-Level SPICE Design, MAGIC Layout, and Verilog RTL Implementation in TSMC 180nm CMOS"
 - Middle Section (3-card horizontal grid representing the 3 assignment parts):
-  - Card 1: "PART I: 4-Bit Registered CLA" -> SPICE Transistor Sizing, Stack <= 2 Logic, MAGIC Layouts, DRC/LVS Clean
+  - Card 1: "PART I: 4-Bit Registered CLA" -> SPICE Transistor Sizing, Stack <= 2 Logic, MAGIC Layouts
   - Card 2: "PART II: 8-Bit SIMD Reconfigurable" -> 8T Carry-Gating Cell, Dual 4-bit / Single 8-bit Modes, PPA Comparison
-  - Card 3: "PART III: Verilog & FPGA" -> Structural Verilog (1:1 with SPICE), Exhaustive Testbenches, Spartan-7 Status
+  - Card 3: "PART III: Verilog & FPGA" -> Structural Verilog (1:1 with SPICE), Exhaustive Testbenches, Spartan-7 Target
 - Bottom Section:
   - Student: Chirayu D P (Roll: 2025102013)
   - Institution: IIIT Hyderabad | Instructor: Prof. Abhishek Srivastava | Date: November 2026

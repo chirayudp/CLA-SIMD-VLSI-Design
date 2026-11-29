@@ -3,48 +3,43 @@
 - **SLIDE NUMBER**: 11
 - **SLIDE TITLE**: Part III: Structural & Behavioral Verilog RTL
 - **PURPOSE**: Present the Verilog RTL implementation, demonstrating 1-to-1 structural equivalence with SPICE subcircuits and golden comparison against behavioral models.
-- **KEY MESSAGE**: Structural Verilog models reproduce our SPICE transistor netlists instance-by-instance and port-by-port, verified against behavioral golden models in self-checking testbenches.
+- **KEY MESSAGE**: Structural Verilog models in `05_verilog/rtl/` were verified and updated to match our SPICE transistor netlists instance-by-instance and port-by-port, alongside behavioral models in `05_verilog/behavioral/`.
 
 ---
 
 ### CONTENT TO INCLUDE
 - **Structural RTL Hierarchy (`05_verilog/rtl/`)**:
-  - `gates.v`: Primitive gate modules matching SPICE cell interfaces (`inv`, `nand2`, `nor2`, `aoi21`, `oai21`, `aoi22`, `maj`).
-  - `pg.v`: Transmit/Generate module implementing $g_i = a_i \cdot b_i$ and $t_i = a_i + b_i$.
-  - `carry4.v`: Lookahead carry generator matching `02_spice/cla/carry4.sp`.
-  - `sum.v`: Sum module implementing $s_i = p_i \oplus c_i$ using AOI22 gates.
-  - `dff.v`: Positive-edge triggered D flip-flop with reset.
+  - `gates.v`: Primitive gate modules matching SPICE cell interfaces (`inv`, `nand2`, `nor2`, `aoi21`, `oai21`, `aoi22`, `maj`, `cgate`).
+  - `pg.v`: Transmit/Generate modules (`pg` and `pg0`) matching `pg.sp` and `pg0.sp`.
+  - `carry4.v`: Two-level CLA carry generator matching `02_spice/cla/carry4.sp` 1-to-1.
+  - `sum.v`: Sum module implementing $s_i = p_i \oplus c_i$ using single-stage `aoi22` gates matching `02_spice/cla/sum.sp`.
+  - `dff.v`: Positive-edge triggered D flip-flop.
   - `cla4_top.v` & `simd8_top.v`: Top-level registered modules matching SPICE integration netlists.
 - **1-to-1 Equivalence with SPICE**:
-  - Every SPICE subcircuit instance (`X_inst`) corresponds to an identical Verilog module instantiation with identical pin order.
-  - No behavioral shortcuts used inside structural modules—gate primitives reflect actual transistor topology.
-- **Behavioral Golden Reference Model (`05_verilog/behavioral/`)**:
-  - Pure algorithmic Verilog using continuous assignment:
-    ```verilog
-    assign {c4, sum} = a + b + cin;
-    ```
-  - Modeled both monolithic 8-bit mode and dual 4-bit mode for automated cross-checking.
+  - Every SPICE subcircuit instance corresponds to a Verilog module instantiation with matching pin order and logic decomposition.
+- **Behavioral Reference Model (`05_verilog/behavioral/`)**:
+  - Algorithmic Verilog model (`assign {c4, sum} = a + b + cin;` and dual-mode SIMD logic) used as a golden reference for automated checking.
 
 ---
 
 ### SOURCE CODE SNIPPET
 ```verilog
 // Structural carry-lookahead equation matching 02_spice/cla/carry4.sp
-aoi21_gate u_aoi_c3 (.a(g21), .b(t21), .c(c0), .y(c3_bar));
-inv_gate   u_inv_c3 (.a(c3_bar), .y(c3));
-oai21_gate u_oai_c4 (.a(g32_bar), .b(t32_bar), .c(c2_bar), .y(c4));
+aoi21 u_aoi_c3 (.a(g21), .b(t21), .c(c0), .y(c3_bar));
+inv   u_inv_c3 (.a(c3_bar), .y(c3));
+oai21 u_oai_c4 (.a(g32_bar), .b(t32_bar), .c(c2_bar), .y(c4));
 ```
 
 ---
 
 ### SPEAKER NOTES
-"Slide 11 moves to Part III of the project: Verilog RTL modeling. Rather than writing high-level behavioral adders using plus operators, we built structural Verilog models that mirror our SPICE transistor netlists gate-for-gate. In `05_verilog/rtl/gates.v`, we implemented modules for every cell in our library, and hierarchically wired them together exactly as in our SPICE subcircuits. Simultaneously, we created high-level behavioral models in `05_verilog/behavioral/` to serve as a golden reference for automated functional cross-checking."
+"Slide 11 moves to Part III of the project: Verilog RTL modeling. We built structural Verilog models that mirror our SPICE transistor netlists gate-for-gate. In `05_verilog/rtl/gates.v`, we define modules for every cell in our library including `cgate`, and wire them through `pg.v`, `carry4.v`, `sum.v`, `cla4.v`, and `simd8.v` to match our SPICE subcircuits 1-to-1. In parallel, `05_verilog/behavioral/` provides the golden behavioral models requested in the assignment."
 
 ---
 
 ### LIKELY FOLLOW-UP QUESTIONS & ANSWERS
-- **Q**: *Why did you implement both structural and behavioral Verilog models?*
-- **A**: The behavioral model provides a gold standard to verify logical correctness, while the structural model mirrors the exact gate-level netlist of our physical transistor implementation, ensuring that the Verilog simulations directly reflect our SPICE hardware architecture.
+- **Q**: *Why implement both structural and behavioral Verilog models?*
+- **A**: The assignment specifies behavioral Verilog, and the behavioral model also provides a golden reference, while the structural model mirrors the exact gate-level hierarchy of our SPICE implementation.
 
 ---
 
@@ -60,22 +55,22 @@ Layout:
   - Key Bullets:
     * 1-to-1 Mapping: Structural modules in 05_verilog/rtl/ replicate SPICE subcircuits instance-for-instance.
     * Modular Hierarchy:
-      - gates.v: Primitive cell models (inv, nand2, nor2, aoi21, oai21, aoi22, maj)
-      - pg.v: Bitwise transmit (ti = ai | bi) and generate (gi = ai & bi)
-      - carry4.v: Carry generator matching carry4.sp
-      - sum.v: Single-stage AOI22 sum generator
-      - simd8.v: Top-level 8-bit SIMD module with carry_gate
-    * Golden Behavioral Model (05_verilog/behavioral/):
-      - Pure algorithmic reference used for self-checking automated verification.
+      - gates.v: Primitive cell models (inv, nand2, nor2, aoi21, oai21, aoi22, maj, cgate)
+      - pg.v: Bitwise transmit/generate (pg and pg0)
+      - carry4.v: 2-level CLA carry generator matching carry4.sp
+      - sum.v: Single-stage AOI22 sum generator matching sum.sp
+      - simd8.v: Top-level 8-bit SIMD module with cgate
+    * Behavioral Model (05_verilog/behavioral/):
+      - Algorithmic reference used for verification and assignment Part III deliverables.
 - Right Column (50% width): Side-by-Side Code Comparison Card.
   - Header: "SPICE Subcircuit vs. Structural Verilog (carry4)"
   - Top Code Container (SPICE .sp):
-    "Xaoi3 G21 T21 c0 c3_bar aoi21
-     Xinv3 c3_bar c3 inv
-     Xoai4 G32_bar T32_bar c2_bar c4 oai21"
+    "Xaoi_c3 G21 T21 c0 c3_bar aoi21
+     Xinv_c3 c3_bar c3 inv
+     Xoai_c4 G32_bar T32_bar c2_bar c4 oai21"
   - Bottom Code Container (Verilog .v):
-    "aoi21_gate u_aoi_c3 (.a(g21), .b(t21), .c(c0), .y(c3_bar));
-     inv_gate   u_inv_c3 (.a(c3_bar), .y(c3));
-     oai21_gate u_oai_c4 (.a(g32_bar), .b(t32_bar), .c(c2_bar), .y(c4));"
+    "aoi21 u_aoi_c3 (.a(g21), .b(t21), .c(c0), .y(c3_bar));
+     inv   u_inv_c3 (.a(c3_bar), .y(c3));
+     oai21 u_oai_c4 (.a(g32_bar), .b(t32_bar), .c(c2_bar), .y(c4));"
   - Caption: "Figure: Direct 1-to-1 mapping between SPICE transistor subcircuits and structural Verilog."
 ```

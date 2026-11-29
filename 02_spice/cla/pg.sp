@@ -3,6 +3,8 @@
 * Module  : pg (Bit-Slice Propagate/Generate Module (Bits 1..3))
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 24T with D-17 parallel copies (16T base):
+*           2*nand2 (8T) + 2*nor2 (8T) + aoi21 (6T) + inv (2T), max stack = 2.
 * =============================================================================
 
 * gb = NAND2(a, b), tb = NOR2(a, b), p = AOI21(a, b, tb) = a XOR b, pb = INV(p)

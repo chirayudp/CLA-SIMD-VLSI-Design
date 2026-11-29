@@ -1,0 +1,28 @@
+Flattening unmatched subcell aoi22 in circuit sum (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: sum                             |Circuit 2: sum                             
+-------------------------------------------|-------------------------------------------
+CMOSN (4)                                  |CMOSN (4)                                  
+CMOSP (4)                                  |CMOSP (4)                                  
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sum                             |Circuit 2: sum                             
+-------------------------------------------|-------------------------------------------
+s                                          |s                                          
+pb                                         |pb                                         
+cb                                         |cb                                         
+p                                          |p                                          
+c                                          |c                                          
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sum and sum are equivalent.
+
+Final result: Circuits match uniquely.
+.

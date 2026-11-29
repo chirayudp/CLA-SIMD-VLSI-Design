@@ -1,3 +1,14 @@
+# =============================================================================
+# File: 06_fpga/scripts/build.tcl
+# Project: Reconfigurable 8-Bit SIMD CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+# Student: Chirayu D P, 2025102013
+# Target: Xilinx Spartan-7 XC7S50-CSGA324-1 (xc7s50csga324-1, 100 MHz / 10 ns)
+# Verification: Independently verified & updated RTL source lists (added
+#               gates.v, pg.v, carry4.v, sum.v) and PASS/FAIL log matcher.
+# Status: Vivado 2025.2 batch synthesis, post-synthesis functional sim, and
+#         place-and-route implementation verified. Physical board bitstream
+#         programming and oscilloscope testing remain BLOCKED (no hardware).
+# =============================================================================
 # One-command Vivado flow for both tops (cla4_top, simd8_top).
 #   vivado -mode batch -source scripts/build.tcl        (run from 06_fpga)
 # Per top: behavioural simulation, synthesis, post-synthesis reports,
@@ -42,8 +53,9 @@ proc sim_result {proj_dir top kind dst} {
     if {[llength $logs] == 0} { return "no simulate.log found" }
     file copy -force [lindex $logs 0] $dst
     set fh [open $dst r]; set txt [read $fh]; close $fh
+    if {[regexp -line {\[(?:PASS|FAIL)\].*$} $txt line]} { return $line }
     if {[regexp -line {RESULT.*$} $txt line]} { return $line }
-    return "no RESULT line in log"
+    return "no PASS/FAIL or RESULT line in log"
 }
 
 proc timing_numbers {stage} {
@@ -146,8 +158,8 @@ proc m3_build {top tb rtl_files} {
     close_project
 }
 
-if {[catch { m3_build cla4_top  tb_cla4_top  {cla4.v dff.v cla4_top.v} } err]} { m3_note "  cla4_top: FLOW ERROR ($err)"; catch { close_project } }
-if {[catch { m3_build simd8_top tb_simd8_top {cla4.v simd8.v dff.v simd8_top.v} } err]} { m3_note "  simd8_top: FLOW ERROR ($err)"; catch { close_project } }
+if {[catch { m3_build cla4_top  tb_cla4_top  {gates.v pg.v carry4.v sum.v cla4.v dff.v cla4_top.v} } err]} { m3_note "  cla4_top: FLOW ERROR ($err)"; catch { close_project } }
+if {[catch { m3_build simd8_top tb_simd8_top {gates.v pg.v carry4.v sum.v cla4.v simd8.v dff.v simd8_top.v} } err]} { m3_note "  simd8_top: FLOW ERROR ($err)"; catch { close_project } }
 
 m3_note ""
 m3_note "DONE. Reports are in $out_dir"

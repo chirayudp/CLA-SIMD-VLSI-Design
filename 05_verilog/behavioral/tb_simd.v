@@ -1,3 +1,10 @@
+// =============================================================================
+// File   : 05_verilog/behavioral/tb_simd.v
+// Module : tb_simd (Exhaustive Behavioral SIMD8 Testbench)
+// Course : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
+// Student: Chirayu D P, 2025102013
+// =============================================================================
+
 `timescale 1ns / 1ps
 
 module tb_simd;

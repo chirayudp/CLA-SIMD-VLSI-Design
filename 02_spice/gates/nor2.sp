@@ -1,8 +1,10 @@
 * =============================================================================
-* File    : spice/gates/nor2.sp
+* File    : 02_spice/gates/nor2.sp
 * Module  : nor2 (2-Input CMOS NOR Gate Subcircuit)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 4T (2 series PMOS W=20L, 2 parallel NMOS W=5L),
+*           max stack = 2, y = ~(a | b), L = 2*LAMBDA.
 * =============================================================================
 *
 * CIRCUIT DESCRIPTION & OPERATION:

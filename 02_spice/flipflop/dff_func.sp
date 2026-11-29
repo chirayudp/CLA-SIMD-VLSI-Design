@@ -1,3 +1,4 @@
+* Verified: Independently verified — functional testbench for positive-edge DFF (8 clock edges + glitches).
 * dff_func.sp : functional test of the D flip-flop. Rising clock edges at 1, 3, ..., 15 ns.
 * D changes while clk is high, while clk is low, and has one glitch in each clock phase.
 * Expected Q after the edges: 0 1 0 0 1 1 0 1

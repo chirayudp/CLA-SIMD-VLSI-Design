@@ -11,12 +11,12 @@ M1002 gnd a y Gnd nfet w=0.45u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
 M1003 a_17_44# a vdd vdd pfet w=1.8u l=0.18u
 +  ad=0p pd=0u as=1.458p ps=5.22u
-C0 y a 0.09fF
+C0 a vdd 0.06fF
 C1 y b 0.16fF
-C2 vdd a 0.06fF
-C3 vdd b 0.06fF
+C2 y a 0.09fF
+C3 y vdd 0.02fF
 C4 y gnd 0.05fF
-C5 vdd y 0.02fF
+C5 b vdd 0.06fF
 C6 gnd Gnd 0.09fF
 C7 y Gnd 0.20fF
 C8 b Gnd 0.26fF

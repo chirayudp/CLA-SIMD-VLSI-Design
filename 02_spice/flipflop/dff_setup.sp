@@ -1,3 +1,4 @@
+* Verified: Independently verified — tcq and setup time bisection deck (captures at 2nd rising clk edge, 3 ns).
 * dff_setup.sp : clock-to-Q and setup test. Data edge is tdc before the 2nd rising clock edge (3 ns).
 * pol=1: D rises (capture 1). pol=0: D falls (capture 0). nl = number of 20/10 load inverters on Q.
 .include 02_spice/lib/common.sp

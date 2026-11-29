@@ -1,7 +1,10 @@
 // =============================================================================
 // File: 05_verilog/tb/tb_cla4.v
-// Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+// Project: 4-bit CLA & 8-bit SIMD Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Static testbench review completed (512-vector exhaustive check
+//               + negative self-check). Live iverilog/vvp execution BLOCKED by
+//               run_command permission timeout in this session.
 //
 // PURPOSE
 // -------

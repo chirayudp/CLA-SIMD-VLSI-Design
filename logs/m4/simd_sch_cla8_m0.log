@@ -1,5 +1,5 @@
 Note: No compatibility mode selected!
-Circuit: * simd_func_sch_cla8_m0.sp : part ii cla8 (sch), vector every 1500 ps, written by run_simd.py
+Circuit: * simd_tpd_sch_cla8_m0.sp : part ii cla8 (sch), vector every 1500 ps, written by run_simd.py
 Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
 Initial Transient Solution
 --------------------------
@@ -1681,13 +1681,13 @@ tl_s6_88            =   1.33282e-07
 tl_s7_88            =   1.33372e-07
 tl_c4_88            =   1.33359e-07
 tl_c8_88            =   1.33280e-07
-Total analysis time (seconds) = 22.42
-Total elapsed time (seconds) = 22.515 
-Total DRAM available = 15692.535 MB.
-DRAM currently available =  729.730 MB.
-Maximum ngspice program size =   39.285 MB.
-Current ngspice program size =   22.453 MB.
-Shared ngspice pages =   10.617 MB.
+Total analysis time (seconds) = 23.231
+Total elapsed time (seconds) = 23.325 
+Total DRAM available = 15692.531 MB.
+DRAM currently available =  663.168 MB.
+Maximum ngspice program size =   39.230 MB.
+Current ngspice program size =   22.238 MB.
+Shared ngspice pages =   10.402 MB.
 Text (code) pages =    6.156 MB.
 Stack = 0 bytes.
-Library pages =   20.023 MB.
+Library pages =   19.965 MB.

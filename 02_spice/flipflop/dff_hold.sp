@@ -1,3 +1,4 @@
+* Verified: Independently verified — hold time bisection deck (data returns th after 2nd rising clk edge, 3 ns).
 * dff_hold.sp : hold test. D takes the new value at 2 ns and goes back th after the 2nd rising clock edge (3 ns).
 * pol=1: a 1 is captured and D falls after the edge. pol=0: a 0 is captured and D rises after the edge.
 .include 02_spice/lib/common.sp

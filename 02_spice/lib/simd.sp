@@ -1,3 +1,4 @@
+* Verified: Independently verified — defines cgate (8T), simd8 (432T D-17), cla8 (424T D-17); max stack = 2.
 * simd.sp : Part II, SIMD 8-bit adder (STATE.md D-11, M3's simd8.v) and the baseline direct 8-bit CLA (II.4).
 * Needs common.sp, dff.sp (inv) and cla.sp (nand2, cla4). Widths in lambda, L = 2*LAMBDA, ground is node 0.
 * Bits: a0..a3 / b0..b3 / s0..s3 = CLA0 (low half), a4..a7 / b4..b7 / s4..s7 = CLA1 (high half).

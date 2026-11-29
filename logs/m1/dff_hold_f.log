@@ -2,7 +2,7 @@
 Note: No compatibility mode selected!
 
 
-Circuit: * dff_hold.sp : hold test. d takes the new value at 2 ns and goes back th after the 2nd rising clock edge (3 ns).
+Circuit: * verified: independently verified — hold time bisection deck (data returns th after 2nd rising clk edge, 3 ns).
 
 Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
 
@@ -38,17 +38,17 @@ thm                 =  2.446000e-11 targ=  3.024460e-09 trig=  3.000000e-09
 qend                =  -3.599759e-08
 
 
-Total analysis time (seconds) = 0.079
+Total analysis time (seconds) = 0.088
 
-Total elapsed time (seconds) = 0.081 
+Total elapsed time (seconds) = 0.092 
 
-Total DRAM available = 15692.535 MB.
-DRAM currently available = 1282.094 MB.
-Maximum ngspice program size =   29.629 MB.
-Current ngspice program size =   12.730 MB.
+Total DRAM available = 15692.531 MB.
+DRAM currently available =  954.457 MB.
+Maximum ngspice program size =   29.637 MB.
+Current ngspice program size =   12.719 MB.
 
-Shared ngspice pages =   10.441 MB.
+Shared ngspice pages =   10.469 MB.
 Text (code) pages =    6.156 MB.
 Stack = 0 bytes.
-Library pages =   10.367 MB.
+Library pages =   10.371 MB.
 

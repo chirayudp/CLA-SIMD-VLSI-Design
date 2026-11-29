@@ -1,3 +1,10 @@
+// =============================================================================
+// File   : 05_verilog/behavioral/simd_adder_8bit.v
+// Module : simd_adder_8bit (Behavioral 8-bit Reconfigurable SIMD CLA Adder)
+// Course : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
+// Student: Chirayu D P, 2025102013
+// =============================================================================
+
 `timescale 1ns / 1ps
 
 module simd_adder_8bit (

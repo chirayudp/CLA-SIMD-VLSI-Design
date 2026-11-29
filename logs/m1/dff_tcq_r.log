@@ -2,7 +2,7 @@
 Note: No compatibility mode selected!
 
 
-Circuit: * dff_setup.sp : clock-to-q and setup test. data edge is tdc before the 2nd rising clock edge (3 ns).
+Circuit: * verified: independently verified — tcq and setup time bisection deck (captures at 2nd rising clk edge, 3 ns).
 
 Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
 
@@ -38,17 +38,17 @@ tdcm                =  8.000000e-10 targ=  3.000000e-09 trig=  2.200000e-09
 qend                =  1.800000e+00
 
 
-Total analysis time (seconds) = 0.074
+Total analysis time (seconds) = 0.061
 
-Total elapsed time (seconds) = 0.077 
+Total elapsed time (seconds) = 0.064 
 
-Total DRAM available = 15692.535 MB.
-DRAM currently available = 1300.410 MB.
-Maximum ngspice program size =   29.625 MB.
-Current ngspice program size =   12.719 MB.
+Total DRAM available = 15692.531 MB.
+DRAM currently available =  259.668 MB.
+Maximum ngspice program size =   29.637 MB.
+Current ngspice program size =   12.594 MB.
 
-Shared ngspice pages =   10.430 MB.
+Shared ngspice pages =   10.344 MB.
 Text (code) pages =    6.156 MB.
 Stack = 0 bytes.
-Library pages =   10.363 MB.
+Library pages =   10.371 MB.
 

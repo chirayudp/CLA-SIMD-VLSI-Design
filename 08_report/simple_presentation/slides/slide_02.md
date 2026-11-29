@@ -55,7 +55,7 @@ Layout:
     1. "Part I: 4-Bit Registered CLA (40 Marks)"
        - SPICE transistor sizing & characterization
        - DFF setup/hold measurement via bisection
-       - Full MAGIC standard cell layouts (DRC 0, LVS Match)
+       - Full MAGIC standard cell layouts (DRC & LVS status: [TO BE MEASURED])
     2. "Part II: 8-Bit SIMD Architecture (30 Marks)"
        - 8T static carry-gating cell: Cin1 = C4 AND NOT(SIMD_MODE)
        - Mode 0 (8-bit) and Mode 1 (dual 4-bit) SPICE validation

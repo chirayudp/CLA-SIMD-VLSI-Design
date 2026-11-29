@@ -1,7 +1,9 @@
 // =============================================================================
 // File: 05_verilog/rtl/pg.v
-// Project: 4-bit CLA Adder, EC2.201 VLSI Design, IIIT Hyderabad
+// Project: 4-bit CLA & 8-bit SIMD Adder, EC2.201 VLSI Design, IIIT Hyderabad
 // Student: Chirayu D P, 2025102013
+// Verification: Independently verified 1-to-1 against 02_spice/cla/pg.sp and
+//               02_spice/cla/pg0.sp. Added pg0 for bit 0 matching pg0.sp.
 //
 // PURPOSE
 // -------
@@ -96,4 +98,23 @@ module pg (
     //   INV gate: pb = NOT(p) = NOT(a XOR b) = XNOR(a,b)
     inv   Xi (p, pb);
 
+endmodule
+
+
+// =============================================================================
+// Module: pg0  (Bit-0 Propagate Block — no gb needed)
+// Matches 02_spice/cla/pg0.sp:
+//   tb = NOR2(a, b), p = AOI21(a, b, tb), pb = INV(p)
+// Bit 0 carry c1 is computed directly from (a0, b0, c0) by MAJ in carry4.
+// =============================================================================
+module pg0 (
+    input  wire a,
+    input  wire b,
+    output wire tb,
+    output wire p,
+    output wire pb
+);
+    nor2  Xt (.a(a), .b(b), .y(tb));
+    aoi21 Xp (.a(a), .b(b), .c(tb), .y(p));
+    inv   Xi (.a(p), .y(pb));
 endmodule

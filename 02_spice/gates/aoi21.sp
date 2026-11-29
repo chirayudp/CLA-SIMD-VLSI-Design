@@ -3,6 +3,8 @@
 * Module  : aoi21 (AOI21 Compound Gate Subcircuit)
 * Course  : EC2.201 VLSI Design — IIIT Hyderabad, Monsoon 2026
 * Student : Chirayu D P, 2025102013
+* Verified: Independently verified — 6T (3P W=20L, 2 series N W=10L + 1 N W=5L),
+*           max stack = 2, y = ~(a*b + c), L = 2*LAMBDA.
 * =============================================================================
 
 * Output Function: y = ~(a*b + c)

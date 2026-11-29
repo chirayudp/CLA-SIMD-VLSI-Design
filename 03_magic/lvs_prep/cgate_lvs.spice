@@ -1,0 +1,35 @@
+* NGSPICE file created from cgate.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt nand2 vdd gnd a b y
+M1000 a_17_10# a gnd gnd CMOSN w=0.9u l=0.18u
++  ad=1.134p pd=4.32u as=0.729p ps=3.42u
+M1001 y b vdd vdd CMOSP w=0.9u l=0.18u
++  ad=1.458p pd=6.84u as=1.134p ps=4.32u
+M1002 vdd a y vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 y b a_17_10# gnd CMOSN w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0p ps=0u
+.ends
+
+.subckt inv_5_10 vdd gnd a y
+M1000 y a gnd gnd CMOSN w=0.45u l=0.18u
++  ad=0.3645p pd=2.52u as=0.3645p ps=2.52u
+M1001 y a vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.729p ps=3.42u
+.ends
+
+.subckt inv_10_20 vdd gnd a y
+M1000 y a gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.729p ps=3.42u
+M1001 y a vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.458p ps=5.22u
+.ends
+
+.subckt cgate c4 mode cin1 vdd gnd
+Xxn vdd gnd c4 mb nb nand2
+Xxim vdd gnd mode mb inv_5_10
+Xxio vdd gnd nb cin1 inv_10_20
+.ends
+

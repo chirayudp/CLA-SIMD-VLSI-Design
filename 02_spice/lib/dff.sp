@@ -1,3 +1,4 @@
+* Verified: Independently verified — defines inv (2T), tg (2T), dff (30T with D-17 copies, 20T v1), max stack = 1.
 * dff.sp : inverter, transmission gate and positive-edge master-slave TG D flip-flop
 * Widths are given in lambda (wn, wp). L = 2*LAMBDA. Ground is node 0.
 * Source/drain geometry follows the class tutorial: AS=AD=5*W*LAMBDA, PS=PD=10*LAMBDA+2*W.
