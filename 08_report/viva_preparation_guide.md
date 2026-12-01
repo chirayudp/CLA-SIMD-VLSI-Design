@@ -37,7 +37,13 @@
 
 ## 3. Blocked Hardware Tasks
 
-- **Physical Spartan-7 FPGA Hardware & Oscilloscope Verification**: Requires physical access to the allocated RealDigital Boolean (`xc7s50csga324-1`) board and lab oscilloscope to verify pin mapping against the lab master XDC, generate the `.bit` file, program the FPGA, and record oscilloscope waveforms.
+- **Physical Spartan-7 FPGA Hardware, Oscilloscope & Logic Analyzer Verification**: Bitstreams (`06_fpga/vivado_out/cla4_top.bit`, `simd8_top.bit`) are generated and DRC-clean via `06_fpga/scripts/gen_bitstream.tcl`. Physical board pin check against the lab master XDC, FPGA programming via Hardware Manager, oscilloscope waveform capture, and 8-channel 24 MHz USB logic analyzer traces (`work/w5_fpga/HARDWARE_VALIDATION_PLAN.md`) remain **BLOCKED** pending physical lab hardware access.
+
+## 3A. Phase 2 Engineering Deep-Dives (`08_report/` & `work/`)
+
+- [`08_report/CLA4_GATE_DIAGRAM.md`](file:///home/chirayudp/designs/cla_simd_project/08_report/CLA4_GATE_DIAGRAM.md): Complete 1-to-1 gate-level diagram and netlist cross-reference of `cla4_reg`.
+- [`08_report/OPTIMIZATION_JUSTIFICATION.md`](file:///home/chirayudp/designs/cla_simd_project/08_report/OPTIMIZATION_JUSTIFICATION.md): Consolidated evidence from T1 (`work/w1_logic_opt/`), T2 (`work/w2_timing/`), T3 (`work/w3_undervoltage/`), and T4 (`work/w4_magic/`).
+- [`08_report/VIVA_QA_BANK.md`](file:///home/chirayudp/designs/cla_simd_project/08_report/VIVA_QA_BANK.md): Comprehensive 30-question viva Q&A bank grounded in local simulation and physical verification measurements.
 
 ---
 

@@ -1,0 +1,36 @@
+Running Task T1 Logic & Architecture Optimization Benchmarks (TSMC 180nm, 1.8V, 27C, 50ps slew, 20L/10L loads)...
+
+=== COMPARISON 1: XOR Alternatives ===
+  static_10t (10T, stack=2): Bool=PASS (9/9, neg=9/9) | tpLH_max=172.37 ps, tpHL_max=185.30 ps, tpd_worst=185.30 ps, Pavg= 31.39 uW
+  tg_8t      ( 8T, stack=1): Bool=PASS (9/9, neg=9/9) | tpLH_max=127.50 ps, tpHL_max=103.74 ps, tpd_worst=127.50 ps, Pavg= 21.04 uW
+  cmos_12t   (12T, stack=2): Bool=PASS (9/9, neg=9/9) | tpLH_max=133.96 ps, tpHL_max=122.30 ps, tpd_worst=133.96 ps, Pavg= 31.90 uW
+
+=== COMPARISON 2: Carry-Generation Alternatives ===
+  maj_inv        (12T, stack=2): Bool=PASS (15/15, neg=15/15) | tpLH_max=139.70 ps, tpHL_max=162.57 ps, tpd_worst=162.57 ps, Pavg= 23.41 uW
+  maj_raw        (10T, stack=2): Bool=PASS (15/15, neg=15/15) | tpLH_max=118.73 ps, tpHL_max= 84.30 ps, tpd_worst=118.73 ps, Pavg= 19.83 uW
+  oai21_decomp   (16T, stack=2): Bool=PASS (15/15, neg=15/15) | tpLH_max=172.72 ps, tpHL_max=163.00 ps, tpd_worst=172.72 ps, Pavg= 26.19 uW
+  nand2_only     (24T, stack=2): Bool=PASS (15/15, neg=15/15) | tpLH_max=238.73 ps, tpHL_max=193.60 ps, tpd_worst=238.73 ps, Pavg= 29.07 uW
+
+=== COMPARISON 3: Propagate (P=A^B) vs Carry-Transfer (T=A+B) ===
+  1-bit carry1_t (16T): Bool=PASS (15/15, neg=15/15) | tpLH_max=172.81 ps, tpHL_max=156.30 ps, tpd_worst=172.81 ps, Pavg= 26.25 uW
+  1-bit carry1_p (24T): Bool=PASS (15/15, neg=15/15) | tpLH_max=307.15 ps, tpHL_max=321.40 ps, tpd_worst=321.40 ps, Pavg= 39.41 uW
+  4-bit cla4_t  (212T, stack=2): 512-vec=PASS (2560/2560, neg=2560/2560) | tpLH_max=483.80 ps, tpHL_max=455.80 ps, tpd_worst=483.80 ps [s3 7,A,0->B,3,1], Pavg=328.02 uW
+  4-bit cla4_p  (206T, stack=2): 512-vec=PASS (2560/2560, neg=2560/2560) | tpLH_max=661.40 ps, tpHL_max=647.90 ps, tpd_worst=661.40 ps [s3 7,A,0->B,3,1], Pavg=327.98 uW
+
+=== COMPARISON 4: 4-Bit Adder Architectures ===
+  rca4       (130T, stack=2): 512-vec=PASS (2560/2560, neg=2560/2560) | tpLH_max=745.80 ps, tpHL_max=798.50 ps, tpd_worst=798.50 ps [c4 F,1,0->F,0,0], Pavg=197.54 uW, PDP=157.73 fJ
+  cla4_exp   (152T, stack=5): 512-vec=PASS (2560/2560, neg=2560/2560) | tpLH_max=698.81 ps, tpHL_max=660.48 ps, tpd_worst=698.81 ps [c4 F,0,0->F,0,1], Pavg=253.31 uW, PDP=177.02 fJ
+  cla4_grp   (212T, stack=2): 512-vec=PASS (2560/2560, neg=2560/2560) | tpLH_max=483.90 ps, tpHL_max=456.20 ps, tpd_worst=483.90 ps [s3 7,A,0->B,3,1], Pavg=288.85 uW, PDP=139.77 fJ
+
+=== COMPARISON 5: SIMD Carry-Gating Alternatives ===
+  Gate cgate_8t   (8T, stack=2): Bool=PASS (9/9, neg=9/9) | tpLH_max=131.20 ps, tpHL_max=139.24 ps, tpd_worst=139.24 ps, Pavg= 17.29 uW
+  Gate nor2_4t    (4T, stack=2): Bool=PASS (9/9, neg=9/9) | tpLH_max= 78.98 ps, tpHL_max= 71.30 ps, tpd_worst= 78.98 ps, Pavg=  9.60 uW
+  Gate tgmux_5t   (5T, stack=1): Bool=PASS (9/9, neg=9/9) | tpLH_max= 38.70 ps, tpHL_max= 34.14 ps, tpd_worst= 38.70 ps, Pavg=  4.62 uW
+  SIMD8 simd8_cgate m0 (432T): Bool=PASS (340/340, neg=340/340) | Cin0->S7=808.71 ps, worst_tpd=929.10 ps [s7 07,0A,0->FB,03,1], Pavg= 766.11 uW
+  SIMD8 simd8_cgate m1 (432T): Bool=PASS (340/340, neg=340/340) | Cin0->S7=  N/A   , worst_tpd=486.70 ps [s3 07,0A,0->FB,03,1], Pavg= 666.60 uW
+  SIMD8 simd8_nor2  m0 (428T): Bool=PASS (340/340, neg=340/340) | Cin0->S7=797.42 ps, worst_tpd=898.44 ps [s7 FF,00,1->FF,00,0], Pavg= 762.77 uW
+  SIMD8 simd8_nor2  m1 (428T): Bool=PASS (340/340, neg=340/340) | Cin0->S7=  N/A   , worst_tpd=486.70 ps [s3 07,0A,0->FB,03,1], Pavg= 667.08 uW
+  SIMD8 simd8_tg    m0 (429T): Bool=PASS (340/340, neg=340/340) | Cin0->S7=894.69 ps, worst_tpd=945.45 ps [s7 FF,00,1->FF,00,0], Pavg= 765.82 uW
+  SIMD8 simd8_tg    m1 (429T): Bool=PASS (340/340, neg=340/340) | Cin0->S7=  N/A   , worst_tpd=486.70 ps [s3 07,0A,0->FB,03,1], Pavg= 666.90 uW
+
+All 5 comparisons complete. Structured results written to logs/w1/results.json

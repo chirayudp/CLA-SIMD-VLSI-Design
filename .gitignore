@@ -9,6 +9,12 @@ archive/
 logs/
 06_fpga/build/
 03_magic/cells/*.ext
+work/*/decks/
+work/*/logs/
+work/**/__pycache__/
+__pycache__/
+*.pyc
+*.jou
 
 # Temporary files
 *~

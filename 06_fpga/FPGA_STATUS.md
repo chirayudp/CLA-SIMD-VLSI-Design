@@ -3,7 +3,7 @@
 **Project**: Reconfigurable 8-Bit SIMD CLA Adder in 180nm CMOS (Part III — FPGA Target)  
 **Student**: Chirayu D P (`2025102013`), EC2.201 VLSI Design, IIIT Hyderabad  
 **Target Device**: Xilinx Spartan-7 `XC7S50-CSGA324-1` (`xc7s50csga324-1`, RealDigital Boolean Board, 100 MHz / 10 ns)  
-**Tooling Status**: **Vivado 2025.2 Synthesis, Post-Synthesis Sim & Implementation PASS**; **Physical Hardware Testing BLOCKED (requires Spartan-7 board + oscilloscope)**  
+**Tooling Status**: **Vivado 2025.2 Synthesis, Post-Synthesis Sim, Implementation & Bitstream Generation (`.bit`) PASS**; **Physical Hardware Testing, Oscilloscope & 24 MHz USB Logic Analyzer Capture BLOCKED (requires Spartan-7 board + lab instruments)**  
 
 ---
 
@@ -33,9 +33,16 @@ Executed: `cd 06_fpga && /home/chirayudp/Xilinx/2025.2/Vivado/bin/vivado -mode b
 
 ---
 
-## 3. Remaining Blocked Hardware Steps
+## 3. Verified Bitstream Generation (`06_fpga/vivado_out/BITSTREAM_SUMMARY.txt`)
 
-Physical bitstream generation/programming and oscilloscope waveform capture remain **BLOCKED** until Chirayu connects the allocated RealDigital Boolean (`xc7s50csga324-1`) Spartan-7 FPGA board in the lab:
+- Script: `06_fpga/scripts/gen_bitstream.tcl` (executed in Vivado 2025.2 batch mode)
+- `cla4_top.bit` (`239,874` bytes): `write_bitstream` PASS, DRC = 0 errors, timing MET
+- `simd8_top.bit` (`256,183` bytes): `write_bitstream` PASS, DRC = 0 errors, timing MET
+- `dbg_wrapper_note.md` and full lab procedure (`work/w5_fpga/HARDWARE_VALIDATION_PLAN.md`) prepared for 8-channel, 24 MHz USB logic analyzer capture.
+
+## 4. Remaining Blocked Hardware Steps
+
+Physical board programming, oscilloscope capture, and 24 MHz USB logic analyzer testing remain **BLOCKED** until Chirayu connects the allocated RealDigital Boolean (`xc7s50csga324-1`) Spartan-7 FPGA board and lab instruments:
 1. Verify physical pin mappings in `06_fpga/constraints/*.xdc` against the lab's master RealDigital Boolean XDC.
-2. Open `06_fpga/build/cla4_top/cla4_top.xpr` and `06_fpga/build/simd8_top/simd8_top.xpr` in Vivado GUI, run **Generate Bitstream**, and program the board via Hardware Manager.
-3. Toggle switches/buttons for corner test vectors and capture oscilloscope waveforms for the final report.
+2. Program `06_fpga/vivado_out/cla4_top.bit` and `06_fpga/vivado_out/simd8_top.bit` onto the board via Vivado Hardware Manager.
+3. Follow `work/w5_fpga/HARDWARE_VALIDATION_PLAN.md` to toggle switches/buttons for corner test vectors, capture oscilloscope waveforms, and record 8-channel 24 MHz PulseView/sigrok traces for original evidence insertion.

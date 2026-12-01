@@ -1,0 +1,251 @@
+
+=== cla4_reg (sch) @ VDD = 1.80 V ===
+  T_min = 748 ps (fmax = 1336.90 MHz)
+  check=325/325 neg=325/325 | tpd_max=552.6 ps (7,A,0->B,3,1, s3) | tco_max=693.9 ps
+  P@fmax=5.826 mW (EDP=1.779e-21 J.s) | P@100MHz=0.437 mW (EDP=0.133e-21 J.s)
+
+=== cla4_reg (sch) @ VDD = 1.50 V ===
+  T_min = 960 ps (fmax = 1041.67 MHz)
+  check=325/325 neg=325/325 | tpd_max=701.3 ps (7,A,0->B,3,1, s3) | tco_max=876.5 ps
+  P@fmax=3.109 mW (EDP=1.529e-21 J.s) | P@100MHz=0.300 mW (EDP=0.148e-21 J.s)
+
+=== cla4_reg (sch) @ VDD = 1.20 V ===
+  T_min = 1691 ps (fmax = 591.37 MHz)
+  check=325/325 neg=325/325 | tpd_max=1038.3 ps (7,A,0->B,3,1, s3) | tco_max=1286.8 ps
+  P@fmax=1.125 mW (EDP=1.213e-21 J.s) | P@100MHz=0.191 mW (EDP=0.206e-21 J.s)
+
+=== cla4_reg (sch) @ VDD = 1.00 V ===
+  T_min = 2238 ps (fmax = 446.83 MHz)
+  check=325/325 neg=325/325 | tpd_max=1543.7 ps (7,A,0->B,3,1, s3) | tco_max=1910.6 ps
+  P@fmax=0.593 mW (EDP=1.414e-21 J.s) | P@100MHz=0.133 mW (EDP=0.317e-21 J.s)
+
+=== cla4_reg (sch) @ VDD = 0.90 V ===
+  T_min = 3122 ps (fmax = 320.31 MHz)
+  check=325/325 neg=325/325 | tpd_max=2114.7 ps (7,A,0->B,3,1, s3) | tco_max=2605.3 ps
+  P@fmax=0.342 mW (EDP=1.530e-21 J.s) | P@100MHz=0.107 mW (EDP=0.480e-21 J.s)
+
+=== cla4_reg (sch) @ VDD = 0.80 V ===
+  T_min = 4887 ps (fmax = 204.62 MHz)
+  check=325/325 neg=325/325 | tpd_max=3204.6 ps (7,A,0->B,3,1, s3) | tco_max=3944.5 ps
+  P@fmax=0.172 mW (EDP=1.771e-21 J.s) | P@100MHz=0.084 mW (EDP=0.868e-21 J.s)
+
+=== cla4_reg (sch) @ VDD = 0.70 V ===
+  T_min = 9678 ps (fmax = 103.33 MHz)
+  check=325/325 neg=325/325 | tpd_max=6139.6 ps (7,A,0->B,3,1, s3) | tco_max=7525.4 ps
+  P@fmax=0.066 mW (EDP=2.496e-21 J.s) | P@100MHz=0.064 mW (EDP=2.416e-21 J.s)
+
+=== cla4_reg (sch) @ VDD = 0.65 V ===
+  T_min = 15575 ps (fmax = 64.21 MHz)
+  check=325/325 neg=325/325 | tpd_max=9738.2 ps (7,A,0->B,3,1, s3) | tco_max=11918.0 ps
+  P@fmax=0.035 mW (EDP=3.347e-21 J.s) | 100MHz=N/A (T_min>10ns)
+
+=== cla4_reg (sch) @ VDD = 0.60 V ===
+  T_min = 28440 ps (fmax = 35.16 MHz)
+  check=325/325 neg=325/325 | tpd_max=17562.0 ps (7,A,0->B,3,1, s3) | tco_max=21560.0 ps
+  P@fmax=0.016 mW (EDP=5.046e-21 J.s) | 100MHz=N/A (T_min>10ns)
+
+=== cla4_reg (sch) @ VDD = 0.55 V ===
+  FAIL at T_cap=50000 ps (errors=33/325, neg=293/325)
+
+=== cla4_reg (sch) @ VDD = 0.50 V ===
+  FAIL at T_cap=50000 ps (errors=159/325, neg=167/325)
+
+=== cla4_reg (post) @ VDD = 1.80 V ===
+  T_min = 980 ps (fmax = 1020.41 MHz)
+  check=325/325 neg=325/325 | tpd_max=731.7 ps (7,A,0->B,3,1, s3) | tco_max=918.8 ps
+  P@fmax=6.150 mW (EDP=3.292e-21 J.s) | P@100MHz=0.606 mW (EDP=0.324e-21 J.s)
+
+=== cla4_reg (post) @ VDD = 1.50 V ===
+  T_min = 1264 ps (fmax = 791.14 MHz)
+  check=325/325 neg=325/325 | tpd_max=935.3 ps (7,A,0->B,3,1, s3) | tco_max=1167.8 ps
+  P@fmax=3.280 mW (EDP=2.869e-21 J.s) | P@100MHz=0.417 mW (EDP=0.365e-21 J.s)
+
+=== cla4_reg (post) @ VDD = 1.20 V ===
+  T_min = 1947 ps (fmax = 513.61 MHz)
+  check=325/325 neg=325/325 | tpd_max=1379.9 ps (7,A,0->B,3,1, s3) | tco_max=1711.2 ps
+  P@fmax=1.363 mW (EDP=2.595e-21 J.s) | P@100MHz=0.266 mW (EDP=0.507e-21 J.s)
+
+=== cla4_reg (post) @ VDD = 1.00 V ===
+  T_min = 3002 ps (fmax = 333.11 MHz)
+  check=325/325 neg=325/325 | tpd_max=2097.8 ps (7,A,0->B,3,1, s3) | tco_max=2588.5 ps
+  P@fmax=0.616 mW (EDP=2.712e-21 J.s) | P@100MHz=0.186 mW (EDP=0.817e-21 J.s)
+
+=== cla4_reg (post) @ VDD = 0.90 V ===
+  T_min = 4181 ps (fmax = 239.18 MHz)
+  check=325/325 neg=325/325 | tpd_max=2857.9 ps (7,A,0->B,3,1, s3) | tco_max=3515.1 ps
+  P@fmax=0.361 mW (EDP=2.945e-21 J.s) | P@100MHz=0.151 mW (EDP=1.234e-21 J.s)
+
+=== cla4_reg (post) @ VDD = 0.80 V ===
+  T_min = 6618 ps (fmax = 151.10 MHz)
+  check=325/325 neg=325/325 | tpd_max=4412.0 ps (7,A,0->B,3,1, s3) | tco_max=5404.4 ps
+  P@fmax=0.179 mW (EDP=3.480e-21 J.s) | P@100MHz=0.119 mW (EDP=2.307e-21 J.s)
+
+=== cla4_reg (post) @ VDD = 0.70 V ===
+  T_min = 13149 ps (fmax = 76.05 MHz)
+  check=325/325 neg=325/325 | tpd_max=8518.7 ps (7,A,0->B,3,1, s3) | tco_max=10382.1 ps
+  P@fmax=0.069 mW (EDP=4.979e-21 J.s) | 100MHz=N/A (T_min>10ns)
+
+=== cla4_reg (post) @ VDD = 0.65 V ===
+  T_min = 21198 ps (fmax = 47.17 MHz)
+  check=325/325 neg=325/325 | tpd_max=13572.0 ps (7,A,0->B,3,1, s3) | tco_max=16492.0 ps
+  P@fmax=0.037 mW (EDP=6.724e-21 J.s) | 100MHz=N/A (T_min>10ns)
+
+=== cla4_reg (post) @ VDD = 0.60 V ===
+  T_min = 38668 ps (fmax = 25.86 MHz)
+  check=325/325 neg=325/325 | tpd_max=24573.0 ps (7,A,0->B,3,1, s3) | tco_max=29782.0 ps
+  P@fmax=0.017 mW (EDP=10.244e-21 J.s) | 100MHz=N/A (T_min>10ns)
+
+=== cla4_reg (post) @ VDD = 0.55 V ===
+  FAIL at T_cap=50000 ps (errors=114/325, neg=211/325)
+
+=== cla4_reg (post) @ VDD = 0.50 V ===
+  FAIL at T_cap=50000 ps (errors=162/325, neg=165/325)
+
+=== simd8 (sch, Mode 0) @ VDD = 1.80 V ===
+  PASS 420/420 | worst_tpd=929.1 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=808.7 ps
+  P@T_eff(1400.00ps)=1.093 mW (EDP=0.943e-21 J.s) | P@100MHz=0.155 mW (EDP=0.134e-21 J.s)
+
+=== simd8 (sch, Mode 0) @ VDD = 1.50 V ===
+  PASS 420/420 | worst_tpd=1180.8 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=1024.4 ps
+  P@T_eff(1400.00ps)=0.735 mW (EDP=1.025e-21 J.s) | P@100MHz=0.104 mW (EDP=0.145e-21 J.s)
+
+=== simd8 (sch, Mode 0) @ VDD = 1.20 V ===
+  PASS 420/420 | worst_tpd=1737.1 ps (s7, FF,00,1->FF,00,0) | Cin0->S7=1502.2 ps
+  P@T_eff(2000.00ps)=0.321 mW (EDP=0.968e-21 J.s) | P@100MHz=0.065 mW (EDP=0.195e-21 J.s)
+
+=== simd8 (sch, Mode 0) @ VDD = 1.00 V ===
+  PASS 420/420 | worst_tpd=2653.3 ps (s7, FF,00,1->FF,00,0) | Cin0->S7=2280.3 ps
+  P@T_eff(3000.00ps)=0.146 mW (EDP=1.027e-21 J.s) | P@100MHz=0.044 mW (EDP=0.309e-21 J.s)
+
+=== simd8 (sch, Mode 0) @ VDD = 0.90 V ===
+  PASS 420/420 | worst_tpd=3621.2 ps (s7, FF,00,1->FF,00,0) | Cin0->S7=3094.8 ps
+  P@T_eff(4000.00ps)=0.087 mW (EDP=1.146e-21 J.s) | P@100MHz=0.035 mW (EDP=0.465e-21 J.s)
+
+=== simd8 (sch, Mode 0) @ VDD = 0.80 V ===
+  PASS 420/420 | worst_tpd=5595.2 ps (s7, FF,00,1->FF,00,0) | Cin0->S7=4740.0 ps
+  P@T_eff(6200.00ps)=0.044 mW (EDP=1.377e-21 J.s) | P@100MHz=0.027 mW (EDP=0.861e-21 J.s)
+
+=== simd8 (sch, Mode 0) @ VDD = 0.70 V ===
+  PASS 420/420 | worst_tpd=10809.0 ps (s7, FF,00,1->FF,00,0) | Cin0->S7=9043.8 ps
+  P@T_eff(11900.00ps)=0.017 mW (EDP=2.016e-21 J.s) | 100MHz=N/A
+
+=== simd8 (sch, Mode 0) @ VDD = 0.65 V ===
+  PASS 420/420 | worst_tpd=17231.0 ps (s7, FF,00,1->FF,00,0) | Cin0->S7=14318.0 ps
+  P@T_eff(19000.00ps)=0.009 mW (EDP=2.736e-21 J.s) | 100MHz=N/A
+
+=== simd8 (sch, Mode 0) @ VDD = 0.60 V ===
+  PASS 420/420 | worst_tpd=31246.0 ps (s7, FF,00,1->FF,00,0) | Cin0->S7=25823.0 ps
+  P@T_eff(34400.00ps)=0.004 mW (EDP=4.189e-21 J.s) | 100MHz=N/A
+
+=== simd8 (sch, Mode 1) @ VDD = 1.80 V ===
+  PASS 420/420 | worst_tpd=486.7 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(1400.00ps)=0.951 mW (EDP=0.225e-21 J.s) | P@100MHz=0.135 mW (EDP=0.032e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 1.50 V ===
+  PASS 420/420 | worst_tpd=616.9 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(1400.00ps)=0.640 mW (EDP=0.244e-21 J.s) | P@100MHz=0.090 mW (EDP=0.034e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 1.20 V ===
+  PASS 420/420 | worst_tpd=900.8 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(1400.00ps)=0.398 mW (EDP=0.323e-21 J.s) | P@100MHz=0.057 mW (EDP=0.046e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 1.00 V ===
+  PASS 420/420 | worst_tpd=1363.9 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(1600.00ps)=0.236 mW (EDP=0.440e-21 J.s) | P@100MHz=0.039 mW (EDP=0.072e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 0.90 V ===
+  PASS 420/420 | worst_tpd=1853.5 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(2100.00ps)=0.144 mW (EDP=0.494e-21 J.s) | P@100MHz=0.031 mW (EDP=0.106e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 0.80 V ===
+  PASS 420/420 | worst_tpd=2851.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(3200.00ps)=0.073 mW (EDP=0.596e-21 J.s) | P@100MHz=0.024 mW (EDP=0.194e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 0.70 V ===
+  PASS 420/420 | worst_tpd=5480.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(6100.00ps)=0.029 mW (EDP=0.866e-21 J.s) | P@100MHz=0.018 mW (EDP=0.534e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 0.65 V ===
+  PASS 420/420 | worst_tpd=8702.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(9600.00ps)=0.016 mW (EDP=1.185e-21 J.s) | P@100MHz=0.015 mW (EDP=1.138e-21 J.s)
+
+=== simd8 (sch, Mode 1) @ VDD = 0.60 V ===
+  PASS 420/420 | worst_tpd=15668.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(17300.00ps)=0.007 mW (EDP=1.793e-21 J.s) | 100MHz=N/A
+
+=== simd8 (post, Mode 0) @ VDD = 1.80 V ===
+  PASS 420/420 | worst_tpd=1198.5 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=1029.0 ps
+  P@T_eff(1400.00ps)=1.369 mW (EDP=1.967e-21 J.s) | P@100MHz=0.194 mW (EDP=0.278e-21 J.s)
+
+=== simd8 (post, Mode 0) @ VDD = 1.50 V ===
+  PASS 420/420 | worst_tpd=1522.3 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=1311.0 ps
+  P@T_eff(1700.00ps)=0.761 mW (EDP=1.764e-21 J.s) | P@100MHz=0.131 mW (EDP=0.302e-21 J.s)
+
+=== simd8 (post, Mode 0) @ VDD = 1.20 V ===
+  PASS 420/420 | worst_tpd=2237.3 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=1938.1 ps
+  P@T_eff(2500.00ps)=0.324 mW (EDP=1.621e-21 J.s) | P@100MHz=0.081 mW (EDP=0.407e-21 J.s)
+
+=== simd8 (post, Mode 0) @ VDD = 1.00 V ===
+  PASS 420/420 | worst_tpd=3405.9 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=2964.7 ps
+  P@T_eff(3800.00ps)=0.145 mW (EDP=1.687e-21 J.s) | P@100MHz=0.055 mW (EDP=0.644e-21 J.s)
+
+=== simd8 (post, Mode 0) @ VDD = 0.90 V ===
+  PASS 420/420 | worst_tpd=4636.6 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=4042.2 ps
+  P@T_eff(5200.00ps)=0.086 mW (EDP=1.838e-21 J.s) | P@100MHz=0.045 mW (EDP=0.962e-21 J.s)
+
+=== simd8 (post, Mode 0) @ VDD = 0.80 V ===
+  PASS 420/420 | worst_tpd=7139.0 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=6221.5 ps
+  P@T_eff(7900.00ps)=0.044 mW (EDP=2.233e-21 J.s) | P@100MHz=0.035 mW (EDP=1.777e-21 J.s)
+
+=== simd8 (post, Mode 0) @ VDD = 0.70 V ===
+  PASS 420/420 | worst_tpd=13743.0 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=11935.1 ps
+  P@T_eff(15200.00ps)=0.017 mW (EDP=3.261e-21 J.s) | 100MHz=N/A
+
+=== simd8 (post, Mode 0) @ VDD = 0.65 V ===
+  PASS 420/420 | worst_tpd=21885.0 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=18962.0 ps
+  P@T_eff(24100.00ps)=0.009 mW (EDP=4.461e-21 J.s) | 100MHz=N/A
+
+=== simd8 (post, Mode 0) @ VDD = 0.60 V ===
+  PASS 420/420 | worst_tpd=39687.0 ps (s7, 07,0A,0->FB,03,1) | Cin0->S7=34347.0 ps
+  P@T_eff(43700.00ps)=0.004 mW (EDP=6.836e-21 J.s) | 100MHz=N/A
+
+=== simd8 (post, Mode 1) @ VDD = 1.80 V ===
+  PASS 420/420 | worst_tpd=602.7 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(1400.00ps)=1.186 mW (EDP=0.431e-21 J.s) | P@100MHz=0.168 mW (EDP=0.061e-21 J.s)
+
+=== simd8 (post, Mode 1) @ VDD = 1.50 V ===
+  PASS 420/420 | worst_tpd=769.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(1400.00ps)=0.801 mW (EDP=0.474e-21 J.s) | P@100MHz=0.114 mW (EDP=0.067e-21 J.s)
+
+=== simd8 (post, Mode 1) @ VDD = 1.20 V ===
+  PASS 420/420 | worst_tpd=1134.6 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(1400.00ps)=0.500 mW (EDP=0.643e-21 J.s) | P@100MHz=0.071 mW (EDP=0.091e-21 J.s)
+
+=== simd8 (post, Mode 1) @ VDD = 1.00 V ===
+  PASS 420/420 | worst_tpd=1736.2 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(2000.00ps)=0.239 mW (EDP=0.720e-21 J.s) | P@100MHz=0.049 mW (EDP=0.146e-21 J.s)
+
+=== simd8 (post, Mode 1) @ VDD = 0.90 V ===
+  PASS 420/420 | worst_tpd=2376.3 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(2700.00ps)=0.142 mW (EDP=0.802e-21 J.s) | P@100MHz=0.039 mW (EDP=0.220e-21 J.s)
+
+=== simd8 (post, Mode 1) @ VDD = 0.80 V ===
+  PASS 420/420 | worst_tpd=3688.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(4100.00ps)=0.073 mW (EDP=0.990e-21 J.s) | P@100MHz=0.030 mW (EDP=0.411e-21 J.s)
+
+=== simd8 (post, Mode 1) @ VDD = 0.70 V ===
+  PASS 420/420 | worst_tpd=7168.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(7900.00ps)=0.028 mW (EDP=1.461e-21 J.s) | P@100MHz=0.023 mW (EDP=1.163e-21 J.s)
+
+=== simd8 (post, Mode 1) @ VDD = 0.65 V ===
+  PASS 420/420 | worst_tpd=11460.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(12700.00ps)=0.015 mW (EDP=1.992e-21 J.s) | 100MHz=N/A
+
+=== simd8 (post, Mode 1) @ VDD = 0.60 V ===
+  PASS 420/420 | worst_tpd=20780.0 ps (s3, 07,0A,0->FB,03,1)
+  P@T_eff(22900.00ps)=0.007 mW (EDP=3.064e-21 J.s) | 100MHz=N/A
+
+Completed 58 sweep points in 4028.1 s.
+Saved CSV:  work/w3_undervoltage/vdd_sweep_data.csv
+Saved JSON: work/w3_undervoltage/vdd_sweep_summary.json
+Saved 4 PNG + 4 SVG plots in work/w3_undervoltage/plots/
