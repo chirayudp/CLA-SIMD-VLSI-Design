@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_simd_cla_8bit_behav/xsimk -simmode gui -wdb tb_simd_cla_8bit_behav.wdb -simrunnum 0 -socket 39269
+Design successfully loaded
+Design Loading Memory Usage: 199176 KB (Peak: 199176 KB)
+Design Loading CPU Usage: 700 ms

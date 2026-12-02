@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_cla_4bit_sync_behav/xsimk -simmode gui -wdb tb_cla_4bit_sync_behav.wdb -simrunnum 0 -socket 42219
+Design successfully loaded
+Design Loading Memory Usage: 199156 KB (Peak: 199212 KB)
+Design Loading CPU Usage: 670 ms

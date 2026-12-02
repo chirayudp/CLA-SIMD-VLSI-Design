@@ -1,0 +1,65 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * pg0 (post-layout pex)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+pb                                         1.8
+p                                   1.8592e-08
+a                                            0
+tb                                         1.8
+b                                            0
+ltb                                7.11605e-09
+lp                                         1.8
+lpb                                7.11605e-09
+pa_00                              1.39686e-10
+bpa_00#branch                                0
+vdd#branch                        -7.76033e-11
+vb#branch                                    0
+va#branch                                    0
+
+
+No. of Data Rows : 3024
+
+  Measurements for Transient Analysis
+
+tplh_p              =  2.389578e-10 targ=  2.238958e-09 trig=  2.000000e-09
+tphl_p              =  2.799858e-10 targ=  4.279986e-09 trig=  4.000000e-09
+tpd                 =  2.59472e-10
+p_avg               =  7.614514e-05 from=  1.000000e-09 to=  5.002000e-09
+
+
+Total analysis time (seconds) = 0.07
+
+Total elapsed time (seconds) = 0.072 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  453.578 MB.
+Maximum ngspice program size =   29.676 MB.
+Current ngspice program size =   12.867 MB.
+
+Shared ngspice pages =   10.590 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.410 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

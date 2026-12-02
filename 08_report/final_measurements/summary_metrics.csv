@@ -1,0 +1,30 @@
+section,metric,value,unit,condition_or_note,source_log
+I.11,cla4_reg_pex_handout_T_845.74_pwrseq,FAIL (13/100 errors),-,First fail vec 2 (15,0,0) on qs3 (-8.27e-5 V vs 1),08_report/final_measurements/priority1_cla4_fmax/post_func_pwrseq_T845.74.log
+I.11,cla4_reg_pex_handout_T_845.74_78vec,FAIL (41/390 errors),-,First fail vec 1 (11,3,1) on qs3 (-4.46e-5 V vs 1),08_report/final_measurements/priority1_cla4_fmax/post_func_78vec_T845.74.log
+I.11,cla4_reg_pex_Tmin_fail,982,ps,1/390 errors (78 vectors),logs/m4/post_tmin_fail_T982.log
+I.11,cla4_reg_pex_Tmin_pass,983,ps,0/390 errors; fmax = 1017.29 MHz,logs/m4/post_tmin_T983.log
+I.11,cla4_reg_pex_tpd_max,734.30,ps,7,A,0 -> B,3,1 on qs3 (tcq=187.13 ps; clk-to-out=921.43 ps),logs/m4/post_crit_T983.log
+I.11,cla4_reg_pex_Pavg_T983,6.130,mW,19 cycles (deck 1983..20660 ps; meas 1.983..20.662 ns); 100/100 pass; ivdd=-3.405805e-03 A,logs/m4/post_power_T983.log
+I.11,cla4_reg_pex_PDP_T983,4501.6,fJ,Pavg (6.130 mW) x tpd_max (734.30 ps),logs/m4/run_post_power_983.log
+I.11,cla4_reg_sch_Tmin_pass,751,ps,fmax = 1331.56 MHz; tpd_max = 555.19 ps,logs/m2/reg_crit_T751.log
+I.11,cla4_reg_sch_Pavg_T751,5.802,mW,19 cycles (1751..16020 ps); 100/100 pass; PDP = 3221.0 fJ,logs/m2/run_cla_power_751.log
+II.4,common_Tmin_post_limit,1394,ps,1393 ps fails simd8_m0 (109/110); 1394 ps passes 89-vec (890/890) & 11-vec (110/110) for all 3; fmax = 717.36 MHz,08_report/final_measurements/priority2_simd8_fmax/
+II.4,cla8_pex_worst_tpd,1116.2,ps,F7,0A,0 -> FB,03,1 on s7 (890/890 pass),logs/m4/simd_post_tpd.log
+II.4,simd8_pex_m0_worst_tpd,1198.5,ps,07,0A,0 -> FB,03,1 on s7 (890/890 pass),logs/m4/simd_post_tpd.log
+II.4,simd8_pex_m1_worst_tpd,602.5,ps,07,0A,0 -> FB,03,1 on s3 (890/890 pass),logs/m4/simd_post_tpd.log
+II.4a,cla8_pex_Cin0_to_S7_FF00,1002.6,ps,A=FF B=00 Cin0 0->1,logs/m4/simd_post_tpd.log
+II.4a,simd8_pex_m0_Cin0_to_S7_FF00,1029.0,ps,A=FF B=00 Cin0 0->1,logs/m4/simd_post_tpd.log
+II.4a,delay_penalty_FF00_Cin0_to_S7,+26.3 (+2.6%),ps,simd8_m0 vs cla8 baseline (+26.4 ps from rounded 1029.0-1002.6; log unrounded diff 26.3 ps),logs/m4/simd_post_tpd.log
+II.4a,delay_penalty_worst_tpd,+82.3 (+7.37%),ps,1198.5 - 1116.2 ps,logs/m4/simd_post_tpd.log
+II.4b,cla8_pex_Pavg_T1394,1358.01,uW,10 cycles (2394..16334 ps); seed 7; 110/110 pass; ivdd=-7.544500e-04 A,08_report/final_measurements/priority2_simd8_fmax/cla8_m0_10cyc_T1394.log
+II.4b,simd8_pex_m0_Pavg_T1394,1375.10,uW,10 cycles (2394..16334 ps); seed 7; 110/110 pass; ivdd=-7.639463e-04 A,08_report/final_measurements/priority2_simd8_fmax/simd8_m0_10cyc_T1394.log
+II.4b,simd8_pex_m1_Pavg_T1394,1190.63,uW,10 cycles (2394..16334 ps); seed 7; 110/110 pass; ivdd=-6.614593e-04 A,08_report/final_measurements/priority2_simd8_fmax/simd8_m1_10cyc_T1394.log
+II.4b,power_penalty_simd8_m0_vs_cla8,+17.09 (+1.26%),uW,Matched 10-cycle T=1394 ps seed 7,08_report/final_measurements/priority2_simd8_fmax/
+II.4d,power_savings_simd8_m1_vs_cla8,-167.38 (-12.33%),uW,Matched 10-cycle T=1394 ps seed 7,08_report/final_measurements/priority2_simd8_fmax/
+II.4c,cla8_pex_EDP_worst_tpd,1.6919,10^-21 J*s (pJ*ns),1.35801 mW x (1.1162 ns)^2,08_report/final_measurements/priority2_simd8_fmax/
+II.4c,simd8_pex_m0_EDP_worst_tpd,1.9752,10^-21 J*s (pJ*ns),1.37510 mW x (1.1985 ns)^2 (+16.74% vs cla8),08_report/final_measurements/priority2_simd8_fmax/
+II.4c,simd8_pex_m1_EDP_worst_tpd,0.4322,10^-21 J*s (pJ*ns),1.19063 mW x (0.6025 ns)^2 (-74.46% vs cla8),08_report/final_measurements/priority2_simd8_fmax/
+II.4c,cla8_pex_EDP_FF00,1.3651,10^-21 J*s (pJ*ns),1.35801 mW x (1.0026 ns)^2,08_report/final_measurements/priority2_simd8_fmax/
+II.4c,simd8_pex_m0_EDP_FF00,1.4560,10^-21 J*s (pJ*ns),1.37510 mW x (1.0290 ns)^2 (+6.66% vs cla8),08_report/final_measurements/priority2_simd8_fmax/
+III.2,fpga_4bit_cla_impl,14 LUT / 36 FF / 35 IOB / WNS +6.668 ns,"Data Path 3.207 ns @ 100 MHz; Total Power 0.090 W (Dyn 0.018 W, Stat 0.072 W)",06_fpga/4bit_cla/reports/
+III.2,fpga_simd8_impl,51 LUT / 130 FF / 49 IOB / WNS +5.288 ns,"Data Path 4.364 ns @ 100 MHz; Total Power 0.117 W (Dyn 0.045 W, Stat 0.072 W)",06_fpga/simd8/reports/

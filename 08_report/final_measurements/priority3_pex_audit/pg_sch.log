@@ -1,0 +1,68 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * pg (schematic)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+gb                                         1.8
+a                                            0
+b                                            0
+xdut.xg.n1                           0.0396635
+xdut.xg_2.n1                         0.0396635
+xdut.xt.m                                  1.8
+tb                                         1.8
+xdut.xt_2.m                                1.8
+xdut.xp.m                             0.416013
+p                                  1.77137e-08
+xdut.xp.n1                         8.81054e-09
+pb                                         1.8
+lgb                                7.11605e-09
+ltb                                7.11605e-09
+lp                                         1.8
+lpb                                7.11605e-09
+pa_00                              2.25664e-10
+bpa_00#branch                                0
+vdd#branch                        -1.25369e-10
+vb#branch                                    0
+va#branch                                    0
+
+
+No. of Data Rows : 5202
+
+  Measurements for Transient Analysis
+
+tphl_pb             =  2.546357e-10 targ=  2.254636e-09 trig=  2.000000e-09
+tplh_pb             =  2.809922e-10 targ=  4.280992e-09 trig=  4.000000e-09
+tphl_gb             =  3.842097e-11 targ=  6.038421e-09 trig=  6.000000e-09
+tplh_gb             =  6.458782e-11 targ=  8.064588e-09 trig=  8.000000e-09
+tpd_pb              =  2.67814e-10
+tpd_gb              =  5.15044e-11
+p_avg               =  8.535163e-05 from=  1.000000e-09 to=  9.000000e-09
+
+
+Total analysis time (seconds) = 0.153
+
+Total elapsed time (seconds) = 0.157 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  455.043 MB.
+Maximum ngspice program size =   29.801 MB.
+Current ngspice program size =   12.992 MB.
+
+Shared ngspice pages =   10.539 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.535 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver

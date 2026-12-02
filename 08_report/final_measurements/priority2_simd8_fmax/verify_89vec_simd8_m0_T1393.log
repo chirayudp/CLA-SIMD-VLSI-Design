@@ -1,0 +1,164 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * verify_89vec_simd8_m0_t1393.sp : part ii simd8 (post), vector every 1393 ps, written by run_simd.py
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+a4                                         1.8
+a5                                         1.8
+a6                                         1.8
+a7                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+b4                                           0
+b5                                           0
+b6                                           0
+b7                                           0
+cin                                          0
+mode                                         0
+c4                                 8.23301e-09
+xdut.xg/nb                                 1.8
+xdut.xg/mb                                 1.8
+xdut.cin1                          7.35325e-09
+xdut.xxhi.pb0                      8.23301e-09
+xdut.xxhi.p0                               1.8
+xdut.xxhi.xpg0/tb                  1.40214e-08
+xdut.xhi/tb1                       1.40214e-08
+xdut.xhi/gb1                               1.8
+xdut.xxhi.pb1                      8.23301e-09
+xdut.xxhi.p1                               1.8
+xdut.xhi/tb2                       1.40214e-08
+xdut.xhi/gb2                               1.8
+xdut.xxhi.pb2                      8.23301e-09
+xdut.xxhi.p2                               1.8
+xdut.xhi/tb3                       1.40214e-08
+xdut.xhi/gb3                               1.8
+xdut.xxhi.pb3                      8.23301e-09
+xdut.xxhi.p3                               1.8
+xdut.xhi/c2                        2.34104e-08
+xdut.xhi/c1b                               1.8
+xdut.xxhi.c0b                              1.8
+xdut.xxhi.xxc.t21                          1.8
+xdut.xxhi.xc/g21                   2.34104e-08
+xdut.xhi/c3b                               1.8
+xdut.xhi/c1                        8.23301e-09
+xdut.xhi/c2b                               1.8
+xdut.xhi/c3                        8.23301e-09
+c8                                 8.23301e-09
+xdut.xhi/xc/c4b                            1.8
+xdut.xxhi.xc/t32                           1.8
+xdut.xxhi.xc/g32                   2.34104e-08
+s4                                         1.8
+s5                                         1.8
+s6                                         1.8
+s7                                         1.8
+xdut.xxlo.pb0                      8.23301e-09
+xdut.xxlo.p0                               1.8
+xdut.xxlo.xpg0/tb                  1.40214e-08
+xdut.xlo/tb1                       1.40214e-08
+xdut.xlo/gb1                               1.8
+xdut.xxlo.pb1                      8.23301e-09
+xdut.xxlo.p1                               1.8
+xdut.xlo/tb2                       1.40214e-08
+xdut.xlo/gb2                               1.8
+xdut.xxlo.pb2                      8.23301e-09
+xdut.xxlo.p2                               1.8
+xdut.xlo/tb3                       1.40214e-08
+xdut.xlo/gb3                               1.8
+xdut.xxlo.pb3                      8.23301e-09
+xdut.xxlo.p3                               1.8
+xdut.xlo/c2                        2.34104e-08
+xdut.xlo/c1b                               1.8
+xdut.xxlo.c0b                              1.8
+xdut.xxlo.xxc.t21                          1.8
+xdut.xxlo.xc/g21                   2.34104e-08
+xdut.xlo/c3b                               1.8
+xdut.xlo/c1                        8.23301e-09
+xdut.xlo/c2b                               1.8
+xdut.xlo/c3                        8.23301e-09
+xdut.xlo/xc/c4b                            1.8
+xdut.xxlo.xc/t32                           1.8
+xdut.xxlo.xc/g32                   2.34104e-08
+s0                                         1.8
+s1                                         1.8
+s2                                         1.8
+s3                                         1.8
+ls0                                7.11606e-09
+ls1                                7.11606e-09
+ls2                                7.11606e-09
+ls3                                7.11606e-09
+ls4                                7.11606e-09
+ls5                                7.11606e-09
+ls6                                7.11606e-09
+ls7                                7.11606e-09
+lc4                                        1.8
+lc8                                        1.8
+vmode#branch                                 0
+vcin#branch                                  0
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -1.87832e-09
+
+ Reference value :  6.62560e-10
+ Reference value :  1.55856e-09
+ Reference value :  2.44500e-09
+ Reference value :  3.32300e-09
+ Reference value :  4.10300e-09
+ Reference value :  4.93300e-09
+ Reference value :  5.64300e-09
+ Reference value :  6.53500e-09
+ Reference value :  7.20700e-09
+ Reference value :  7.77100e-09
+ Reference value :  8.48100e-09
+ Reference value :  9.35400e-09
+ Reference value :  1.02160e-08
+ Reference value :  1.10830e-08
+ Reference value :  1.19270e-08
+ Reference value :  1.27640e-08
+ Reference value :  1.36570e-08
+ Reference value :  1.44970e-08
+ Reference value :  1.53340e-08
+ Reference value :  1.62340e-08
+Total analysis time (seconds) = 3.779
+
+Total elapsed time (seconds) = 3.798 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  395.000 MB.
+Maximum ngspice program size =   39.754 MB.
+Current ngspice program size =   18.203 MB.
+
+Shared ngspice pages =   10.383 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   20.488 MB.
+

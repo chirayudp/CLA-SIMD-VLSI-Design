@@ -1,0 +1,60 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * pg0 (schematic)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.xt.m                                  1.8
+a                                            0
+tb                                         1.8
+b                                            0
+xdut.xp.m                             0.416012
+p                                  1.77136e-08
+xdut.xp.n1                         8.81053e-09
+pb                                         1.8
+ltb                                7.11605e-09
+lp                                         1.8
+lpb                                7.11605e-09
+pa_00                              1.47287e-10
+bpa_00#branch                                0
+vdd#branch                        -8.18262e-11
+vb#branch                                    0
+va#branch                                    0
+
+
+No. of Data Rows : 3024
+
+  Measurements for Transient Analysis
+
+tplh_p              =  2.154389e-10 targ=  2.215439e-09 trig=  2.000000e-09
+tphl_p              =  2.413035e-10 targ=  4.241303e-09 trig=  4.000000e-09
+tpd                 =  2.28371e-10
+p_avg               =  6.966507e-05 from=  1.000000e-09 to=  5.002000e-09
+
+
+Total analysis time (seconds) = 0.066
+
+Total elapsed time (seconds) = 0.071 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  451.309 MB.
+Maximum ngspice program size =   29.664 MB.
+Current ngspice program size =   12.805 MB.
+
+Shared ngspice pages =   10.512 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.398 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver

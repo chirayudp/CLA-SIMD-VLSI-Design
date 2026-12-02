@@ -1,0 +1,574 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.82in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{listings}
+\usepackage{longtable}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\sisetup{per-mode=symbol,detect-all}
+\graphicspath{{07_figures/}{../07_figures/}}
+\setlength{\headheight}{14pt}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{EC2.201 -- VLSI Design Course Project}
+\rhead{Monsoon 2026}
+\cfoot{\thepage}
+
+% Evidence box: replace its contents with an image using \includegraphics.
+\newcommand{\evidencebox}[2][0.92\linewidth]{%
+\begin{center}
+\fbox{\begin{minipage}[c][2.1in][c]{#1}
+\centering\textbf{EVIDENCE TO BE INSERTED}\\[5pt]
+#2\\[5pt]\small Replace this box with the corresponding annotated figure, screenshot, waveform, or extracted netlist evidence.
+\end{minipage}}
+\end{center}}
+\newcommand{\figplaceholder}[2]{%
+\begin{figure}[H]\centering
+\fbox{\begin{minipage}[c][1.55in][c]{0.88\linewidth}\centering
+\textbf{Figure to be attached}\\[4pt]#2
+\end{minipage}}
+\caption{#1}
+\end{figure}}
+\newcommand{\done}{\textcolor{green!45!black}{\textbf{Evidence available}}}
+\newcommand{\pending}{\textcolor{red!65!black}{\textbf{To be attached / finalized}}}
+\newcommand{\result}[1]{\textbf{#1}}
+
+\title{\textbf{Design and Verification of a Registered 4-bit Carry Look-Ahead Adder and a Reconfigurable 8-bit SIMD Adder}\\[6pt]
+\large EC2.201 -- VLSI Design, Monsoon 2026}
+\author{Chirayu D P\\Roll No.: 2025102013\\International Institute of Information Technology, Hyderabad}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+
+\begin{center}
+\textbf{Instructor:} Prof. Abhishek Srivastava\\
+\textbf{Repository:} \url{https://github.com/chirayudp/CLA-SIMD-VLSI-Design}
+\end{center}
+
+\vspace{0.4cm}
+\begin{abstract}
+This report documents the design progression, transistor-level implementation, simulation, physical layout, extraction, and FPGA hardware verification of a registered 4-bit carry look-ahead adder (CLA), followed by its extension into an 8-bit SIMD-reconfigurable adder. The work began with primitive CMOS gate characterization in 180\,nm technology, proceeded through alternative CLA architectures, and selected a grouped carry-lookahead implementation as the final 4-bit core. All 20 MAGIC layout cells are DRC-clean and LVS-matched, paired schematic-versus-extracted (PEX) NGSPICE simulations cover all leaf gates, sub-blocks, and system macros, and both behavioral/structural Verilog simulations and Vivado 2025.2 Spartan-7 FPGA hardware builds (\texttt{xc7s50csga324-1}) validate digital operation. Hardware photographs and discrepancies discovered during evidence auditing are documented explicitly rather than inferred.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section{Project Overview and Design Journey}
+
+\subsection{Objective}
+The project has two connected design objectives:
+\begin{enumerate}
+\item Design and verify a registered 4-bit carry look-ahead adder using a 180\,nm CMOS process.
+\item Reuse two 4-bit CLA blocks to form an 8-bit adder that can operate either as one 8-bit datapath or as two independent 4-bit datapaths.
+\end{enumerate}
+The design was evaluated at schematic level using NGSPICE and at layout level using MAGIC with the supplied SCN6M\_DEEP.09 technology file. Verilog simulation and FPGA implementation form the final digital verification stage.
+
+\subsection{Technology and common assumptions}
+Unless a requirement states otherwise, the simulations use:
+\begin{itemize}
+\item Supply voltage: \(V_{DD}=1.8\,\mathrm{V}\).
+\item Process: supplied 180\,nm transistor model.
+\item Channel lengths: \(L_n=L_p=2\lambda=0.18\,\mu\mathrm{m}\), with \(\lambda=0.09\,\mu\mathrm{m}\).
+\item Output loading: inverter load with \(W_n=10\lambda\), \(W_p=20\lambda\), and channel length \(2\lambda\), as specified.
+\item Layout technology: \texttt{SCN6M\_DEEP.09.tech27}.
+\end{itemize}
+
+\subsection{Implementation progression and final choices}
+The design was developed by comparing simple alternatives and retaining the implementation that best met the project's speed, power, and implementation constraints. The following table summarizes the progression without treating every experiment as a final design.
+
+\begin{table}[H]\centering
+\caption{Summary of explored alternatives and selected implementations.}
+\begin{tabularx}{\linewidth}{p{0.18\linewidth}XX}
+\toprule
+Block & Alternatives evaluated & Final implementation / reason for selection\\
+\midrule
+XOR & Static CMOS, transmission-gate (TG), and alternative CMOS realization & TG XOR gave the best isolated delay and power among the tested XOR cells. It is reported as a primitive-cell comparison; the final CLA sum network is described by its actual implemented AOI-based logic.\\
+Carry logic & Majority-gate form, inverted-polarity majority, OAI21 decomposition, NAND-only implementation & The carry network uses the selected majority/AOI/OAI-based realization with polarity handled between stages. The final CLA architecture is chosen at the architecture level based on measured delay and stack constraint.\\
+CLA4 & Ripple-carry, flat expanded CLA, grouped CLA & Grouped CLA selected: \(483.90\,\mathrm{ps}\) worst delay, 2-device maximum stack, and \(139.77\,\mathrm{fJ}\) reported PDP.\\
+SIMD carry gate & Static CMOS 8T, NOR2 4T, TG 5T & The 8T static-CMOS carry-gating cell is retained as the final modular implementation. The NOR2 candidate was slightly faster in the measured comparison, but the 8T implementation was retained for the final design.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Final datapath architecture}
+For bit \(i\), propagate and generate are
+\[
+p_i=a_i\oplus b_i,\qquad g_i=a_i b_i,
+\]
+and the carry relation is
+\[
+c_{i+1}=g_i+p_i c_i,\qquad s_i=p_i\oplus c_i.
+\]
+The selected 4-bit CLA uses grouped lookahead terms to reduce the serial carry path while keeping the maximum series stack at two devices. The SIMD extension instantiates two such 4-bit blocks. The carry between the blocks is controlled by
+\[
+c_{\mathrm{in,high}}=c_{\mathrm{out,low}}\land\overline{\mathrm{SIMD\_MODE}}.
+\]
+When \(\mathrm{SIMD\_MODE}=0\), the lower carry feeds the upper block and the circuit behaves as an 8-bit adder. When \(\mathrm{SIMD\_MODE}=1\), the inter-block carry is forced low, allowing two independent 4-bit additions.
+
+\figplaceholder{Overall registered CLA and SIMD datapath block diagram.}{Attach the final clean architecture diagram showing input registers, CLA core, output registers, two CLA4 blocks, carry gate, mode signal, and outputs.}
+
+\section{Part I -- Registered 4-bit Carry Look-Ahead Adder (40 Marks)}
+
+\subsection{I.1 Proposed structure}
+The registered design follows the timing model in the assignment: input operands and carry-in are captured before the combinational evaluation interval, the CLA computes the sum and final carry, and output registers capture the result on the next active clock edge. The combinational core is organized into propagate/generate generation, grouped carry lookahead, and sum generation.
+
+\figplaceholder{Registered CLA architecture and signal-level organization.}{Attach the annotated block diagram corresponding to the final implementation.}
+
+\subsection{I.2 Block topology and sizing}
+
+\subsubsection{Primitive gate evaluation}
+Primitive gates were characterized under the common simulation conditions before selecting the CLA logic. The XOR comparison shows the transmission-gate variant had the best isolated performance among the candidates tested: 8 transistors, \(127.50\,\mathrm{ps}\) worst delay, and \(21.04\,\mu\mathrm{W}\) average power, compared with \(185.30\,\mathrm{ps}\) and \(31.39\,\mu\mathrm{W}\) for the 10-transistor static implementation. This isolated-cell result is not used to claim that the complete sum network is a TG-XOR implementation.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.92\linewidth]{01_primitive_gates/B1_XOR_comparison.png}
+\caption{Primitive XOR implementation comparison.}
+\end{figure}
+
+The carry primitive comparison was used to select compact carry logic and suitable signal polarity between stages.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.92\linewidth]{01_primitive_gates/B1_Carry_comparison.png}
+\caption{Carry primitive implementation comparison.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.92\linewidth]{01_primitive_gates/B1_Cgate_comparison.png}
+\caption{SIMD carry-gating primitive comparison.}
+\end{figure}
+
+\subsubsection{D-flip-flop}
+The registered implementation uses a master--slave transmission-gate D flip-flop. The two level-sensitive storage stages are driven on opposite clock phases, producing edge-triggered behavior. The transmission gates provide the sampling and isolation paths; this is a conventional DFF topology implemented using CMOS transmission gates.
+
+\figplaceholder{DFF transistor-level schematic and sizing.}{Attach the annotated DFF schematic/netlist with transistor widths and lengths.}
+
+\subsubsection{Selected CLA4 topology}
+Three CLA architectures were compared. The ripple-carry implementation was smallest but had the largest delay. The flat expanded CLA improved delay, but its maximum stack was five devices. The grouped CLA provided the best measured delay and PDP among these alternatives while satisfying the two-device maximum stack objective.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.93\linewidth]{02_cla_architecture/B2_CLA4_architecture_comparison.png}
+\caption{Ripple-carry, expanded-CLA, and grouped-CLA comparison.}
+\end{figure}
+
+\begin{table}[H]\centering
+\caption{Architecture comparison from NGSPICE characterization.}
+\begin{tabular}{lrrrr}
+\toprule
+Architecture & Transistors & Max. stack & Worst delay (ps) & PDP (fJ)\\
+\midrule
+Ripple-carry adder & 130 & 2 & 798.50 & 157.73\\
+Expanded CLA & 152 & 5 & 698.81 & 177.02\\
+Grouped CLA & 212 & 2 & 483.90 & 139.77\\
+\bottomrule
+\end{tabular}
+\end{table}
+The grouped CLA is therefore used as the final 4-bit combinational core. Its transistor count is higher than ripple carry, but it offers substantially lower delay and a lower reported PDP, while avoiding the large series stack of the flat expanded implementation.
+
+\figplaceholder{Final transistor-level CLA4 schematic and/or block netlist.}{Attach the final CLA4 schematic with the P/G, carry, and sum blocks identified.}
+
+\subsection{I.3 NGSPICE block simulation and functional verification}
+The primitive gates and major CLA blocks were simulated independently before full integration. The waveforms below are the currently available simulation evidence. They should be read alongside the corresponding subcircuit and testbench files in the repository.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.94\linewidth]{05_waveforms/B5_XOR_waveform.png}
+\caption{XOR block transient waveform.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.94\linewidth]{05_waveforms/B5_Carry_waveform.png}
+\caption{Carry block transient waveform.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.94\linewidth]{05_waveforms/B5_CLA4_waveform.png}
+\caption{CLA4 combinational functionality waveform.}
+\end{figure}
+
+The CLA4 combinational network was exhaustively checked over all \(16\times16\times2=512\) input combinations. The recorded verification result was zero functional errors.
+
+\subsection{I.4 DFF setup, hold, and clock-to-Q}
+Setup time, hold time, and clock-to-Q were measured from NGSPICE transient simulations. Both schematic and post-layout values are shown below.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.92\linewidth]{03_registered_timing/B3_DFF_timing.png}
+\caption{DFF timing measurements and characterization.}
+\end{figure}
+\begin{table}[H]\centering
+\caption{DFF timing results (ps).}
+\begin{tabular}{lrr}
+\toprule
+Parameter & Schematic & Post-layout\\
+\midrule
+Clock-to-Q rise & 144.691 & 191.422\\
+Clock-to-Q fall & 124.660 & 157.978\\
+Setup rise & 14.880 & 22.490\\
+Setup fall & 58.290 & 79.140\\
+Hold rise & -7.030 & -8.640\\
+Hold fall & 24.460 & 32.300\\
+\bottomrule
+\end{tabular}
+\end{table}
+Negative measured hold values are retained as obtained from the timing characterization; they are not replaced with assumed positive values.
+
+\subsection{I.5 MAGIC layout, extraction, and block comparison}
+The layouts were prepared using the supplied SCN6M\_DEEP.09 technology file. The available layout set includes the inverter, AOI22, DFF, carry gate, 4-bit carry block, CLA4, registered CLA4, SIMD8, and the two top-level floorplans. The MAGIC source geometry was preserved during the screenshot and annotation pass. The reported verification state is zero DRC error groups for the 20 checked cells and 20 LVS matches with no mismatches.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_inv_5_10.png}\hfill
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_aoi22.png}
+\caption{Primitive inverter and AOI22 layouts.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_dff.png}\hfill
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_cgate.png}
+\caption{DFF and carry-gating cell layouts.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_carry4.png}\hfill
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_cla4.png}
+\caption{Carry4 and CLA4 layouts.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_cla4_reg.png}\hfill
+\includegraphics[width=0.48\linewidth]{06_magic_layouts/B6_simd8.png}
+\caption{Registered CLA4 and SIMD8 layouts.}
+\end{figure}
+
+\subsection*{I.5 Extracted-netlist audit and schematic-versus-PEX comparison}
+All 20 MAGIC cell layouts in \texttt{03\_magic/extracted/*.spice} pass \texttt{0} DRC errors (\texttt{logs/magic\_drc\_all.log}) and \texttt{20/20} LVS matches (\texttt{logs/magic\_lvs\_all.log}). Note that legacy references in \texttt{02\_spice/testbenches/tb\_\{nand2,nor2\}\_pex.sp} pointed to an earlier directory (\texttt{magic/extracted/*\_pex.sp}); those historical files are preserved untouched, while clean paired schematic-versus-extracted (PEX) comparisons using identical $V_{DD}=1.8\,\mathrm{V}$ and $20/10\lambda$ FO1 output loads were executed across all 14 combinational/leaf cells in \texttt{08\_report/final\_measurements/priority3\_pex\_audit/}, alongside verified sequential and system macros in \texttt{04\_postlayout/*\_pex.sp} and \texttt{logs/m4/}.
+
+\begin{table}[H]\centering
+\caption{Complete schematic-versus-extracted (PEX) block audit ($V_{DD}=1.8\,\mathrm{V}$, $20/10\lambda$ FO1 loads).}
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Block & Extracted netlist & Sch $t_{pd}$ (ps) & PEX $t_{pd}$ (ps) & $\Delta t_{pd}$ & Sch $P_{\mathrm{avg}}$ ($\mu$W) & PEX $P_{\mathrm{avg}}$ ($\mu$W) & $\Delta P$ \\
+\midrule
+\texttt{inv\_10\_20} & \texttt{03\_magic/extracted/inv\_10\_20.spice} & 35.04 & 37.93 & +8.2\% & 15.32 & 16.50 & +7.7\% \\
+\texttt{inv\_5\_10}  & \texttt{03\_magic/extracted/inv\_5\_10.spice}  & 44.73 & 48.57 & +8.6\% & 13.30 & 14.16 & +6.4\% \\
+\texttt{nand2}       & \texttt{03\_magic/extracted/nand2.spice}       & 52.41 & 58.41 & +11.4\% & 15.59 & 17.03 & +9.2\% \\
+\texttt{nor2}        & \texttt{03\_magic/extracted/nor2.spice}        & 64.46 & 71.58 & +11.1\% & 17.26 & 18.85 & +9.2\% \\
+\texttt{aoi21}       & \texttt{03\_magic/extracted/aoi21.spice}       & 82.63 & 84.28 & +2.0\% & 21.67 & 21.94 & +1.2\% \\
+\texttt{oai21}       & \texttt{03\_magic/extracted/oai21.spice}       & 88.57 & 94.14 & +6.3\% & 22.90 & 24.24 & +5.9\% \\
+\texttt{aoi22}       & \texttt{03\_magic/extracted/aoi22.spice}       & 108.36 & 110.46 & +1.9\% & 30.67 & 31.30 & +2.0\% \\
+\texttt{maj}         & \texttt{03\_magic/extracted/maj.spice}         & 96.76 & 99.03 & +2.3\% & 27.40 & 27.82 & +1.5\% \\
+\texttt{pg0}         & \texttt{03\_magic/extracted/pg0.spice}         & 228.37 & 259.47 & +13.6\% & 69.67 & 76.15 & +9.3\% \\
+\texttt{pg}          & \texttt{03\_magic/extracted/pg.spice}          & 267.81 & 311.24 & +16.2\% & 85.35 & 94.59 & +10.8\% \\
+\texttt{sum}         & \texttt{03\_magic/extracted/sum.spice}         & 59.74 & 60.62 & +1.5\% & 19.73 & 20.00 & +1.4\% \\
+\texttt{carry4}      & \texttt{03\_magic/extracted/carry4.spice}      & 307.27 & 369.71 & +20.3\% & 237.94 & 270.19 & +13.6\% \\
+\texttt{cgate}       & \texttt{03\_magic/extracted/cgate.spice}       & 110.84 & 123.77 & +11.7\% & 12.42 & 14.24 & +14.7\% \\
+\texttt{cla4} ($7A0{\rightarrow}B31$) & \texttt{04\_postlayout/cla4\_pex.sp} & 482.48 & 601.76 & +24.7\% & 315.27 & 396.31 & +25.7\% \\
+\texttt{dff} ($t_{cq,r}/t_{su,f}/t_{h,f}$) & \texttt{04\_postlayout/dff\_pex.sp} & 144.7 / 58.3 / 24.5 & 191.4 / 79.1 / 32.3 & +32--36\% & --- & --- & --- \\
+\texttt{cla4\_reg} ($t_{pd,\max}$ / @ $T_{\min}$) & \texttt{04\_postlayout/cla4\_reg\_pex.sp} & 555.19 & 734.30 & +32.3\% & 5802.00 & 6130.00 & +5.7\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.95\linewidth]{05_waveforms/P3_block_pex_comparison.png}
+\caption{Block-by-block schematic-versus-extracted (PEX) propagation delay across all 14 combinational/leaf cells and representative transient waveform overlays (\texttt{inv\_10\_20}, \texttt{nand2}, \texttt{carry4}, \texttt{cgate}).}
+\end{figure}
+
+\subsection{I.6 Integrated registered circuit verification}
+The integrated registered CLA was tested using NGSPICE. The functional waveform demonstrates register-to-register operation; the critical-path waveform is used for timing analysis.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.94\linewidth]{05_waveforms/B5_registered_CLA_functional.png}
+\caption{Registered CLA functional waveform.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.94\linewidth]{05_waveforms/B5_registered_CLA_critical.png}
+\caption{Registered CLA critical-path waveform.}
+\end{figure}
+
+The recorded registered timing checks passed at the minimum working clock period for both schematic and post-layout cases. At one clock period below the measured minimum, a failure was observed, supporting the reported boundary.
+
+\subsection{I.7 Floorplan and regular layout pitches}
+The MAGIC floorplan views are included below. The measured standard-cell height is \(79\lambda=7.11\,\mu\mathrm{m}\). The top-level cell bounding boxes are listed as measured from the MAGIC layout database; these dimensions are not to be confused with an inferred routing pitch.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.93\linewidth]{06_magic_layouts/B6_cla4_reg_floorplan.png}
+\caption{Registered CLA4 floorplan.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.93\linewidth]{06_magic_layouts/B6_simd8_floorplan.png}
+\caption{SIMD8 floorplan.}
+\end{figure}
+
+\begin{table}[H]\centering
+\caption{Measured top-level MAGIC bounding-box dimensions.}
+\begin{tabular}{lrr}
+\toprule
+Layout & Width (\(\mu\mathrm{m}\)) & Height (\(\mu\mathrm{m}\))\\
+\midrule
+Registered CLA4 & 254.16 & 74.88\\
+SIMD8 & 219.60 & 44.01\\
+CLA8 & 219.60 & 35.64\\
+CLA4 & 217.44 & 16.29\\
+Carry4 & 97.92 & 8.91\\
+DFF & 50.40 & 8.10\\
+Carry gate & 10.08 & 7.11\\
+AOI22 & 7.20 & 7.11\\
+Inverter & 2.88 & 7.11\\
+\bottomrule
+\end{tabular}
+\end{table}
+All 10 leaf cells and 4 row-level hierarchical cells (\texttt{inv\_5\_10}, \texttt{inv\_10\_20}, \texttt{nand2}, \texttt{nor2}, \texttt{aoi21}, \texttt{oai21}, \texttt{aoi22}, \texttt{maj}, \texttt{tg\_5\_10}, \texttt{tg\_10\_20}, \texttt{cgate}, \texttt{pg0}, \texttt{pg}, \texttt{sum}) share a uniform vertical standard-cell pitch of \(79\lambda=7.11\,\mu\mathrm{m}\) (\texttt{metal1} \(V_{DD}\) rail \(y\in[70,76]\lambda\), \texttt{metal1} \(GND\) rail \(y\in[0,6]\lambda\), documented in \texttt{work/w4\_magic/PHYSICAL\_DESIGN\_REPORT.md}). Horizontal cell widths vary by logic complexity as tabulated above.
+
+\subsection{I.8 Full-circuit post-layout extraction and comparison}
+The post-layout registered circuit was simulated using the extracted layout netlist. The table below compares the most important registered timing parameters between schematic and post-layout implementations.
+
+\begin{table}[H]\centering
+\caption{Registered CLA timing comparison.}
+\begin{tabular}{lrr}
+\toprule
+Metric & Schematic & Post-layout\\
+\midrule
+Minimum clock period (ps) & 751 & 983\\
+Maximum clock frequency (MHz) & 1331.56 & 1017.29\\
+Critical-path combinational delay (ps) & 555.19 & 734.30\\
+Clock-to-output (ps) & 696.42 & 921.43\\
+Setup margin at reported critical vector (ps) & 54.58 & 61.57\\
+\bottomrule
+\end{tabular}
+\end{table}
+The post-layout minimum period increases by \(+30.9\%\) (\(751\,\mathrm{ps}\rightarrow 983\,\mathrm{ps}\)) due to extracted parasitic junction and routing capacitance (798 capacitors in \texttt{04\_postlayout/cla4\_reg\_pex.sp}). Extraction and simulation evidence is recorded in \texttt{logs/magic\_extract\_all.log}, \texttt{logs/magic\_lvs\_all.log}, \texttt{logs/m4/post\_crit\_T983.log}, and \texttt{logs/m4/post\_tmin\_T983.log}, with the corresponding critical-path comparison bar chart shown below.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.92\linewidth]{03_registered_timing/B3_registered_CLA_critical_path.png}
+\caption{Registered CLA critical-path schematic-versus-post-layout timing breakdown at \(T_{\min}\).}
+\end{figure}
+
+\subsection{I.9 Post-layout critical path}
+The worst registered-path vector recorded in the timing audit is
+\[
+A=7_{\mathrm{H}},\qquad B=A_{\mathrm{H}},\qquad C_0=0\rightarrow1,
+\]
+which produces the recorded transition \(S=3_{\mathrm{H}}\rightarrow B_{\mathrm{H}}\) with final carry transition as measured in the simulation. The critical sum transition is \(S_3\) low-to-high. The measured combinational delay for this registered critical vector is \(734.30\,\mathrm{ps}\) post-layout, with clock-to-output \(921.43\,\mathrm{ps}\).
+
+The worst standalone combinational CLA4 transition and the critical transition in the registered circuit are not identical measurements. The standalone post-layout combinational worst delay was \(603.80\,\mathrm{ps}\), while the registered critical-vector measurement reported \(734.30\,\mathrm{ps}\). These are kept separate to avoid mixing different timing paths and measurement definitions.
+
+The registered critical-path transient waveform (\texttt{B5\_registered\_CLA\_critical.png}, Figure~10) and \texttt{B3\_registered\_CLA\_critical\_path.png} (Figure~12) show the \(0.9\,\mathrm{V}\) crossing points, input transition, and critical output transition.
+
+\subsection{I.10 Maximum clock frequency}
+The assignment defines the maximum clock frequency using the maximum propagation delay, setup time, and hold time:
+\[
+f_{\max}=\frac{1}{t_{pd,\max}+t_{\mathrm{setup}}+t_{\mathrm{hold}}}.
+\]
+The registered timing audit reports:
+\begin{itemize}
+\item Schematic minimum clock period: \(751\,\mathrm{ps}\), \(f_{\max}=1331.56\,\mathrm{MHz}\).
+\item Post-layout minimum clock period: \(983\,\mathrm{ps}\), \(f_{\max}=1017.29\,\mathrm{MHz}\).
+\end{itemize}
+The measured clock-boundary verification is summarized in the timing plot.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.93\linewidth]{03_registered_timing/B3_registered_CLA_clock_performance.png}
+\caption{Registered CLA minimum clock period and maximum-frequency characterization.}
+\end{figure}
+
+\subsection{I.11 Post-layout average dynamic power and PDP}
+The assignment formula \(T_{\mathrm{handout}}=t_{pd,\max}+t_{\mathrm{setup}}+t_{\mathrm{hold}}=734.30+79.14+32.30=845.74\,\mathrm{ps}\) (\(\approx 1.1824\,\mathrm{GHz}\)) was tested first on \texttt{04\_postlayout/cla4\_reg\_pex.sp} in two non-destructive scratch runs (\texttt{08\_report/final\_measurements/priority1\_cla4\_fmax/}):
+\begin{itemize}
+\item 20-vector power sequence (\texttt{HAND+RAND}): \textbf{FAILED} with \(13/100\) sample errors (first failure at vector~2 \((15,0,0)\) on \(qs_3=-8.27\times 10^{-5}\,\mathrm{V}\) instead of \(1.8\,\mathrm{V}\)).
+\item 78-vector timing/functional sequence: \textbf{FAILED} with \(41/390\) sample errors (first failure at vector~1 \((11,3,1)\) on \(qs_3=-4.46\times 10^{-5}\,\mathrm{V}\) instead of \(1.8\,\mathrm{V}\)).
+\end{itemize}
+This failure occurs because \(T_{\mathrm{handout}}\) omits the launching DFF clock-to-Q delay (\(t_{cq,\max}=187.13\,\mathrm{ps}\), yielding worst \(\mathrm{clk{\rightarrow}out}=921.43\,\mathrm{ps}>845.74\,\mathrm{ps}\)). Reliable operation cannot be claimed at \(845.74\,\mathrm{ps}\).
+
+At the verified post-layout sequential minimum working clock period \(T_{\min}=983\,\mathrm{ps}\) (\(f_{\max}=1017.29\,\mathrm{MHz}\), \(0/390\) errors in \texttt{logs/m4/post\_tmin\_T983.log} versus \(1/390\) failure at \(982\,\mathrm{ps}\) in \texttt{logs/m4/post\_tmin\_fail\_T982.log}), supply-current power was measured across 19 stable clock cycles (\texttt{HAND+RAND}, \(20/10\lambda\) inverter loads, \(V_{DD}=1.8\,\mathrm{V}\), deck integration bounds \texttt{from=1983p to=20660p}; NGSPICE \texttt{.meas} window \texttt{1.983000e-09} to \texttt{2.066200e-08}, \texttt{logs/m4/post\_power\_T983.log}):
+\[
+I_{\mathrm{avg}}=-3.405805\,\mathrm{mA},\qquad
+P_{\mathrm{avg}}=\frac{V_{DD}}{T}\int_{T_1}^{T_2}|I_{VDD}(t)|\,dt=1.8\times 3.405805\,\mathrm{mA}=\mathbf{6.130\,\mathrm{mW}},
+\]
+\[
+PDP=P_{\mathrm{avg}}\times t_{pd,\max}=6.130\,\mathrm{mW}\times 734.30\,\mathrm{ps}=\mathbf{4501.6\,\mathrm{fJ}}
+\]
+All \(100/100\) registered output samples passed at \(T=983\,\mathrm{ps}\) (compared against schematic \(P_{\mathrm{avg}}=5.802\,\mathrm{mW}\) and \(PDP=3221.0\,\mathrm{fJ}\) at \(T=751\,\mathrm{ps}\), \texttt{logs/m2/run\_cla\_power\_751.log}).
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.94\linewidth]{03_registered_timing/P1_cla4_reg_post_power_T983.png}
+\caption{Post-layout registered CLA4 (\texttt{cla4\_reg\_pex}) clock, registered output \(qs_3\), supply current, and instantaneous power over the 19-cycle integration window at \(T=983\,\mathrm{ps}\) (\(f_{\max}=1017.29\,\mathrm{MHz}\), \(100/100\) outputs pass).}
+\end{figure}
+
+\section{Part II -- SIMD-Reconfigurable 8-bit Adder (30 Marks)}
+
+\subsection{II.1 Architecture and mode operation}
+Two copies of the selected grouped CLA4 are used. The lower block computes bits \(3:0\), while the upper block computes bits \(7:4\). The inter-block carry is controlled by the carry-gating function:
+\[
+C_{\mathrm{in,high}}=C_{\mathrm{out,low}}\overline{\mathrm{SIMD\_MODE}}.
+\]
+\begin{description}
+\item[8-bit mode (\(\mathrm{SIMD\_MODE}=0\)):] carry propagates from the lower 4-bit CLA to the upper 4-bit CLA.
+\item[Dual 4-bit mode (\(\mathrm{SIMD\_MODE}=1\)):] inter-block carry is forced to zero so both halves perform independent additions.
+\end{description}
+The complete hierarchical schematic netlist is \texttt{02\_spice/lib/simd.sp} (\texttt{simd8} instantiating \texttt{cla4} \texttt{Xlo}, \texttt{cgate} \texttt{Xg}, and \texttt{cla4} \texttt{Xhi}), and the corresponding extracted post-layout netlist is \texttt{04\_postlayout/simd8\_pex.sp} (with baseline \texttt{cla8} in \texttt{04\_postlayout/cla8\_pex.sp}).
+
+\subsection{II.2 CMOS carry-gating cell}
+The carry-gating cell implements the Boolean function above. Three implementations were compared: an 8-transistor static-CMOS implementation (\texttt{cgate} in \texttt{02\_spice/gates/cgate.sp}: \texttt{inv 5/10} on \texttt{mode}, \texttt{nand2} with \(W_n=10\lambda, W_p=10\lambda\), and output \texttt{inv 10/20} on \texttt{cin1}), a 4-transistor NOR2 realization, and a 5-transistor transmission-gate realization. The NOR2 candidate produced a slightly lower Mode-0 worst delay in the schematic comparison; the 8T static-CMOS implementation was retained for full rail-to-rail buffering and modular MAGIC layout. Schematic-versus-PEX comparison of standalone \texttt{cgate} yields \(t_{pd}=110.84\,\mathrm{ps}\) (schematic) vs.\ \(123.77\,\mathrm{ps}\) (PEX, \(+11.7\%\)).
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.90\linewidth]{06_magic_layouts/B6_cgate.png}
+\caption{Final 8T static-CMOS carry-gating cell MAGIC layout (\texttt{03\_magic/extracted/cgate.spice}, 0 DRC, LVS clean).}
+\end{figure}
+
+\subsection{II.3 Schematic variant study and post-layout mode delays}
+Table~\ref{tab:simd_sch_variants} presents the schematic-level carry-gating architecture study from \texttt{logs/w1/results.json} (\texttt{B4\_SIMD8\_data.csv}); note that these values represent pre-layout schematic characterization. Post-layout extracted (\texttt{04\_postlayout/simd8\_pex.sp}, \texttt{logs/m4/simd\_post\_tpd.log}, \(890/890\) outputs passing at \(T_V=1500\,\mathrm{ps}\) with \(20/10\lambda\) inverter loads) yields worst-case propagation delays of \(\mathbf{1198.5\,\mathrm{ps}}\) in Mode~0 (\texttt{07,0A,0 -> FB,03,1} on \(S_7\)) and \(\mathbf{602.5\,\mathrm{ps}}\) in Mode~1 (\texttt{07,0A,0 -> FB,03,1} on \(S_3\), \(-49.7\%\)).
+
+\begin{table}[H]\centering
+\label{tab:simd_sch_variants}
+\caption{SIMD8 schematic-level comparison of carry-gating variants (\texttt{logs/w1/results.json}, pre-layout).}
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & Transistors & Mode 0 delay (ps) & Mode 0 power (\(\mu\)W) & Mode 1 delay (ps) & Mode 1 power (\(\mu\)W)\\
+\midrule
+Static CMOS 8T & 432 & 929.10 & 766.11 & 486.70 & 666.60\\
+NOR2 4T & 428 & 898.44 & 762.77 & 486.70 & 667.08\\
+TG 5T & 429 & 945.45 & 765.82 & 486.70 & 666.90\\
+\bottomrule
+\end{tabular}
+\end{table}
+All recorded checks for these comparisons had zero functional errors in both modes. The final fabricated-style layout uses the Static CMOS 8T carry gate.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.93\linewidth]{04_simd8/B4_SIMD8_system_comparison.png}
+\caption{SIMD8 schematic mode-wise delay and power comparison across carry-gating variants.}
+\end{figure}
+
+\subsection{II.4 Delay penalty, power penalty, and EDP against direct CLA8}
+The baseline direct 8-bit CLA (\texttt{04\_postlayout/cla8\_pex.sp}, with \(C_{\mathrm{out,0}}\) wired directly to \(C_{\mathrm{in,1}}\)) and the reconfigurable \texttt{simd8\_pex} macro were evaluated under identical input vectors, \(V_{DD}=1.8\,\mathrm{V}\), and \(20/10\lambda\) inverter output loads on all 10 outputs (\(S_7\dots S_0, C_4, C_8\)). Earlier baseline power checks at \(T=1400\,\mathrm{ps}\) did not establish the exact operating frequency limit. Binary search on the limiting post-layout \texttt{simd8\_pex} Mode~0 path verified that \(T=1350\,\mathrm{ps}\) and \(T=1393\,\mathrm{ps}\) both fail (\(109/110\) outputs), whereas \textbf{\(T_{\min,\mathrm{common}}=1394\,\mathrm{ps}\) (\(f_{\max,\mathrm{common}}=717.36\,\mathrm{MHz}\))} passes both the 11-vector power sequence (\(110/110\)) and the full 89-vector timing/functional set (\(890/890\)) across all three post-layout configurations (\texttt{cla8\_pex}, \texttt{simd8\_pex} Mode~0, and \texttt{simd8\_pex} Mode~1).
+
+Using the matched 10-cycle window (\(2394\text{--}16334\,\mathrm{ps}\), 11 pseudorandom \texttt{seed 7} vectors at \(T=1394\,\mathrm{ps}\), archived in \texttt{08\_report/final\_measurements/priority2\_simd8\_fmax/}):
+\[
+\Delta t_{pd}=t_{pd,\mathrm{SIMD}}-t_{pd,\mathrm{baseline}},\qquad
+\mathrm{Power\ Penalty}(\%)=\frac{P_{\mathrm{SIMD,mode0}}-P_{\mathrm{baseline}}}{P_{\mathrm{baseline}}}\times 100,\qquad
+EDP=P_{\mathrm{avg}}\times t_{pd}^{\,2}.
+\]
+
+\begin{table}[H]\centering
+\caption{Post-layout direct-CLA8 versus SIMD8 matched 10-cycle comparison at \(T_{\min,\mathrm{common}}=1394\,\mathrm{ps}\) (\(717.36\,\mathrm{MHz}\), \texttt{seed 7}, \(V_{DD}=1.8\,\mathrm{V}\)).}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Metric & Direct CLA8 baseline & SIMD8 Mode 0 (8-bit) & SIMD8 Mode 1 (dual 4-bit)\\
+\midrule
+\(A=\mathrm{FF}, B=00, C_{\mathrm{in},0}: 0{\rightarrow}1\) to \(S_7\) delay (ps) & 1002.6 & 1029.0 (\(+26.3\,\mathrm{ps}, +2.6\%\)) & --- (\(S_7\) stays 0) \\
+Worst-case propagation delay \(t_{pd,\max}\) (ps) & 1116.2 & 1198.5 (\(+82.3\,\mathrm{ps}, +7.37\%\)) & 602.5 (\(-46.0\%\)) \\
+Average power over 10 cycles (\(\mu\)W) & 1358.01 & 1375.10 (\(+1.26\%\)) & 1190.63 (\(-12.33\%\)) \\
+EDP using \(C_{\mathrm{in},0}\rightarrow S_7\) delay (\(10^{-21}\,\mathrm{J{\cdot}s}\)) & 1.3651 & 1.4560 (\(+6.66\%\)) & --- \\
+EDP using worst-case \(t_{pd,\max}\) (\(10^{-21}\,\mathrm{J{\cdot}s}\)) & 1.6919 & 1.9752 (\(+16.74\%\)) & 0.4322 (\(-74.46\%\)) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.95\linewidth]{04_simd8/P2_simd8_matched_power_T1394.png}
+\caption{Post-layout direct-CLA8 vs.\ SIMD8 matched 10-cycle average power, EDP (\(10^{-21}\,\mathrm{J{\cdot}s}=\mathrm{pJ{\cdot}ns}\)), and cycles~1--3 supply current at \(T=1394\,\mathrm{ps}\) (\(717.36\,\mathrm{MHz}\)).}
+\end{figure}
+
+\section{Part III -- Verilog and FPGA Implementation (30 Marks)}
+
+\subsection{III.1 Behavioural Verilog and simulation}
+The Verilog design includes behavioral and structural descriptions of the 4-bit CLA and 8-bit SIMD-reconfigurable adder verified with Icarus Verilog (\texttt{logs/verilog/}) and Vivado \texttt{xsim} (\texttt{06\_fpga/*/reports/sim\_behavioral.log}). Both exhaustive combinational sweeps and negative self-checks (injected error detection) passed:
+\begin{itemize}
+\item Behavioral and structural CLA4 (\texttt{logs/verilog/beh\_tb\_cla.log}, \texttt{tb\_cla4.log}): all 512 combinations of \(A\), \(B\), and \(C_{\mathrm{in}}\) passed with \(0\) errors; negative test passed.
+\item Behavioral and structural SIMD8 (\texttt{logs/verilog/beh\_tb\_simd.log}, \texttt{tb\_simd8.log}): all \(131{,}072\) Mode~0 combinations and \(131{,}072\) Mode~1 combinations (both 4-bit halves) passed with \(0\) errors; negative test passed.
+\item Registered top wrappers (\texttt{logs/verilog/tb\_cla4\_top.log}, \texttt{tb\_simd8\_top.log}): pipeline latency, mode-switching, and Vivado behavioral testbenches passed.
+\end{itemize}
+Vivado elaborated RTL schematics illustrating the hardware wrapper architecture (clock-divided \(762.94\,\mathrm{Hz}\) alternating scope multiplexers, switch/button registers, and adder cores) are shown in Figures~\ref{fig:viv_cla4}--\ref{fig:viv_simd8}.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.95\linewidth]{07_fpga/vivado_cla4_elaborated_schematic.png}
+\caption{Vivado elaborated RTL schematic for the 4-bit CLA hardware wrapper (\texttt{top\_cla4\_scope\_direct}).}\label{fig:viv_cla4}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.95\linewidth]{07_fpga/vivado_simd8_elaborated_schematic.png}
+\caption{Vivado elaborated RTL schematic for the 8-bit SIMD adder hardware wrapper (\texttt{top\_simd\_scope}).}\label{fig:viv_simd8}
+\end{figure}
+
+\subsection{III.2 FPGA synthesis, implementation, and hardware validation}
+Both designs were synthesized, placed, routed, and bitstream-generated in Vivado 2025.2 targeting the RealDigital Boolean board (\texttt{XC7S50-CSG324A}, Vivado part \texttt{xc7s50csga324-1}, \(100.0\,\mathrm{MHz}\) \texttt{sys\_clk} constraint, \texttt{06\_fpga/4bit\_cla/} and \texttt{06\_fpga/simd8/}). Both builds closed timing cleanly with zero failing endpoints (\(\mathrm{TNS}=0\), \(\mathrm{THS}=0\), \(\mathrm{TPWS}=0\)).
+
+\begin{table}[H]\centering
+\caption{Vivado 2025.2 post-implementation utilization, timing, and power (\texttt{xc7s50csga324-1}, \(100\,\mathrm{MHz}\)).}
+\small
+\begin{tabular}{lrr}
+\toprule
+Metric & 4-bit CLA (\texttt{top\_cla4\_scope\_direct}) & 8-bit SIMD (\texttt{top\_simd\_scope}) \\
+\midrule
+Slice LUTs (of 32,600) & 14 (0.04\%) & 51 (0.16\%) \\
+Slice Registers / FFs (of 65,200) & 36 (0.06\%) & 130 (0.20\%) \\
+Bonded IOBs (of 210) & 35 (16.67\%) & 49 (23.33\%) \\
+WNS / WHS (ns) & \(+6.668\) / \(+0.192\) & \(+5.288\) / \(+0.178\) \\
+Worst Data Path Delay (ns) & 3.207 (29.1\% logic / 70.9\% route) & 4.364 (24.1\% logic / 75.9\% route) \\
+Total On-Chip Power (W) & 0.090 (0.018 dyn, 0.072 stat) & 0.117 (0.045 dyn, 0.072 stat) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Physical board tests and Keysight EDUX1052A oscilloscope captures (\texttt{07\_figures/07\_fpga/}, audited in \texttt{08\_report/final\_measurements/hardware\_evidence\_table.md}) confirm \(762.94\,\mathrm{Hz}\) Pmod output toggling (\(\mathrm{HOLD\_BITS}=16\), \(100\,\mathrm{MHz}/2^{17}\)) and SIMD8 Mode~1 addition (\(0x08 + 0x01 = 0x09\), \(C_{\mathrm{in}}=0\)). Measured DSO edge intervals of \(19.0\text{--}22.7\,\mathrm{ns}\) reflect external Pmod IOBUF/channel transition skew rather than internal core propagation delay (\(3.207\,\mathrm{ns}\) / \(4.364\,\mathrm{ns}\) static STA). Where camera angle or shutter timing introduced ambiguity or mismatch (\texttt{cla4\_fpga.jpeg}, \texttt{mode0\_fpga.jpeg}, \texttt{mode1\_cin1\_fpga.jpeg}), findings are reported transparently without fabricating unverified switch vectors.
+
+\begin{table}[H]\centering
+\caption{Audited physical FPGA board and oscilloscope capture summary (\texttt{07\_figures/07\_fpga/}).}
+\small
+\begin{tabularx}{\linewidth}{llXX}
+\toprule
+Capture file & Scope / Test Target & Observed State & Assessment \\
+\midrule
+\texttt{mode1\_cin0\_fpga.jpeg} & SIMD8 Mode 1, \(C_{\mathrm{in}}=0\) & \texttt{SW8=1, SW3=1} (\(A=8, B=1\)); \texttt{LD11=1}, \texttt{LD3=1, LD0=1} (\(0x09\)) & \textbf{Verified match} (\(8+1=9\)) \\
+\texttt{mode1\_cin0\_dso.jpeg}  & SIMD8 Mode 1 DSO & \(2.00/3.30\,\mathrm{V/div}\), \(44.00\,\mathrm{ns/div}\), \(\mathrm{Delay(1{\rightarrow}2)}=21.9\,\mathrm{ns}\) & \textbf{Pass} (single-edge capture) \\
+\texttt{mode1\_cin1\_ds0.jpeg}  & SIMD8 Mode 1 toggling & \(1.00/2.00\,\mathrm{V/div}\), \(500\,\mu\mathrm{s/div}\), \(\mathrm{Freq(1,2)}=762.09/762.08\,\mathrm{Hz}\) & \textbf{Verified} (\(762.94\,\mathrm{Hz}\) rate) \\
+\texttt{mode1\_cin1\_fpga.jpeg} & SIMD8 Mode 1, \(C_{\mathrm{in}}=1\) & \texttt{LD11=1, LD10=1, LD3=1, LD0=1} (\(0x09\)); slides obscured & \textbf{Partial} (mode/sum visible) \\
+\texttt{mode0\_dso.jpeg}        & SIMD8 Mode 0 DSO & \(2.00/3.30\,\mathrm{V/div}\), \(44.00\,\mathrm{ns/div}\), \(\mathrm{Delay(1{\rightarrow}2)}=19.0\,\mathrm{ns}\) & \textbf{Partial} (wide board view) \\
+\texttt{cla\_dso\_1.jpeg}       & CLA4 toggling DSO & \texttt{LD3:1=1} (\texttt{LD15:5=0}); \(500\,\mu\mathrm{s/div}\), \(\mathrm{Freq}=762.05\,\mathrm{Hz}\) & \textbf{Verified} (rate \& CLA4 LEDs) \\
+\texttt{cla4\_dso.jpeg}, \texttt{cla\_dso\_2.jpeg} & CLA4 edge zooms & \(1.00\,\mathrm{V/div}\), \(100 / 10\,\mathrm{ns/div}\); \(\mathrm{Delay}=20.0 / 22.7\,\mathrm{ns}\) & \textbf{Pass} (Pmod transition) \\
+\texttt{mode0\_fpga.jpeg}       & SIMD8 Mode 0 photo & \texttt{SW12=1, SW8=1} (\(0x11\)), \texttt{LD4,2,1,0=1} (\(0x17\)) & \textbf{Discrepancy} (vector mismatch) \\
+\texttt{cla4\_fpga.jpeg}        & Labeled CLA4 photo & \texttt{LD11,10,6,5,3,1=1} (upper LEDs impossible in \texttt{top\_cla4}) & \textbf{Mislabeled} (not canonical CLA4) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.48\linewidth]{07_fpga/mode1_cin0_fpga.jpeg}\hfill
+\includegraphics[width=0.48\linewidth]{07_fpga/mode1_cin0_dso.jpeg}
+\caption{Verified SIMD8 Mode~1 (\(C_{\mathrm{in}}=0\)) board LED result (\(A=8, B=1\Rightarrow 9\)) and Keysight DSO edge capture (\(\mathrm{Delay}=21.9\,\mathrm{ns}\)).}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.48\linewidth]{07_fpga/cla_dso_1.jpeg}\hfill
+\includegraphics[width=0.48\linewidth]{07_fpga/cla_dso_2.jpeg}
+\caption{Canonical 4-bit CLA DSO captures confirming \(762.05\,\mathrm{Hz}\) Pmod stimulus toggling (\(500\,\mu\mathrm{s/div}\)) and \(10\,\mathrm{ns/div}\) edge zoom (\(\mathrm{Delay}=22.7\,\mathrm{ns}\)).}
+\end{figure}
+
+\section{Conclusion}
+The project delivered a grouped 4-bit CLA core and reused two instances with an 8T static-CMOS carry-gating block to construct a reconfigurable 8-bit/dual-4-bit SIMD adder. Every cell passed \(0\) DRC and \(20/20\) LVS verification in MAGIC, and paired schematic-versus-extracted NGSPICE runs across all 14 combinational/leaf cells, DFF, registered CLA4, baseline CLA8, and SIMD8 quantified interconnect parasitics cleanly. Testing \texttt{cla4\_reg\_pex} proved that the simplified \(845.74\,\mathrm{ps}\) period fails functionality (`13/100`), whereas verified sequential operation at \(T_{\min}=983\,\mathrm{ps}\) (\(1017.29\,\mathrm{MHz}\)) consumes \(6.130\,\mathrm{mW}\) (\(\mathrm{PDP}=4501.6\,\mathrm{fJ}\)). Under matched 10-cycle operation at the common post-layout limit \(T_{\min,\mathrm{common}}=1394\,\mathrm{ps}\) (\(717.36\,\mathrm{MHz}\)), SIMD8 Mode~0 incurs a \(+26.3\,\mathrm{ps}\) (\(+2.6\%\)) \(C_{\mathrm{in},0}\rightarrow S_7\) delay penalty and a \(+1.26\%\) power penalty (\(1375.10\) vs.\ \(1358.01\,\mu\mathrm{W}\)), while Mode~1 saves \(12.33\%\) average power (\(1190.63\,\mu\mathrm{W}\)) and \(74.46\%\) worst-case EDP. Exhaustive Verilog verification and timing-clean Vivado 2025.2 FPGA builds (\(+6.668\,\mathrm{ns}\) / \(+5.288\,\mathrm{ns}\) WNS at \(100\,\mathrm{MHz}\)) complete the end-to-end flow.
+
+\section*{Repository and Reproducibility}
+All project sources, SPICE decks, MAGIC layouts, extracted netlists, Verilog modules, Vivado 2025.2 projects (\texttt{06\_fpga/}), measurement bundles (\texttt{08\_report/final\_measurements/}), and figures (\texttt{07\_figures/}) are maintained in:
+\begin{center}
+\url{https://github.com/chirayudp/CLA-SIMD-VLSI-Design}
+\end{center}
+
+\appendix
+\section{Figures included}
+The report integrates the verified figure suite in \texttt{07\_figures/}: primitive gate comparisons (\texttt{B1\_*}), CLA4 architecture comparison (\texttt{B2\_*}), DFF and registered clock performance (\texttt{B3\_*}, \texttt{P1\_cla4\_reg\_post\_power\_T983}), SIMD8 variant and matched-\(f_{\max}\) comparisons (\texttt{B4\_*}, \texttt{P2\_simd8\_matched\_power\_T1394}), schematic and PEX waveforms (\texttt{B5\_*}, \texttt{P3\_block\_pex\_comparison}), MAGIC layouts and floorplans (\texttt{B6\_*}), and Vivado schematics plus hardware captures (\texttt{07\_fpga/*}).
+
+\section{Verification checklist}
+\begin{itemize}
+\item[\(\boxtimes\)] I.1--I.11 completed, including block-by-block PEX audit, failure check at \(845.74\,\mathrm{ps}\), and verified 19-cycle power/PDP at \(983\,\mathrm{ps}\).
+\item[\(\boxtimes\)] II.1--II.4 completed with schematic caption fix and matched 10-cycle baseline direct CLA8 vs.\ SIMD8 comparison at \(T=1394\,\mathrm{ps}\).
+\item[\(\boxtimes\)] III.1--III.2 completed with exhaustive Verilog results, Vivado 2025.2 metrics, and audited board/oscilloscope evidence.
+\item[\(\boxtimes\)] Plots and CSVs archived with consistent units and source annotations under \texttt{07\_figures/} and \texttt{08\_report/final\_measurements/}.
+\item[\(\square\)] Compile \texttt{08\_report/main.tex} to \texttt{ChirayuDP\_2025102013.pdf} in an environment with \texttt{pdflatex} installed (no TeX binary present in current container).
+\end{itemize}
+\end{document}

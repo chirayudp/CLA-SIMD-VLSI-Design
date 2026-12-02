@@ -1,0 +1,161 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * carry4 (post-layout pex)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+gb1                                        1.8
+c2                                 2.62462e-08
+c1b                                        1.8
+tb1                                          0
+c0b                                        1.8
+c0                                           0
+xdut.t21                                   1.8
+xdut.g21                           2.62462e-08
+c3b                                        1.8
+c1                                 8.77924e-09
+b0                                           0
+a0                                         1.8
+c2b                                        1.8
+c3                                 8.58928e-09
+c4                                  9.4031e-09
+xdut.c4b                                   1.8
+xdut.t32                                   1.8
+xdut.g32                           2.62462e-08
+tb2                                          0
+tb3                                          0
+gb2                                        1.8
+gb3                                        1.8
+lc0b                               7.11605e-09
+lc1                                        1.8
+lc1b                               7.11606e-09
+lc2                                        1.8
+lc2b                               7.11605e-09
+lc3                                        1.8
+lc3b                               7.11605e-09
+lc4                                        1.8
+pa_00                              7.31552e-10
+bpa_00#branch                                0
+vdd#branch                        -4.06418e-10
+vtb3#branch                                  0
+vtb2#branch                                  0
+vtb1#branch                                  0
+vgb3#branch                                  0
+vgb2#branch                                  0
+vgb1#branch                                  0
+vc0#branch                                   0
+vb0#branch                                   0
+va0#branch                                   0
+
+ Reference value :  3.43400e-09
+No. of Data Rows : 3194
+
+  Measurements for Transient Analysis
+
+tplh                =  3.565390e-10 targ=  2.356539e-09 trig=  2.000000e-09
+tphl                =  3.828836e-10 targ=  4.382884e-09 trig=  4.000000e-09
+tpd                 =  3.69711e-10
+p_avg               =  2.701863e-04 from=  1.000000e-09 to=  5.002000e-09
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+gb1                                        1.8
+c2                                 2.62462e-08
+c1b                                        1.8
+tb1                                          0
+c0b                                        1.8
+c0                                           0
+xdut.t21                                   1.8
+xdut.g21                           2.62462e-08
+c3b                                        1.8
+c1                                 8.77924e-09
+b0                                           0
+a0                                         1.8
+c2b                                        1.8
+c3                                 8.58928e-09
+c4                                  9.4031e-09
+xdut.c4b                                   1.8
+xdut.t32                                   1.8
+xdut.g32                           2.62462e-08
+tb2                                          0
+tb3                                          0
+gb2                                        1.8
+gb3                                        1.8
+lc0b                               7.11605e-09
+lc1                                        1.8
+lc1b                               7.11606e-09
+lc2                                        1.8
+lc2b                               7.11605e-09
+lc3                                        1.8
+lc3b                               7.11605e-09
+lc4                                        1.8
+pa_00                              7.31552e-10
+bpa_00#branch                                0
+vdd#branch                        -4.06418e-10
+vtb3#branch                                  0
+vtb2#branch                                  0
+vtb1#branch                                  0
+vgb3#branch                                  0
+vgb2#branch                                  0
+vgb1#branch                                  0
+vc0#branch                                   0
+vb0#branch                                   0
+va0#branch                                   0
+
+ Reference value :  8.60560e-10
+ Reference value :  4.81800e-09
+No. of Data Rows : 3194
+
+  Measurements for Transient Analysis
+
+tplh                =  3.565390e-10 targ=  2.356539e-09 trig=  2.000000e-09
+tphl                =  3.828836e-10 targ=  4.382884e-09 trig=  4.000000e-09
+tpd                 =   failed
+p_avg               =  2.701863e-04 from=  1.000000e-09 to=  5.002000e-09
+
+
+Total analysis time (seconds) = 0.62
+
+Total elapsed time (seconds) = 0.625 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  456.199 MB.
+Maximum ngspice program size =   32.180 MB.
+Current ngspice program size =   15.035 MB.
+
+Shared ngspice pages =   10.312 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   12.914 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Netlist line no. 27:
+insertnumber: fails.
+  s = ".meas tran tpd param=    3.697113176011541e-10   " u="  3.697113176011541e-10  " id=0

@@ -1,0 +1,70 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * pg (post-layout pex)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+tb                                         1.8
+b                                            0
+a                                            0
+gb                                         1.8
+pb                                         1.8
+p                                   1.8592e-08
+lgb                                7.11605e-09
+ltb                                7.11605e-09
+lp                                         1.8
+lpb                                7.11605e-09
+pa_00                              2.02756e-10
+bpa_00#branch                                0
+vdd#branch                        -1.12642e-10
+vb#branch                                    0
+va#branch                                    0
+
+
+No. of Data Rows : 5202
+
+  Measurements for Transient Analysis
+
+tphl_pb             =  2.928532e-10 targ=  2.292853e-09 trig=  2.000000e-09
+tplh_pb             =  3.296162e-10 targ=  4.329616e-09 trig=  4.000000e-09
+tphl_gb             =  4.954352e-11 targ=  6.049544e-09 trig=  6.000000e-09
+tplh_gb             =  7.585042e-11 targ=  8.075850e-09 trig=  8.000000e-09
+tpd_pb              =  3.11235e-10
+tpd_gb              =  6.26970e-11
+p_avg               =  9.458949e-05 from=  1.000000e-09 to=  9.000000e-09
+
+
+Total analysis time (seconds) = 0.162
+
+Total elapsed time (seconds) = 0.164 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  450.453 MB.
+Maximum ngspice program size =   29.926 MB.
+Current ngspice program size =   13.188 MB.
+
+Shared ngspice pages =   10.727 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.660 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

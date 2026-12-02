@@ -1,0 +1,251 @@
+
+*** Running vivado
+    with args -log top_simd_scope.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_simd_scope.tcl
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  2 17:19:21 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source top_simd_scope.tcl -notrace
+Command: synth_design -top top_simd_scope -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 49890
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2171.594 ; gain = 481.188 ; free physical = 174 ; free virtual = 3952
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_simd_scope' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/top_simd_scope.v:57]
+INFO: [Synth 8-6157] synthesizing module 'btn_toggle' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/top_simd_scope.v:31]
+	Parameter TOGGLE bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'btn_toggle' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/top_simd_scope.v:31]
+INFO: [Synth 8-6157] synthesizing module 'simd_cla_8bit' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:150]
+INFO: [Synth 8-6157] synthesizing module 'd_ff' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'd_ff' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:3]
+INFO: [Synth 8-6157] synthesizing module 'simd_cla_8bit_comb' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:113]
+INFO: [Synth 8-6157] synthesizing module 'cla_4bit_comb' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:68]
+INFO: [Synth 8-6157] synthesizing module 'pg_block' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'pg_block' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:31]
+INFO: [Synth 8-6157] synthesizing module 'cla_gen' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:43]
+INFO: [Synth 8-6155] done synthesizing module 'cla_gen' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:43]
+INFO: [Synth 8-6157] synthesizing module 'sum' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:58]
+INFO: [Synth 8-6155] done synthesizing module 'sum' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:58]
+INFO: [Synth 8-6155] done synthesizing module 'cla_4bit_comb' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:68]
+INFO: [Synth 8-6157] synthesizing module 'carry_gate_cell' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:100]
+INFO: [Synth 8-6155] done synthesizing module 'carry_gate_cell' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:100]
+INFO: [Synth 8-6155] done synthesizing module 'simd_cla_8bit_comb' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:113]
+INFO: [Synth 8-6157] synthesizing module 'd_ff_1bit' [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'd_ff_1bit' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'simd_cla_8bit' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v:150]
+INFO: [Synth 8-6155] done synthesizing module 'top_simd_scope' (0#1) [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/top_simd_scope.v:57]
+WARNING: [Synth 8-3917] design top_simd_scope has port led[15] driven by constant 0
+WARNING: [Synth 8-3917] design top_simd_scope has port led[14] driven by constant 0
+WARNING: [Synth 8-3917] design top_simd_scope has port led[13] driven by constant 0
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2257.562 ; gain = 567.156 ; free physical = 189 ; free virtual = 3911
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2272.406 ; gain = 582.000 ; free physical = 185 ; free virtual = 3907
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2272.406 ; gain = 582.000 ; free physical = 185 ; free virtual = 3907
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2272.406 ; gain = 0.000 ; free physical = 185 ; free virtual = 3907
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/constraints/top_simd_scope.xdc]
+Finished Parsing XDC File [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/constraints/top_simd_scope.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/constraints/top_simd_scope.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_simd_scope_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_simd_scope_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2384.145 ; gain = 0.000 ; free physical = 178 ; free virtual = 3947
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2384.180 ; gain = 0.000 ; free physical = 170 ; free virtual = 3940
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2384.180 ; gain = 693.773 ; free physical = 327 ; free virtual = 4012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2392.148 ; gain = 701.742 ; free physical = 327 ; free virtual = 4012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2392.148 ; gain = 701.742 ; free physical = 327 ; free virtual = 4012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2392.148 ; gain = 701.742 ; free physical = 318 ; free virtual = 4008
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      4 Bit         XORs := 4     
++---Registers : 
+	                4 Bit    Registers := 6     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 12    
++---Muxes : 
+	   2 Input    8 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design top_simd_scope has port led[15] driven by constant 0
+WARNING: [Synth 8-3917] design top_simd_scope has port led[14] driven by constant 0
+WARNING: [Synth 8-3917] design top_simd_scope has port led[13] driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2392.148 ; gain = 701.742 ; free physical = 285 ; free virtual = 3981
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2446.148 ; gain = 755.742 ; free physical = 182 ; free virtual = 3889
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2476.195 ; gain = 785.789 ; free physical = 226 ; free virtual = 3868
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2476.195 ; gain = 785.789 ; free physical = 264 ; free virtual = 3867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2644.008 ; gain = 953.602 ; free physical = 426 ; free virtual = 3708
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2644.008 ; gain = 953.602 ; free physical = 426 ; free virtual = 3708
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2644.008 ; gain = 953.602 ; free physical = 424 ; free virtual = 3708
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2644.008 ; gain = 953.602 ; free physical = 424 ; free virtual = 3708
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2644.008 ; gain = 953.602 ; free physical = 424 ; free virtual = 3708
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2644.008 ; gain = 953.602 ; free physical = 424 ; free virtual = 3708
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    19|
+|3     |LUT1   |     4|
+|4     |LUT2   |    10|
+|5     |LUT3   |    17|
+|6     |LUT4   |    11|
+|7     |LUT5   |     4|
+|8     |LUT6   |    22|
+|9     |FDCE   |    26|
+|10    |FDRE   |    94|
+|11    |IBUF   |    21|
+|12    |OBUF   |    28|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2644.008 ; gain = 953.602 ; free physical = 424 ; free virtual = 3709
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2644.008 ; gain = 841.828 ; free physical = 475 ; free virtual = 3712
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2644.016 ; gain = 953.602 ; free physical = 474 ; free virtual = 3711
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2644.016 ; gain = 0.000 ; free physical = 467 ; free virtual = 3712
+INFO: [Netlist 29-17] Analyzing 19 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2700.035 ; gain = 0.000 ; free physical = 612 ; free virtual = 3857
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: f582feb6
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 6 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:15 . Memory (MB): peak = 2700.070 ; gain = 1086.992 ; free physical = 603 ; free virtual = 3856
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1786.503; main = 1786.503; forked = 280.395
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3386.398; main = 2700.039; forked = 994.246
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2724.047 ; gain = 0.000 ; free physical = 602 ; free virtual = 3856
+INFO: [Common 17-1381] The checkpoint '/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/project/simd_scope.runs/synth_1/top_simd_scope.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_simd_scope_utilization_synth.rpt -pb top_simd_scope_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 17:19:38 2026...

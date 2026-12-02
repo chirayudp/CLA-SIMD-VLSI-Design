@@ -1,0 +1,57 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * aoi21 (schematic)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.m                                     1.8
+vlo                                          0
+y                                          1.8
+a                                            0
+vhi                                        1.8
+xdut.n1                                1.41739
+ld                                 7.11606e-09
+pa_00                              7.10447e-11
+bpa_00#branch                                0
+vdd#branch                        -3.94693e-11
+vlo#branch                                   0
+vhi#branch                                   0
+va#branch                                    0
+
+
+No. of Data Rows : 3527
+
+  Measurements for Transient Analysis
+
+tphl                =  6.610995e-11 targ=  2.066110e-09 trig=  2.000000e-09
+tplh                =  9.914251e-11 targ=  4.099143e-09 trig=  4.000000e-09
+tpd                 =  8.26262e-11
+p_avg               =  2.166910e-05 from=  1.000000e-09 to=  5.001000e-09
+
+
+Total analysis time (seconds) = 0.054
+
+Total elapsed time (seconds) = 0.056 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  455.766 MB.
+Maximum ngspice program size =   29.680 MB.
+Current ngspice program size =   12.680 MB.
+
+Shared ngspice pages =   10.418 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   10.414 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver

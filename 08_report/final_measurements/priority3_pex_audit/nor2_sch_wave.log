@@ -1,0 +1,102 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * nor2 (schematic)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.m                                     1.8
+a                                            0
+y                                          1.8
+b                                            0
+ld                                 7.11606e-09
+pa_00                              5.70408e-11
+bpa_00#branch                                0
+vdd#branch                        -3.16893e-11
+vb#branch                                    0
+va#branch                                    0
+
+
+No. of Data Rows : 7045
+
+  Measurements for Transient Analysis
+
+tphl_b              =  5.313241e-11 targ=  2.028132e-09 trig=  1.975000e-09
+tplh_b              =  5.957317e-11 targ=  4.034573e-09 trig=  3.975000e-09
+tpd_b               =  5.63528e-11
+tphl_a              =  7.131217e-11 targ=  6.046312e-09 trig=  5.975000e-09
+tplh_a              =  7.380563e-11 targ=  8.048806e-09 trig=  7.975000e-09
+tpd_a               =  7.25589e-11
+tpd_avg             =  6.44558e-11
+p_avg               =  1.726378e-05 from=  2.000000e-09 to=  1.000020e-08
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.m                                     1.8
+a                                            0
+y                                          1.8
+b                                            0
+ld                                 7.11606e-09
+pa_00                              5.70408e-11
+bpa_00#branch                                0
+vdd#branch                        -3.16893e-11
+vb#branch                                    0
+va#branch                                    0
+
+ Reference value :  8.74300e-09
+No. of Data Rows : 7045
+
+  Measurements for Transient Analysis
+
+tphl_b              =  5.313241e-11 targ=  2.028132e-09 trig=  1.975000e-09
+tplh_b              =  5.957317e-11 targ=  4.034573e-09 trig=  3.975000e-09
+tpd_b               =   failed
+tphl_a              =  7.131217e-11 targ=  6.046312e-09 trig=  5.975000e-09
+tplh_a              =  7.380563e-11 targ=  8.048806e-09 trig=  7.975000e-09
+tpd_a               =   failed
+tpd_avg             =   failed
+p_avg               =  1.726378e-05 from=  2.000000e-09 to=  1.000020e-08
+
+
+Total analysis time (seconds) = 0.24
+
+Total elapsed time (seconds) = 0.245 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  457.832 MB.
+Maximum ngspice program size =   30.492 MB.
+Current ngspice program size =   13.469 MB.
+
+Shared ngspice pages =   10.336 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   11.227 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver
+Using SPARSE 1.3 as Direct Linear Solver
+Netlist line no. 14:
+insertnumber: fails.
+  s = ".meas tran tpd_b param=    5.635279300636678e-11   " u="  5.635279300636678e-11  " id=0
+Netlist line no. 17:
+insertnumber: fails.
+  s = ".meas tran tpd_a param=    7.255889828985585e-11   " u="  7.255889828985585e-11  " id=0
+Netlist line no. 18:
+insertnumber: fails.
+  s = ".meas tran tpd_avg param=    6.445584564811131e-11   " u="  6.445584564811131e-11  " id=0

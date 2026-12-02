@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/project/simd_scope.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/rtl/SIMD.v,1796159325,verilog,,/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/testbench/SIMD_tb.v,,carry_gate_cell;cla_4bit_comb;cla_gen;d_ff;d_ff_1bit;pg_block;simd_cla_8bit;simd_cla_8bit_comb;sum,,,../../../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,
+/home/chirayudp/designs/cla_simd_project/06_fpga/simd8/testbench/SIMD_tb.v,1796159325,verilog,,,,tb_simd_cla_8bit,,,../../../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,

@@ -1,0 +1,166 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * cla4 (schematic)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.xpg0.xt.m                        0.431055
+a0                                         1.8
+xdut.tb0                           1.40103e-08
+b0                                           0
+xdut.xpg0.xp.m                             1.8
+xdut.p0                                    1.8
+xdut.xpg0.xp.n1                    1.01746e-08
+xdut.pb0                           8.23297e-09
+xdut.gb1                                   1.8
+a1                                         1.8
+b1                                           0
+xdut.xpg1.xg.n1                    1.01746e-08
+xdut.xpg1.xg_2.n1                  1.01746e-08
+xdut.xpg1.xt.m                        0.431055
+xdut.tb1                           1.40103e-08
+xdut.xpg1.xt_2.m                      0.431055
+xdut.xpg1.xp.m                             1.8
+xdut.p1                                    1.8
+xdut.xpg1.xp.n1                    1.01746e-08
+xdut.pb1                           8.23297e-09
+xdut.gb2                                   1.8
+a2                                         1.8
+b2                                           0
+xdut.xpg2.xg.n1                    1.01746e-08
+xdut.xpg2.xg_2.n1                  1.01746e-08
+xdut.xpg2.xt.m                        0.431055
+xdut.tb2                           1.40103e-08
+xdut.xpg2.xt_2.m                      0.431055
+xdut.xpg2.xp.m                             1.8
+xdut.p2                                    1.8
+xdut.xpg2.xp.n1                    1.01746e-08
+xdut.pb2                           8.23297e-09
+xdut.gb3                                   1.8
+a3                                         1.8
+b3                                           0
+xdut.xpg3.xg.n1                    1.01746e-08
+xdut.xpg3.xg_2.n1                  1.01746e-08
+xdut.xpg3.xt.m                        0.431055
+xdut.tb3                           1.40103e-08
+xdut.xpg3.xt_2.m                      0.431055
+xdut.xpg3.xp.m                             1.8
+xdut.p3                                    1.8
+xdut.xpg3.xp.n1                    1.01746e-08
+xdut.pb3                           8.23297e-09
+xdut.c0b                                   1.8
+c0                                           0
+xdut.xc.xm.m1                              1.8
+xdut.c1b                                   1.8
+xdut.xc.xm.m2                              1.8
+xdut.xc.xm.n1                      1.01745e-08
+xdut.xc.xm.n2                           1.4174
+xdut.xc.xm_2.m1                            1.8
+xdut.xc.xm_2.m2                            1.8
+xdut.xc.xm_2.n1                    1.01745e-08
+xdut.xc.xm_2.n2                         1.4174
+xdut.xc.xm_3.m1                            1.8
+xdut.xc.xm_3.m2                            1.8
+xdut.xc.xm_3.n1                    1.01745e-08
+xdut.xc.xm_3.n2                         1.4174
+xdut.c1                            8.23298e-09
+xdut.xc.xo2.m                              1.8
+xdut.c2                            2.33984e-08
+xdut.xc.xo2.n1                     1.16992e-08
+xdut.xc.xo2_2.m                            1.8
+xdut.xc.xo2_2.n1                   1.16992e-08
+xdut.c2b                                   1.8
+xdut.xc.xg21.m                             1.8
+xdut.xc.g21                        2.33984e-08
+xdut.xc.xg21.n1                    1.16992e-08
+xdut.xc.xt21.m                             1.8
+xdut.xc.t21                                1.8
+xdut.xc.xg32.m                             1.8
+xdut.xc.g32                        2.33984e-08
+xdut.xc.xg32.n1                    1.16992e-08
+xdut.xc.xt32.m                             1.8
+xdut.xc.t32                                1.8
+xdut.xc.xa3.m                              1.8
+xdut.c3b                                   1.8
+xdut.xc.xa3.n1                     1.01746e-08
+xdut.xc.xa3_2.m                            1.8
+xdut.xc.xa3_2.n1                   1.01746e-08
+xdut.c3                            8.23297e-09
+xdut.xc.xa4.m                              1.8
+xdut.xc.c4b                                1.8
+xdut.xc.xa4.n1                     1.01746e-08
+c4                                 8.23297e-09
+xdut.xs0.xx.m                              1.8
+s0                                         1.8
+xdut.xs0.xx.n1                         1.41468
+xdut.xs0.xx.n2                     7.55589e-09
+xdut.xs1.xx.m                              1.8
+s1                                         1.8
+xdut.xs1.xx.n1                         1.41468
+xdut.xs1.xx.n2                     7.55589e-09
+xdut.xs2.xx.m                              1.8
+s2                                         1.8
+xdut.xs2.xx.n1                         1.41468
+xdut.xs2.xx.n2                     7.55589e-09
+xdut.xs3.xx.m                              1.8
+s3                                         1.8
+xdut.xs3.xx.n1                         1.41468
+xdut.xs3.xx.n2                     7.55589e-09
+ls0                                7.11606e-09
+ls1                                7.11606e-09
+ls2                                7.11606e-09
+ls3                                7.11606e-09
+lc4                                        1.8
+pa_00                               1.6156e-09
+bpa_00#branch                                0
+vdd#branch                        -8.97554e-10
+vc0#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+
+ Reference value :  2.03200e-09
+ Reference value :  4.15600e-09
+ Reference value :  6.28600e-09
+ Reference value :  8.39600e-09
+No. of Data Rows : 5200
+
+  Measurements for Transient Analysis
+
+tpd_hand_s3hl       =  3.219658e-10 targ=  2.321966e-09 trig=  2.000000e-09
+tpd_hand_c4lh       =  2.876145e-10 targ=  2.287614e-09 trig=  2.000000e-09
+tpd_crit_s3lh       =  4.824753e-10 targ=  6.482475e-09 trig=  6.000000e-09
+p_avg               =  3.152684e-04 from=  1.000000e-09 to=  9.000000e-09
+
+
+Total analysis time (seconds) = 0.828
+
+Total elapsed time (seconds) = 0.833 
+
+Total DRAM available = 15692.527 MB.
+DRAM currently available =  451.828 MB.
+Maximum ngspice program size =   30.602 MB.
+Current ngspice program size =   13.777 MB.
+
+Shared ngspice pages =   10.539 MB.
+Text (code) pages =    6.156 MB.
+Stack = 0 bytes.
+Library pages =   11.336 MB.
+
+
+--- STDERR ---
+Using SPARSE 1.3 as Direct Linear Solver
