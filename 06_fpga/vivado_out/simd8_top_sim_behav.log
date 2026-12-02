@@ -1,9 +1,0 @@
-Time resolution is 1 ps
-=== simd8_top Mode 0 (8-bit add) tests ===
-
-=== simd8_top Mode 1 (two 4-bit adds) tests ===
-
-=== Mode switch test: mode 0 then mode 1 on same data ===
-[PASS] All simd8_top tests correct.
-=== Done ===
-$finish called at time : 551 ns : File "/home/chirayudp/designs/cla_simd_project/05_verilog/tb/tb_simd8_top.v" Line 125

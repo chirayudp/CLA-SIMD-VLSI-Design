@@ -1,0 +1,16 @@
+DFF Parameter,Schematic (ps),Post-layout (ps)
+Clock-to-Q rise,144.691,191.422
+Clock-to-Q fall,124.66,157.978
+Setup rise,14.88,22.49
+Setup fall,58.29,79.14
+Hold rise,-7.03,-8.64
+Hold fall,24.46,32.3
+
+Stage,Tmin (ps),Fmax (MHz)
+Schematic,751,1331.56
+Post-layout,983,1017.29
+
+Critical Path Metric,Schematic (ps),Post-layout (ps)
+Combinational delay,555.19,734.3
+Clock-to-output,696.42,921.43
+Setup margin,54.58,61.57

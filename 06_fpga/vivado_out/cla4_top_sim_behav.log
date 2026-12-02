@@ -1,5 +1,0 @@
-Time resolution is 1 ps
-=== cla4_top Registered Pipeline Test ===
-[PASS] All registered pipeline test cases correct.
-=== Done ===
-$finish called at time : 551 ns : File "/home/chirayudp/designs/cla_simd_project/05_verilog/tb/tb_cla4_top.v" Line 122
